@@ -24,7 +24,12 @@ document counts in `analysis/idiom_frequency_counts.json` were computed from
 that dump and from Korean Wikipedia 2023-11 (`wikimedia/wikipedia`,
 CC BY-SA 3.0).
 
-The 300-item probe set (`probeset/`, `data/items_probe_culture.jsonl`), the
-rater protocols and anonymized ratings, and all code are the authors' own
-work. A license for these materials will be stated here on publication of
-the article; until then they are provided for inspection and reproduction.
+## Licenses for the authors' own materials
+
+- Code (all `.py` files): MIT License, see `LICENSE`.
+- The 300-item probe set (`probeset/` and `data/items_probe_culture.jsonl`):
+  Creative Commons Attribution 4.0 International (CC BY 4.0), see
+  `LICENSE-PROBESET.md`.
+- Other files (rater protocols, anonymized ratings, response and judge logs,
+  analysis outputs, and documents) are provided for inspection and
+  reproduction of the study; no separate license is stated for them.

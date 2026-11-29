@@ -6,6 +6,7 @@ pragmatics: a July 2026 API snapshot of three Korean-developed and three
 global models" (earlier title: "Korean-developed versus global commercial
 LLMs across knowledge, robustness, and pragmatics: a July 2026 API
 snapshot").
+Licenses: code MIT (LICENSE); probe set CC BY 4.0 (LICENSE-PROBESET.md).
 Benchmark item text is not redistributed here; see THIRD_PARTY_NOTICES.md and
 run prepare_data.py to rebuild data/items_main.jsonl before the analyses.
 Integrity: MANIFEST.sha256 lists a SHA-256 checksum for every file.
