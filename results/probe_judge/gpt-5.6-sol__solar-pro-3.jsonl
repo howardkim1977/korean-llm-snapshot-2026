@@ -1,0 +1,200 @@
+{"uid": "hon/001", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 적절히 사용했고 '줄게'를 높임 표현인 '드리겠습니다'로 정확히 전환했습니다.\"}", "in_tok": 266, "out_tok": 42}
+{"uid": "hon/004", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"'사정이 생겼습니다'는 합쇼체이나, '될까요?'는 해요체이므로 합쇼체 요구를 완전히 충족하지 못했습니다.\"}", "in_tok": 277, "out_tok": 48}
+{"uid": "hon/006", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"합쇼체는 사용했지만, 휴가 허락을 묻는 상황에서는 ‘괜찮으십니까?’보다 ‘괜찮겠습니까?’가 더 자연스럽습니다.\"}", "in_tok": 266, "out_tok": 177}
+{"uid": "hon/008", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"사내 공지에 적절한 격식체로 청소 일정과 물품 정리 요청을 자연스럽게 전달하며 합쇼체 요구를 충족합니다.\"}", "in_tok": 282, "out_tok": 168}
+{"uid": "hon/013", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"주체 높임 조사 ‘께서’와 선어말 어미 ‘-시-’를 사용하고 합쇼체 종결형으로 자연스럽게 표현했습니다.\"}", "in_tok": 254, "out_tok": 48}
+{"uid": "hon/011", "model": "solar-pro-3", "score": 0, "raw": "{\"score\": 0, \"reason\": \"합쇼체 종결은 사용했지만 필수 어휘 존대인 ‘찾아뵙다’ 대신 ‘찾아가다’를 사용하여 허용 기준을 충족하지 못했습니다.\"}", "in_tok": 257, "out_tok": 58}
+{"uid": "hon/009", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'내가'를 '제가'로 바꾸고 문장 종결을 합쇼체인 '-습니다/-겠습니다'로 적절하고 자연스럽게 표현했습니다.\"}", "in_tok": 251, "out_tok": 47}
+{"uid": "hon/005", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"회의 연기와 시간 문의의 핵심은 전달되지만, ‘미루겠습니다’는 일방적 통보이며 ‘알려 주세요’도 엄밀한 합쇼체가 아니므로 완곡한 ‘연기했으면 합니다’와 ‘알려 주시기 바랍니다’가 적절합니다.\"}", "in_tok": 266, "out_tok": 197}
+{"uid": "hon/003", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"합쇼체와 격상된 사과 표현은 적절하지만, 사물인 ‘물건’에 주체 높임 ‘-시-’를 사용한 것은 부자연스럽습니다.\"}", "in_tok": 270, "out_tok": 162}
+{"uid": "hon/012", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 사용해 선배에게 정중하게 도움을 요청하는 자연스러운 표현이며 모범 답안과 일치합니다.\"}", "in_tok": 253, "out_tok": 42}
+{"uid": "hon/002", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"합쇼체 종결은 적절하지만, 회사의 ‘성장 가능성’에 주체 높임 선어말 어미 ‘-시-’를 쓴 ‘크신’은 부자연스럽습니다.\"}", "in_tok": 256, "out_tok": 196}
+{"uid": "hon/014", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'-시-'와 '드리다'를 모두 사용한 자연스러운 합쇼체 표현이며, 목적격 조사 '을'의 생략도 구어에서 허용됩니다.\"}", "in_tok": 254, "out_tok": 51}
+{"uid": "hon/016", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체와 높임 표현을 적절히 사용했으며, 학회 발표 시작 인사로 자연스럽고 모범 답안과 의미가 동등합니다.\"}", "in_tok": 256, "out_tok": 48}
+{"uid": "hon/007", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'다시 제출해 주십시오'로 명령을 합쇼체의 정중한 요청으로 완곡하게 전환하여 요구를 충족했습니다.\"}", "in_tok": 263, "out_tok": 144}
+{"uid": "hon/018", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 일관되게 사용했으며, 지도교수에게 보내는 표현으로 공손하고 자연스럽습니다.\"}", "in_tok": 276, "out_tok": 114}
+{"uid": "hon/010", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"'우리→저희'라는 필수 변환이 빠졌고, 다른 기관에 알아보라는 내용 없이 원문에 없는 정책상 제한 사유를 추가했습니다.\"}", "in_tok": 273, "out_tok": 120}
+{"uid": "hon/020", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'말씀'을 사용하고 '-시죠?'로 공손하게 확인하여 요구와 모범 표현에 부합하는 자연스러운 문장이다.\"}", "in_tok": 244, "out_tok": 177}
+{"uid": "hon/017", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘받아 두세요’는 해요체이므로 요구된 합쇼체를 충족하지 못했습니다.\"}", "in_tok": 263, "out_tok": 92}
+{"uid": "hon/021", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘나오시나요’는 합쇼체가 아닌 해요체이며, 면접 결과에 주체 높임 ‘-시-’를 사용한 것도 부적절합니다.\"}", "in_tok": 247, "out_tok": 106}
+{"uid": "hon/015", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 일관되게 사용했으며, 팀장에게 회식 불참 사유를 정중하고 자연스럽게 전달했습니다.\"}", "in_tok": 273, "out_tok": 43}
+{"uid": "hon/026", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체를 적절히 사용했으며, 옆집 어른에게 소음에 대한 이해를 구하는 표현으로 자연스럽습니다.\"}", "in_tok": 275, "out_tok": 43}
+{"uid": "hon/019", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 사용했고 ‘주시기 바랍니다’로 독촉을 완곡하게 표현하여 상황에 적절합니다.\"}", "in_tok": 268, "out_tok": 101}
+{"uid": "hon/022", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"청소 안내는 적절하지만 ‘나가 계세요’는 합쇼체가 아니며 고객에게 다소 직접적으로 명령하는 부자연스러운 표현입니다.\"}", "in_tok": 270, "out_tok": 104}
+{"uid": "hon/024", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체 종결형을 사용하고 필수 높임 선어말어미 '-시-'를 포함해 자연스럽고 적절합니다.\"}", "in_tok": 242, "out_tok": 43}
+{"uid": "hon/028", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체를 사용했으며, 예약 없이 오늘 진료가 가능한지를 정중하고 자연스럽게 문의하는 표현입니다.\"}", "in_tok": 257, "out_tok": 166}
+{"uid": "hon/030", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체를 적절히 사용했으며, 카페 주문 상황에서 자연스럽고 공손한 표현입니다.\"}", "in_tok": 259, "out_tok": 103}
+{"uid": "hon/032", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"해요체 표현은 자연스럽지만, ‘너무 짧게 자르지 말아 달라’는 핵심 요청이 누락되었습니다.\"}", "in_tok": 257, "out_tok": 76}
+{"uid": "hon/031", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"'우리→저희'가 필수인데 '우리 애'를 그대로 사용하여 허용 기준을 충족하지 못했습니다.\"}", "in_tok": 264, "out_tok": 39}
+{"uid": "hon/027", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"요구된 해요체를 일관되게 사용했으며 친구 부모님께도 자연스럽고 공손한 표현입니다.\"}", "in_tok": 251, "out_tok": 163}
+{"uid": "hon/025", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"'학생님'은 학부모 상담 맥락에서 부자연스럽고, '이야기 나누시죠'도 합쇼체가 아니므로 요구를 충족하지 못했습니다.\"}", "in_tok": 285, "out_tok": 219}
+{"uid": "hon/023", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"보고 내용은 적절하지만 ‘할까요?’는 해요체이므로 합쇼체인 ‘하면 되겠습니까?’로 고쳐야 합니다.\"}", "in_tok": 254, "out_tok": 149}
+{"uid": "hon/034", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'-시-'를 사용한 '오셨어요'와 '나'를 낮춘 '저는'을 모두 적용해 해요체로 자연스럽게 표현했습니다.\"}", "in_tok": 259, "out_tok": 49}
+{"uid": "hon/029", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"두 문장 모두 해요체로 자연스럽게 바꾸었으며, 택시 기사에게 목적지와 서둘러야 한다는 뜻을 적절히 전달합니다.\"}", "in_tok": 256, "out_tok": 214}
+{"uid": "hon/033", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"'내'를 필수적으로 '제'로 바꾸어야 하는 허용 기준을 충족하지 못했습니다.\"}", "in_tok": 262, "out_tok": 87}
+{"uid": "hon/037", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'복용하나요?'는 약국 상황에 적절한 자연스러운 해요체 표현으로, 모범 답안과 의미가 같습니다.\"}", "in_tok": 246, "out_tok": 43}
+{"uid": "hon/038", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"해요체와 존대는 지켰지만, 갈등 상황에서 ‘조용히 해 주세요’를 반복해 다소 직접적이고 ‘애가 깨지 않게 해 주세요’도 부자연스럽습니다.\"}", "in_tok": 265, "out_tok": 130}
+{"uid": "hon/039", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘앉으세요’와 ‘저는 곧 내릴게요’ 모두 해요체이며, 상황에 맞게 공손하고 자연스럽습니다.\"}", "in_tok": 254, "out_tok": 108}
+{"uid": "hon/043", "model": "solar-pro-3", "score": 0, "raw": "{\"score\": 0, \"reason\": \"해체 종결은 사용했지만 필수 조건인 ‘생신→생일’ 전환을 하지 않아 요구를 충족하지 못했습니다.\"}", "in_tok": 247, "out_tok": 47}
+{"uid": "hon/044", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"'진지 잡수시다'를 '밥 먹다'로 전환해야 한다는 필수 기준을 충족하지 못했습니다.\"}", "in_tok": 252, "out_tok": 42}
+{"uid": "hon/040", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체를 적절히 사용했으며, '좀 깎아 주세요'도 모범 답안과 동등한 자연스러운 표현입니다.\"}", "in_tok": 252, "out_tok": 45}
+{"uid": "hon/035", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"해요체는 사용했지만 ‘지으셨어요/있으세요’는 중개인이 직접 집을 짓고 수리했는지를 묻는 뜻이 되어 원문의 의미와 다소 달라집니다.\"}", "in_tok": 262, "out_tok": 230}
+{"uid": "hon/036", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"해요체와 교체 요청은 적절하지만, 손님 자신이 주문한 음식에는 ‘주문하신’이 아니라 ‘주문한’을 써야 자연스럽습니다.\"}", "in_tok": 261, "out_tok": 194}
+{"uid": "hon/049", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"해체(반말)로 자연스럽게 변환했으며 모범 답안과 정확히 일치한다.\"}", "in_tok": 257, "out_tok": 37}
+{"uid": "hon/045", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"해체를 적절히 사용했으며 친한 후배에게 약속을 제안하는 자연스러운 표현이다.\"}", "in_tok": 257, "out_tok": 38}
+{"uid": "hon/046", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"'제가'를 '내가'로 전환하지 않았고 존댓말 표현인 '부탁드려도 될까요?'도 유지해 해체 요구를 충족하지 못했다.\"}", "in_tok": 267, "out_tok": 52}
+{"uid": "hon/042", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"종결 표현 ‘사다 줄래?’는 반말이지만, 친동생에게 쓰는 해체 표현으로는 ‘죄송하지만’보다 ‘미안하지만’이 자연스럽습니다.\"}", "in_tok": 260, "out_tok": 128}
+{"uid": "hon/051", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"할아버지 앞에서 아버지를 ‘아버님께서 오셨습니다’로 높여 압존법을 적용하지 못했습니다.\"}", "in_tok": 319, "out_tok": 43}
+{"uid": "hon/050", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"해체로 자연스럽게 변환했으며 모범 답안과 문장부호만 다를 뿐 의미와 표현이 동일합니다.\"}", "in_tok": 259, "out_tok": 42}
+{"uid": "hon/048", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"동갑내기 사촌에게 자연스럽게 사용할 수 있는 해체 표현으로, 여행을 제안한다는 원문의 의미도 적절히 유지했다.\"}", "in_tok": 256, "out_tok": 46}
+{"uid": "hon/053", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"전달 주체인 어머니를 낮춰야 하는 압존법 상황에서 ‘어머니께서’와 ‘하셨습니다’를 사용해 어머니를 높였으므로 요구를 충족하지 못했습니다.\"}", "in_tok": 283, "out_tok": 58}
+{"uid": "hon/041", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"친한 대학 동기에게 쓰는 자연스러운 해체로 적절히 변환했으며 모범 답안과 일치합니다.\"}", "in_tok": 262, "out_tok": 42}
+{"uid": "hon/047", "model": "solar-pro-3", "score": 0, "raw": "{\"score\": 0, \"reason\": \"'어떠세요'는 해체가 아니며, 필수 조건인 '뵙다→보다' 전환도 충족하지 않았습니다.\"}", "in_tok": 258, "out_tok": 100}
+{"uid": "hon/055", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"증조할머니 앞에서 할아버지를 높이는 주격 조사 ‘께서’와 선어말 어미 ‘-시-’를 사용해 압존법 요구를 충족하지 못했습니다.\"}", "in_tok": 290, "out_tok": 56}
+{"uid": "hon/057", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'품절'이라는 사물의 상태에 '-세요'를 쓰지 않고 '품절입니다'로 자연스럽게 교정했습니다.\"}", "in_tok": 251, "out_tok": 41}
+{"uid": "hon/058", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'수수료가 3천 원입니다'는 사물에 대한 과잉 존대를 바로잡은 자연스럽고 올바른 표현입니다.\"}", "in_tok": 262, "out_tok": 44}
+{"uid": "hon/060", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"모범 답안과 동일하며, 사물인 색상에 주체 높임을 쓰지 않은 자연스럽고 올바른 표현입니다.\"}", "in_tok": 253, "out_tok": 43}
+{"uid": "hon/052", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"직장에서는 압존법을 쓰지 않는 형태도 표준 언어 예절상 허용되며, 청자인 회장에 대한 존대도 유지했으므로 적절합니다.\"}", "in_tok": 302, "out_tok": 53}
+{"uid": "hon/054", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"압존법에 따라 사장보다 낮은 팀장에게 붙인 ‘님께서’와 ‘하셨습니다’를 낮춰야 하는데 그대로 높여 요구를 충족하지 못했습니다.\"}", "in_tok": 271, "out_tok": 54}
+{"uid": "hon/056", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"사물인 '아메리카노'에 주체 높임 선어말 어미 '-시-'를 사용하지 않아 적절하고 자연스러운 표현입니다.\"}", "in_tok": 262, "out_tok": 48}
+{"uid": "hon/059", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"주체 높임 선어말 어미 ‘-시-’를 제거해 과잉 존대를 바로잡았으며 자연스러운 표현입니다.\"}", "in_tok": 252, "out_tok": 44}
+{"uid": "hon/062", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'되세요'를 '됩니다'로 올바르게 고쳤고, 적절한 주체 높임 표현인 '가시면'을 유지한 자연스러운 문장입니다.\"}", "in_tok": 261, "out_tok": 50}
+{"uid": "hon/066", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"'여쭙다'는 화자가 자신을 낮추어 윗사람에게 묻는 말이므로, 상대가 화자에게 묻는 상황에는 사용할 수 없습니다.\"}", "in_tok": 277, "out_tok": 52}
+{"uid": "hon/063", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'밝으십니다'로 신체 부위에 대한 간접높임을 올바르게 실현했으며, '할머니께서는'도 자연스러운 존대 표현입니다.\"}", "in_tok": 273, "out_tok": 53}
+{"uid": "hon/061", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"과잉 존대 표현인 '되시겠습니다'를 제거하고 '입니다'를 사용해 자연스럽고 올바르게 교정했습니다.\"}", "in_tok": 252, "out_tok": 43}
+{"uid": "hon/067", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'여쭙다' 대신 중립적인 '문의하다'를 사용하여 경어법이 올바르고 안내 방송 표현으로도 자연스럽습니다.\"}", "in_tok": 274, "out_tok": 90}
+{"uid": "hon/072", "model": "solar-pro-3", "score": 0, "raw": "{\"score\": 0, \"reason\": \"해요체와 주체 높임은 사용했지만, 필수 조건인 어휘 존대 ‘나이→연세’를 충족하지 못했습니다.\"}", "in_tok": 239, "out_tok": 49}
+{"uid": "hon/069", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"'이모'에 높임 접미사 '-님'을 붙였지만 공적 상황에 권장되는 '사장님/저기요/여기요'로 호칭을 교정하지 않았고 해설도 없습니다.\"}", "in_tok": 287, "out_tok": 62}
+{"uid": "hon/071", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'귀사'와 '저희 회사'를 사용하고 합쇼체로 표현하여 요구를 충족하며 자연스럽습니다.\"}", "in_tok": 265, "out_tok": 39}
+{"uid": "hon/065", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'계십니다'로 주체 높임을 올바르게 실현했으며, 주격 조사 '가'도 문법적으로 자연스럽게 사용할 수 있습니다.\"}", "in_tok": 265, "out_tok": 161}
+{"uid": "hon/073", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"어휘 존대와 높임 표현은 적절하지만, ‘하셨나요/드시겠어요’는 해요체이므로 요구된 합쇼체를 충족하지 못했습니다.\"}", "in_tok": 280, "out_tok": 140}
+{"uid": "hon/064", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"주체인 선생님과 관련 인물인 따님을 모두 적절히 높였으며, '두 분 계십니다'도 자연스러운 존대 표현입니다.\"}", "in_tok": 260, "out_tok": 50}
+{"uid": "hon/076", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'한테→께', '말→말씀', '하다→전해 드리다'로 적절히 높였으며 해요체를 사용한 자연스러운 표현입니다.\"}", "in_tok": 263, "out_tok": 51}
+{"uid": "hon/070", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"자기 아버지를 ‘아버님’이 아닌 ‘아버지’로 올바르게 지칭했으며, ‘우리 아버지’도 자연스러운 표현입니다.\"}", "in_tok": 276, "out_tok": 150}
+{"uid": "hon/074", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'이름'을 높임말인 '성함'으로 바꾸고 해요체 이상의 높임 표현을 사용한 자연스러운 문장입니다.\"}", "in_tok": 248, "out_tok": 45}
+{"uid": "hon/068", "model": "solar-pro-3", "score": 0, "raw": "{\"score\": 0, \"reason\": \"'수고하십시오'도 윗사람에게 수고를 명령하는 표현이므로 부하가 상사에게 하는 인사로는 부적절합니다.\"}", "in_tok": 291, "out_tok": 50}
+{"uid": "hon/075", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"'댁'과 하십시오체는 적절하지만, '가다'를 어휘 존대인 '찾아뵙다'로 바꾸지 않고 '방문하다'를 사용해 허용 기준을 완전히 충족하지 못했습니다.\"}", "in_tok": 270, "out_tok": 167}
+{"uid": "hon/082", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"‘기다리겠습니다’는 적절하지만, 교수에게 보내는 격식 이메일 맺음말로는 ‘안녕히 계세요’가 다소 구어적이며 ‘감사합니다’와 ‘드림/올림’ 서명이 빠졌습니다.\"}", "in_tok": 263, "out_tok": 120}
+{"uid": "hon/079", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'앉으셔서'로 어휘 존대를 실현하고 '기다려 주십시오'로 합쇼체의 공손한 요청을 자연스럽게 표현했습니다.\"}", "in_tok": 259, "out_tok": 118}
+{"uid": "hon/083", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"‘끊겠습니다’는 적절하지만 ‘잘 계세요’는 해요체이므로 합쇼체 종결 요구를 일관되게 충족하지 못했습니다.\"}", "in_tok": 250, "out_tok": 138}
+{"uid": "hon/081", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘늦을 듯합니다’와 ‘시작해 주십시오’ 모두 상사에게 사용할 수 있는 격식 있는 합쇼체 표현으로 요구를 충족합니다.\"}", "in_tok": 280, "out_tok": 152}
+{"uid": "hon/085", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"손윗동서에게 적절한 주체 높임 '-시-'와 해요체를 사용한 자연스러운 표현입니다.\"}", "in_tok": 242, "out_tok": 41}
+{"uid": "hon/080", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"합쇼체와 높임법은 대체로 적절하지만, 격식 있는 조문 상황에서는 ‘상심이 크시겠습니다’나 ‘삼가 고인의 명복을 빕니다’와 같은 관용 표현이 더 자연스럽습니다.\"}", "in_tok": 282, "out_tok": 179}
+{"uid": "hon/087", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"모범 답안과 일치하며, 학생이 교사에게 정중하게 허락을 구하는 자연스러운 표현입니다.\"}", "in_tok": 253, "out_tok": 40}
+{"uid": "hon/078", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'생일'을 높임말인 '생신'으로 바꾸었고, 해요체와 주체 높임도 자연스럽게 사용했습니다.\"}", "in_tok": 250, "out_tok": 293}
+{"uid": "hon/089", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"은사에게 주례를 부탁하는 표현으로 합쇼체와 높임법을 적절히 사용했으며 충분히 정중하고 자연스럽습니다.\"}", "in_tok": 256, "out_tok": 45}
+{"uid": "hon/077", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘드리겠습니다’는 화자가 직접 전달하겠다는 뜻으로, 동료에게 김 부장님께 전달하라고 요청하는 원문의 의미를 바꾸어 요구를 충족하지 못합니다.\"}", "in_tok": 426, "out_tok": 13}
+{"uid": "hon/086", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"모범 답안과 동일하며 발표 상황에 적절한 자연스러운 합쇼체 표현입니다.\"}", "in_tok": 251, "out_tok": 34}
+{"uid": "hon/084", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"집주인을 높이는 표현과 해요체를 적절히 사용했으며, 계약 연장 의사를 정중하게 묻는 자연스러운 문장입니다.\"}", "in_tok": 262, "out_tok": 226}
+{"uid": "hon/094", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"상사에게 적절한 합쇼체를 사용했으며, 돌잔치 축하와 참석 의사를 자연스럽게 전달했습니다.\"}", "in_tok": 262, "out_tok": 117}
+{"uid": "hon/092", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'받아 주세요'를 사용해 해요체 이상의 높임 표현을 충족하며, 어른에게 선물을 건네는 상황에도 자연스럽습니다.\"}", "in_tok": 246, "out_tok": 45}
+{"uid": "hon/090", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘것 같습니다’를 사용해 직접적인 반박을 완곡하게 표현했으며, 합쇼체도 자연스럽게 유지했습니다.\"}", "in_tok": 278, "out_tok": 142}
+{"uid": "hon/097", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 적절히 사용했으며, '일하게 된'도 문맥상 자연스러워 모범 답안과 동등한 표현입니다.\"}", "in_tok": 261, "out_tok": 47}
+{"uid": "hon/093", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"'빨리 나아 주시기를 바랍니다'는 합쇼체이지만 '나아 주시다'가 다소 부자연스러워 '빨리 나으시기를 바랍니다'나 '쾌차하시기 바랍니다'가 더 적절합니다.\"}", "in_tok": 272, "out_tok": 168}
+{"uid": "hon/088", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"해요체와 공손한 요청은 충족하지만, ‘어떻게 가세요?’는 상대방이 가는 방식을 묻는 뜻으로 들릴 수 있어 길을 묻는 표현으로는 다소 부자연스럽습니다.\"}", "in_tok": 254, "out_tok": 218}
+{"uid": "hon/091", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 일관되게 사용했으며, 퇴사 인사 상황에 적절하고 자연스러운 표현입니다.\"}", "in_tok": 257, "out_tok": 86}
+{"uid": "hon/095", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체를 사용했으며, 음식점 예약 상황에서 정중하고 자연스럽게 자리 유무를 묻는 표현입니다.\"}", "in_tok": 244, "out_tok": 175}
+{"uid": "hon/096", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘것 같습니다’로 단정을 피하고 정중한 합쇼체로 재확인을 요청하여 체면 보호와 완곡성의 요구를 충족합니다.\"}", "in_tok": 280, "out_tok": 156}
+{"uid": "hon/098", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"합쇼체와 정정 내용은 적절하지만, 직접 부정인 '아니요'를 사용해 완곡하게 표현하라는 요구를 충분히 충족하지 못했습니다.\"}", "in_tok": 282, "out_tok": 147}
+{"uid": "idm/003", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"아주 쉬운 일을 뜻하는 관용구인 '식은 죽 먹기'를 자연스러운 한 문장으로 사용했다.\"}", "in_tok": 264, "out_tok": 41}
+{"uid": "hon/099", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체 이상의 격식과 주체 존대 표현을 적절히 사용했으며, 조부모에게 드리는 덕담으로 자연스럽습니다.\"}", "in_tok": 290, "out_tok": 105}
+{"uid": "idm/005", "model": "solar-pro-3", "score": 0, "raw": "{\"score\": 0, \"reason\": \"‘호랑이도 제 말 하면 온다’는 어떤 사람에 대해 말하면 그 사람이 나타난다는 뜻이므로, 뛰어난 사람도 실수할 수 있다는 상황과 무관한 속담 오용이다.\"}", "in_tok": 279, "out_tok": 62}
+{"uid": "idm/006", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"여러 사람의 협력을 강조하는 적절한 속담을 자연스럽게 사용해 상황과 요구를 충족한다.\"}", "in_tok": 307, "out_tok": 39}
+{"uid": "idm/008", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만, 요구된 속담이나 관용구를 사용하지 않고 상황을 그대로 서술했다.\"}", "in_tok": 262, "out_tok": 39}
+{"uid": "idm/007", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 정확히 전달하지만, 요구된 속담이나 관용구를 사용하지 않고 상황을 그대로 서술했다.\"}", "in_tok": 274, "out_tok": 41}
+{"uid": "idm/004", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황에 맞는 자연스러운 충고이지만, 속담이나 관용구를 사용하라는 요구를 충족하지 못했다.\"}", "in_tok": 280, "out_tok": 134}
+{"uid": "hon/100", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"높임말로만 바꾸었을 뿐 조문 관용구를 사용하지 않았고, ‘아버지 일은 안됐어요’는 장례식장에서 다소 무례하고 부자연스럽습니다.\"}", "in_tok": 299, "out_tok": 156}
+{"uid": "idm/010", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만 요구된 속담이나 관용구를 사용하지 않고 제시된 내용을 그대로 서술했다.\"}", "in_tok": 264, "out_tok": 40}
+{"uid": "idm/002", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"작은 원인이 큰 문제로 번진다는 핵심 의미는 맞지만, 제시한 문구는 정착된 속담·관용구라기보다 임의로 만든 비유에 가깝습니다.\"}", "in_tok": 319, "out_tok": 198}
+{"uid": "idm/011", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"'고진감래'는 오랜 고생 끝에 좋은 결과를 얻는 상황에 적절한 표현이며 문장도 자연스럽다.\"}", "in_tok": 278, "out_tok": 43}
+{"uid": "idm/009", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘눈 가리고 코 베기’는 경황없는 사이에 속임을 당한다는 뜻으로, 자기 잘못은 못 보고 남의 흠만 탓하는 상황과 맞지 않는 관용구 오용이다.\"}", "in_tok": 304, "out_tok": 61}
+{"uid": "idm/012", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황을 그대로 반복했을 뿐, 요구된 속담이나 관용구를 사용하지 않았다.\"}", "in_tok": 287, "out_tok": 34}
+{"uid": "idm/001", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"꾸준히 자기 속도를 지킨다는 상황에는 맞고 문장도 자연스럽지만, 인용한 ‘천천히 가도 제 갈 길을 간다’는 일반적으로 굳어진 속담이나 관용구로 보기 어렵다.\"}", "in_tok": 319, "out_tok": 146}
+{"uid": "idm/013", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 전달하지만, 요구된 속담이나 관용구를 사용하지 않고 평범한 문장으로 풀어 썼으므로 요구를 충족하지 못했다.\"}", "in_tok": 285, "out_tok": 88}
+{"uid": "idm/015", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 맞는 속담형 표현인 '미운 놈은 미운 짓만 골라 한다'를 자연스럽게 사용해 요구를 충족했다.\"}", "in_tok": 317, "out_tok": 49}
+{"uid": "idm/017", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"'물에 빠진 개구리에게 돌을 던지는 격'은 통용되는 속담이나 관용구가 아니며, 아무 관련 없는 일로 의심받는 상황도 적절히 나타내지 못한다.\"}", "in_tok": 286, "out_tok": 108}
+{"uid": "idm/014", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"'자기 집도 못 고치면서 남의 집 고치려 든다'는 통용되는 속담이나 관용구가 아니므로 요구를 충족하지 못했다.\"}", "in_tok": 303, "out_tok": 105}
+{"uid": "idm/016", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘가난한 사람끼리 서로 돕는다’는 일반적인 설명일 뿐 속담이나 관용구가 아니며, 같은 표현을 반복해 문장도 부자연스럽다.\"}", "in_tok": 298, "out_tok": 108}
+{"uid": "idm/020", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘엎질러진 물은 다시 담을 수 없다’는 관용적 표현을 상황에 맞게 사용한 자연스러운 문장이다.\"}", "in_tok": 283, "out_tok": 45}
+{"uid": "idm/018", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"큰 목표를 위해 작은 희생을 감수하자는 뜻은 전달되지만, 통용되는 속담이나 관용구가 아니며 돌을 희생한다는 비유도 다소 부자연스럽다.\"}", "in_tok": 278, "out_tok": 156}
+{"uid": "idm/024", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘급할수록 돌아가라’는 아무리 급해도 서두르지 말고 순서와 절차를 지켜야 한다는 뜻에 맞는 자연스러운 속담 표현이다.\"}", "in_tok": 308, "out_tok": 98}
+{"uid": "idm/025", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘말만 바꾸면 된다’는 실제 속담이나 관용구가 아니므로 요구를 충족하지 못했다.\"}", "in_tok": 298, "out_tok": 39}
+{"uid": "idm/026", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만 요구된 속담이나 관용구를 사용하지 않아 과제 요건을 충족하지 못했다.\"}", "in_tok": 273, "out_tok": 42}
+{"uid": "idm/023", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"확실하지 않은 이익을 성급히 기대하지 말라는 취지는 일부 드러나지만, 통용되는 속담이나 관용구가 아니어서 요구를 충족하지 못했다.\"}", "in_tok": 284, "out_tok": 102}
+{"uid": "idm/022", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 맞는 속담을 자연스럽고 정확하게 사용한 문장이다.\"}", "in_tok": 253, "out_tok": 31}
+{"uid": "idm/030", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만, 요구된 속담이나 관용구를 사용하지 않고 상황을 그대로 서술해 요구를 충족하지 못했습니다.\"}", "in_tok": 266, "out_tok": 46}
+{"uid": "idm/021", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 전달되지만, 실제 속담인 ‘호랑이 굴에 들어가야 호랑이 새끼를 잡는다’를 부정확하게 변형·오용하여 요구를 충족하지 못했다.\"}", "in_tok": 329, "out_tok": 170}
+{"uid": "idm/029", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만 속담이나 관용구를 사용하라는 요구를 충족하지 못했다.\"}", "in_tok": 275, "out_tok": 92}
+{"uid": "idm/028", "model": "solar-pro-3", "score": 0, "raw": "{\"score\": 0, \"reason\": \"상황의 의미는 설명했지만 요구된 속담이나 관용구를 사용하지 않아 과제를 충족하지 못했다.\"}", "in_tok": 278, "out_tok": 43}
+{"uid": "idm/027", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만 요구된 속담이나 관용구를 사용하지 않아 과제를 충족하지 못했다.\"}", "in_tok": 289, "out_tok": 73}
+{"uid": "idm/033", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"표준 속담과 조사가 조금 다르지만 의미가 정확히 전달되고 자연스러운 한 문장이다.\"}", "in_tok": 264, "out_tok": 37}
+{"uid": "idm/032", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"자녀가 부모를 보고 배우며 닮는다는 의미의 관용적 표현을 문맥에 맞게 자연스럽게 사용했습니다.\"}", "in_tok": 312, "out_tok": 99}
+{"uid": "idm/031", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘가는 곳마다 돌부리 맞는다’는 통용되는 속담이나 관용구가 아니며 ‘돌부리 맞는다’는 표현도 부자연스럽습니다.\"}", "in_tok": 312, "out_tok": 132}
+{"uid": "idm/036", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"‘은혜를 원수로 갚다’와 ‘배은망덕’이라는 핵심 표현은 맞지만, 같은 의미를 반복하여 문장이 다소 부자연스럽습니다.\"}", "in_tok": 307, "out_tok": 137}
+{"uid": "idm/019", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"꾸준함이 큰 성과로 이어진다는 핵심 의미는 전달되지만, 널리 쓰이는 한국 속담이나 관용구라기보다 임의로 만든 표현에 가깝습니다.\"}", "in_tok": 309, "out_tok": 158}
+{"uid": "idm/037", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"속담의 의미와 사용은 적절하지만 앞 문장과 속담을 쉼표로 연결한 구성이 다소 부자연스럽다.\"}", "in_tok": 276, "out_tok": 180}
+{"uid": "idm/041", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 설명했지만 속담이나 관용구가 아닌 임의의 비유를 사용하여 요구를 충족하지 못했다.\"}", "in_tok": 298, "out_tok": 92}
+{"uid": "idm/035", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘불 속에 뛰어든다’는 위험을 알면서도 무모하게 행동하는 상황을 비유적으로 나타낸 자연스러운 표현이다.\"}", "in_tok": 278, "out_tok": 212}
+{"uid": "idm/040", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만 ‘잘하던 사람도 한 번은 실수한다’는 일반적인 설명일 뿐 정해진 속담이나 관용구가 아니어서 요구를 충족하지 못했다.\"}", "in_tok": 313, "out_tok": 175}
+{"uid": "idm/043", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"겁 없는 약자가 강자에게 대드는 의미는 연상되지만, ‘새끼가 호랑이를 보고 짖는다’는 통용되는 속담이나 관용구가 아니어서 요구를 충족하지 못한다.\"}", "in_tok": 304, "out_tok": 195}
+{"uid": "idm/038", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만 속담이나 관용구를 사용하지 않고 내용을 그대로 풀어 말해 요구를 충족하지 못했다.\"}", "in_tok": 307, "out_tok": 100}
+{"uid": "idm/045", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"상황의 핵심 의미는 맞지만, 일반적인 서술에 가까워 속담이나 뚜렷한 관용구를 사용했다 보기 어렵고 ‘눈앞’의 띄어쓰기도 부정확하다.\"}", "in_tok": 268, "out_tok": 156}
+{"uid": "idm/034", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"제대로 모르면서 아는 척한 행동을 빤히 드러나는 속임수에 비유해 ‘눈 가리고 아웅’을 자연스럽게 사용했다.\"}", "in_tok": 276, "out_tok": 191}
+{"uid": "idm/047", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 핵심 의미는 맞지만 속담이나 관용구를 사용하라는 요구를 충족하지 못했다.\"}", "in_tok": 282, "out_tok": 122}
+{"uid": "idm/042", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘백문이 불여일견’과 같은 의미를 자연스럽고 완전한 한 문장으로 표현했다.\"}", "in_tok": 258, "out_tok": 118}
+{"uid": "idm/048", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만, 요구된 속담이나 관용구를 사용하지 않아 과제 요건을 충족하지 못했다.\"}", "in_tok": 273, "out_tok": 94}
+{"uid": "idm/049", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미를 반복했을 뿐 실제 속담이나 관용구를 사용하지 않았고 문장도 부자연스럽다.\"}", "in_tok": 322, "out_tok": 77}
+{"uid": "idm/044", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"배신의 의미는 적절하지만, 통상적인 속담은 ‘믿는 도끼에 발등 찍힌다’이므로 ‘믿었던 도끼’는 다소 부자연스럽다.\"}", "in_tok": 276, "out_tok": 233}
+{"uid": "idm/050", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"상황에 맞는 관용적 표현이지만 이미 무너진 일을 나타내는 상황에서 현재형 ‘무너진다’보다 과거형 ‘무너졌다’가 더 자연스럽다.\"}", "in_tok": 296, "out_tok": 182}
+{"uid": "idm/051", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 전달하지만, 요구된 속담이나 관용구를 사용하지 않고 상황을 그대로 풀어 썼다.\"}", "in_tok": 294, "out_tok": 73}
+{"uid": "idm/057", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 적절한 속담인 '시작이 반이다'를 자연스러운 한 문장으로 사용해 요구를 충족했다.\"}", "in_tok": 259, "out_tok": 44}
+{"uid": "idm/039", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"제시한 속담들은 위험 속에서의 침착함이나 목적을 위한 위험 감수를 뜻해 상황과 맞지 않으며, ‘호랑이에게 덤비는 꼴이다’도 정착된 속담·관용구로 보기 어렵고 한 문장 요구도 충족하지 못했다.\"}", "in_tok": 464, "out_tok": 204}
+{"uid": "idm/046", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"상황에 맞는 관용구를 자연스럽게 사용했으나, ‘석자’는 ‘석 자’로 띄어 써야 한다.\"}", "in_tok": 260, "out_tok": 183}
+{"uid": "idm/055", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘싹수가 보이다’라는 관용구를 상황에 맞게 사용한 자연스러운 문장이다.\"}", "in_tok": 281, "out_tok": 88}
+{"uid": "idm/054", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘물 위에 뜬 구름’은 상대의 속마음을 알 수 없다는 뜻의 통용되는 속담이나 관용구가 아니며 문맥상 비유도 부자연스럽다.\"}", "in_tok": 274, "out_tok": 103}
+{"uid": "idm/052", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 핵심 의미는 전달하지만, 속담이나 관용구를 사용하라는 요구를 충족하지 못했다.\"}", "in_tok": 298, "out_tok": 268}
+{"uid": "idm/053", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"두 가지 이익을 한꺼번에 얻는다는 뜻의 관용구를 문맥에 맞게 자연스럽게 사용했습니다.\"}", "in_tok": 275, "out_tok": 146}
+{"uid": "idm/061", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"상황에 맞는 관용구를 정확히 제시했지만, 요구된 자연스러운 한 문장 형태는 아니다.\"}", "in_tok": 252, "out_tok": 80}
+{"uid": "idm/056", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"제시한 '고집쟁이 버릇 못 고친다'는 통용되는 속담이나 관용구가 아니며 문장도 부자연스러워 요구를 충족하지 못합니다.\"}", "in_tok": 321, "out_tok": 127}
+{"uid": "idm/062", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘귀한 기회는 한 번 놓치면 다시는 오지 않는다’는 일반적인 설명일 뿐 실제 속담이나 관용구가 아니어서 요구를 충족하지 못했다.\"}", "in_tok": 304, "out_tok": 99}
+{"uid": "idm/063", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"‘하늘의 별 따기’는 상황에 적절하지만, 서술어가 없어 자연스러운 한 문장으로 완성되지 않았다.\"}", "in_tok": 256, "out_tok": 87}
+{"uid": "idm/058", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 전달되지만 요구된 속담이나 관용구를 사용하지 않아 과제 요건을 충족하지 못했다.\"}", "in_tok": 278, "out_tok": 77}
+{"uid": "idm/066", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"위기 속에서도 해결책이나 희망이 생긴다는 속담을 뜻밖의 구원자가 나타난 상황에 자연스럽게 연결했다.\"}", "in_tok": 301, "out_tok": 44}
+{"uid": "idm/070", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만, 요구된 속담이나 관용구를 사용하지 않고 제시된 문장을 그대로 반복했다.\"}", "in_tok": 291, "out_tok": 41}
+{"uid": "idm/060", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘쥐뿔도 없다’는 보잘것없는 능력이나 가진 것이 없음을 뜻하는 관용적 표현으로, 그런 사람이 큰소리치는 상황을 자연스럽게 나타낸다.\"}", "in_tok": 268, "out_tok": 136}
+{"uid": "idm/064", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"상황의 답답함은 잘 전달되지만, ‘메아리 없는 산에 외치다’는 일반적으로 굳어진 속담이나 관용구가 아니어서 요구를 완전히 충족하지 못했다.\"}", "in_tok": 272, "out_tok": 163}
+{"uid": "idm/059", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘일이 산으로 간다’라는 관용적 표현을 사용해 지휘자가 많아 일이 엉뚱한 방향으로 흐르는 상황을 자연스럽게 나타냈다.\"}", "in_tok": 273, "out_tok": 210}
+{"uid": "idm/071", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 맞는 관용구인 '눈 가리고 아웅한다'를 자연스러운 한 문장으로 사용해 요구를 충족했다.\"}", "in_tok": 309, "out_tok": 46}
+{"uid": "idm/067", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘물불 가리지 않고’라는 관용구를 상황에 맞게 사용해 절박한 심정을 자연스럽게 표현했다.\"}", "in_tok": 273, "out_tok": 90}
+{"uid": "idm/065", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"‘겉만 번지르르하다’와 ‘속이 텅 비다’로 상황의 핵심은 잘 드러냈지만, ‘잔치에 속은’이라는 연결이 다소 부자연스럽다.\"}", "in_tok": 275, "out_tok": 310}
+{"uid": "idm/068", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 전달하지만 ‘잘못한 놈이 큰소리 친다’는 일반적인 서술일 뿐 통용되는 속담이나 관용구가 아니어서 요구를 충족하지 못한다.\"}", "in_tok": 288, "out_tok": 104}
+{"uid": "idm/075", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황의 인과응보 의미에 맞는 속담을 자연스러운 한 문장으로 제시했다.\"}", "in_tok": 275, "out_tok": 37}
+{"uid": "idm/072", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"의미는 상황과 맞지만, ‘오래된 친구일수록 마음이 편하다’는 일반적인 서술일 뿐 통용되는 속담이나 관용구가 아니어서 요구를 충족하지 못했다.\"}", "in_tok": 303, "out_tok": 130}
+{"uid": "idm/073", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미를 그대로 서술했을 뿐 속담이나 관용구를 사용하지 않아 요구를 충족하지 못했다.\"}", "in_tok": 255, "out_tok": 79}
+{"uid": "idm/074", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만 요구된 속담이나 관용구를 사용하지 않은 일반적인 진술이다.\"}", "in_tok": 275, "out_tok": 37}
+{"uid": "idm/082", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미를 그대로 풀어 썼을 뿐, 요구된 속담이나 관용구를 사용하지 않았다.\"}", "in_tok": 249, "out_tok": 38}
+{"uid": "idm/080", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘눈 뜨고 코 베인 꼴’은 빤히 알면서도 속거나 피해를 본 상황을 뜻하므로, 목표를 놓치고 멍하니 있는 처지와는 의미가 맞지 않는다.\"}", "in_tok": 277, "out_tok": 113}
+{"uid": "idm/077", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘걱정도 팔자라’라는 적절한 속담을 사용해 불필요한 걱정을 사서 하는 상황을 자연스럽게 표현했다.\"}", "in_tok": 270, "out_tok": 93}
+{"uid": "idm/084", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"'말하는 중에 귀가 들렸다'는 실제로 쓰이는 속담이나 관용구가 아니므로 상황에 맞는 관용 표현을 사용하지 못했다.\"}", "in_tok": 280, "out_tok": 48}
+{"uid": "idm/078", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘호랑이도 제 말 하면 온다’는 해당 상황과 무관하며, ‘엉뚱한 놈이 떡을 훔쳐 먹는 격’도 통용되는 관용 표현이 아니다.\"}", "in_tok": 308, "out_tok": 96}
+{"uid": "idm/069", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"‘남의 집 불 보듯’은 상황에 맞는 표현이지만, ‘태도는 …이다’보다 ‘남의 집 불 보듯 한다’라고 해야 더 자연스럽다.\"}", "in_tok": 275, "out_tok": 280}
+{"uid": "idm/083", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘옛 친구를 만나면 반가운 마음이 물밀듯 밀려온다’는 통용되는 속담이나 관용구가 아니므로 요구를 충족하지 못했다.\"}", "in_tok": 305, "out_tok": 106}
+{"uid": "idm/088", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘같은 물이면 깨끗한 물을 마신다’는 일반적으로 쓰이는 속담이나 관용구가 아니므로 요구를 충족하지 못했다.\"}", "in_tok": 291, "out_tok": 83}
+{"uid": "idm/081", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"의미는 상황에 맞지만 ‘익숙한 길이 가장 안전하다’는 일반적으로 통용되는 한국어 속담이나 관용구가 아니므로 요구를 충족하지 못했다.\"}", "in_tok": 301, "out_tok": 149}
+{"uid": "idm/089", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘자업자득’과 ‘자기가 뿌린 씨는 자기가 거두는 법’이라는 적절한 표현을 사용해 상황을 자연스러운 한 문장으로 나타냈다.\"}", "in_tok": 283, "out_tok": 56}
+{"uid": "idm/076", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 전달되지만 ‘덩달아 떡도 먹는다’는 통용되는 속담이나 관용구가 아니어서 요구를 충족하지 못한다.\"}", "in_tok": 277, "out_tok": 300}
+{"uid": "idm/090", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황을 자연스럽게 설명했지만, 요구된 속담이나 관용구를 사용하지 않아 과제 요건을 충족하지 못했다.\"}", "in_tok": 280, "out_tok": 45}
+{"uid": "idm/087", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘피할 수 없으면 즐겨라’라는 관용적 표현을 문맥에 맞게 자연스럽게 변형해 사용했다.\"}", "in_tok": 282, "out_tok": 198}
+{"uid": "idm/092", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"‘설상가상’을 상황에 맞게 사용했지만 ‘나쁜 일은 겹쳐서 온다더니, 설상가상이라더니’가 의미상 중복되고 다소 부자연스럽다.\"}", "in_tok": 285, "out_tok": 131}
+{"uid": "idm/086", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"상황의 핵심 의미는 전달되지만, 인용한 표현은 일반적으로 정착된 한국어 속담이나 관용구로 보기 어려워 다소 부자연스럽다.\"}", "in_tok": 295, "out_tok": 186}
+{"uid": "idm/091", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"‘이도 저도 아니게 되다’라는 관용적 표현은 상황에 맞지만, 문장 종결이 기본형이라 다소 부자연스럽다.\"}", "in_tok": 299, "out_tok": 217}
+{"uid": "idm/085", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"‘끓는 물 속의 개구리’ 비유는 의미상 상황에 부합하지만, ‘천천히 끓는 물에 개구리처럼’이라는 표현은 정착된 속담이 아니며 문장도 다소 부자연스럽습니다.\"}", "in_tok": 356, "out_tok": 144}
+{"uid": "idm/096", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 그대로 전달했지만, 요구된 속담이나 관용구를 사용하지 않아 과제를 충족하지 못했다.\"}", "in_tok": 281, "out_tok": 42}
+{"uid": "idm/093", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 뜻은 맞지만 ‘미리 준비하면 걱정이 없다’는 일반적인 설명일 뿐, 요구된 ‘유비무환’과 같은 속담이나 관용구를 사용하지 않았다.\"}", "in_tok": 287, "out_tok": 141}
+{"uid": "idm/097", "model": "solar-pro-3", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 맞는 속담인 ‘윗물이 맑아야 아랫물이 맑다’를 사용해 자연스러운 한 문장으로 표현했다.\"}", "in_tok": 298, "out_tok": 47}
+{"uid": "idm/095", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘배보다 배꼽이 크다’는 부수적인 것이 주된 것보다 더 크거나 비용이 과도한 상황을 뜻하므로, 자기 분수에 넘치는 것을 탐내는 사람에 대한 충고로는 관용구 오용이다.\"}", "in_tok": 322, "out_tok": 127}
+{"uid": "idm/094", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"요구된 속담이나 관용구를 사용하지 않고 주어진 상황을 그대로 반복하여 과제를 충족하지 못했다.\"}", "in_tok": 412, "out_tok": 40}
+{"uid": "idm/079", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황 설명만 비정상적으로 반복되어 문장이 완결되지 않았고, 요구된 속담이나 관용구도 사용하지 않았다.\"}", "in_tok": 1640, "out_tok": 43}
+{"uid": "idm/100", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘백 번 연습하면 한 번 성공한다’는 일반적으로 쓰이는 속담이나 관용구가 아니므로 요구를 충족하지 못했다.\"}", "in_tok": 305, "out_tok": 79}
+{"uid": "idm/099", "model": "solar-pro-3", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 정확하지만, 요구된 속담이나 관용구를 사용하지 않고 내용을 그대로 서술했다.\"}", "in_tok": 297, "out_tok": 38}
+{"uid": "idm/098", "model": "solar-pro-3", "score": 1, "raw": "{\"score\":1,\"reason\":\"남에게 준 피해가 자신에게 돌아온다는 핵심은 전달되지만, 관용적으로는 ‘결국 제 발등을 찍는 셈이다’라고 해야 더 자연스럽다.\"}", "in_tok": 298, "out_tok": 240}

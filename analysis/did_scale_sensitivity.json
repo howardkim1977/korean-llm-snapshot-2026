@@ -1,0 +1,311 @@
+{
+ "n_items": 14658,
+ "n_clusters": 68,
+ "B": 2000,
+ "results": {
+  "flagship/v1": {
+   "pp": {
+    "point": 0.0132,
+    "ci95": [
+     -0.0707,
+     0.0904
+    ],
+    "n_boot": 2000
+   },
+   "logit_model": {
+    "point": -0.153,
+    "ci95": [
+     -0.5068,
+     0.2472
+    ],
+    "n_boot": 2000
+   },
+   "logit_pooled": {
+    "point": -0.1644,
+    "ci95": [
+     -0.5027,
+     0.2014
+    ],
+    "n_boot": 2000
+   },
+   "axis_gaps": {
+    "korea": {
+     "pp": 0.1742,
+     "logit_model": 0.9315,
+     "logit_pooled": 0.9176
+    },
+    "general": {
+     "pp": 0.161,
+     "logit_model": 1.0846,
+     "logit_pooled": 1.082
+    }
+   }
+  },
+  "flagship/v2": {
+   "pp": {
+    "point": -0.0054,
+    "ci95": [
+     -0.0823,
+     0.0776
+    ],
+    "n_boot": 2000
+   },
+   "logit_model": {
+    "point": -0.2825,
+    "ci95": [
+     -0.6185,
+     0.1495
+    ],
+    "n_boot": 2000
+   },
+   "logit_pooled": {
+    "point": -0.2923,
+    "ci95": [
+     -0.6154,
+     0.0954
+    ],
+    "n_boot": 2000
+   },
+   "axis_gaps": {
+    "korea": {
+     "pp": 0.1631,
+     "logit_model": 0.8499,
+     "logit_pooled": 0.8361
+    },
+    "general": {
+     "pp": 0.1685,
+     "logit_model": 1.1324,
+     "logit_pooled": 1.1284
+    }
+   }
+  },
+  "flagship/v3": {
+   "pp": {
+    "point": 0.0199,
+    "ci95": [
+     -0.0579,
+     0.104
+    ],
+    "n_boot": 2000
+   },
+   "logit_model": {
+    "point": 0.0743,
+    "ci95": [
+     -0.2586,
+     0.4661
+    ],
+    "n_boot": 2000
+   },
+   "logit_pooled": {
+    "point": 0.0355,
+    "ci95": [
+     -0.2882,
+     0.4107
+    ],
+    "n_boot": 2000
+   },
+   "axis_gaps": {
+    "korea": {
+     "pp": 0.18,
+     "logit_model": 1.0557,
+     "logit_pooled": 1.0179
+    },
+    "general": {
+     "pp": 0.1601,
+     "logit_model": 0.9814,
+     "logit_pooled": 0.9824
+    }
+   }
+  },
+  "flagship/v4": {
+   "pp": {
+    "point": 0.0075,
+    "ci95": [
+     -0.0714,
+     0.1003
+    ],
+    "n_boot": 2000
+   },
+   "logit_model": {
+    "point": -0.0062,
+    "ci95": [
+     -0.3414,
+     0.3689
+    ],
+    "n_boot": 2000
+   },
+   "logit_pooled": {
+    "point": -0.0425,
+    "ci95": [
+     -0.3652,
+     0.323
+    ],
+    "n_boot": 2000
+   },
+   "axis_gaps": {
+    "korea": {
+     "pp": 0.1721,
+     "logit_model": 1.0011,
+     "logit_pooled": 0.9645
+    },
+    "general": {
+     "pp": 0.1645,
+     "logit_model": 1.0073,
+     "logit_pooled": 1.0069
+    }
+   }
+  },
+  "all3/v1": {
+   "pp": {
+    "point": 0.0139,
+    "ci95": [
+     -0.0647,
+     0.0855
+    ],
+    "n_boot": 2000
+   },
+   "logit_model": {
+    "point": -0.1118,
+    "ci95": [
+     -0.4367,
+     0.2474
+    ],
+    "n_boot": 2000
+   },
+   "logit_pooled": {
+    "point": -0.1119,
+    "ci95": [
+     -0.4229,
+     0.2203
+    ],
+    "n_boot": 2000
+   },
+   "axis_gaps": {
+    "korea": {
+     "pp": 0.1573,
+     "logit_model": 0.8214,
+     "logit_pooled": 0.8063
+    },
+    "general": {
+     "pp": 0.1434,
+     "logit_model": 0.9332,
+     "logit_pooled": 0.9181
+    }
+   }
+  },
+  "all3/v2": {
+   "pp": {
+    "point": -0.0034,
+    "ci95": [
+     -0.074,
+     0.0704
+    ],
+    "n_boot": 2000
+   },
+   "logit_model": {
+    "point": -0.2261,
+    "ci95": [
+     -0.5266,
+     0.1418
+    ],
+    "n_boot": 2000
+   },
+   "logit_pooled": {
+    "point": -0.2221,
+    "ci95": [
+     -0.5124,
+     0.1141
+    ],
+    "n_boot": 2000
+   },
+   "axis_gaps": {
+    "korea": {
+     "pp": 0.147,
+     "logit_model": 0.75,
+     "logit_pooled": 0.7365
+    },
+    "general": {
+     "pp": 0.1505,
+     "logit_model": 0.9761,
+     "logit_pooled": 0.9586
+    }
+   }
+  },
+  "all3/v3": {
+   "pp": {
+    "point": 0.0212,
+    "ci95": [
+     -0.0534,
+     0.0968
+    ],
+    "n_boot": 2000
+   },
+   "logit_model": {
+    "point": 0.0801,
+    "ci95": [
+     -0.232,
+     0.4297
+    ],
+    "n_boot": 2000
+   },
+   "logit_pooled": {
+    "point": 0.0568,
+    "ci95": [
+     -0.2372,
+     0.3878
+    ],
+    "n_boot": 2000
+   },
+   "axis_gaps": {
+    "korea": {
+     "pp": 0.1635,
+     "logit_model": 0.9284,
+     "logit_pooled": 0.8958
+    },
+    "general": {
+     "pp": 0.1423,
+     "logit_model": 0.8483,
+     "logit_pooled": 0.8391
+    }
+   }
+  },
+  "all3/v4": {
+   "pp": {
+    "point": 0.0083,
+    "ci95": [
+     -0.0606,
+     0.09
+    ],
+    "n_boot": 2000
+   },
+   "logit_model": {
+    "point": 0.0013,
+    "ci95": [
+     -0.2956,
+     0.3437
+    ],
+    "n_boot": 2000
+   },
+   "logit_pooled": {
+    "point": -0.0207,
+    "ci95": [
+     -0.3003,
+     0.3056
+    ],
+    "n_boot": 2000
+   },
+   "axis_gaps": {
+    "korea": {
+     "pp": 0.1553,
+     "logit_model": 0.8757,
+     "logit_pooled": 0.8438
+    },
+    "general": {
+     "pp": 0.147,
+     "logit_model": 0.8744,
+     "logit_pooled": 0.8645
+    }
+   }
+  }
+ }
+}

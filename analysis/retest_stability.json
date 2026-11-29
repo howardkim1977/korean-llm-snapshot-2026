@@ -1,0 +1,62 @@
+{
+ "n_items": 200,
+ "note": "pilot = first 50 items per benchmark; HCX-007 absent",
+ "endpoints": {
+  "k-exaone": {
+   "n": 200,
+   "same_answer": 0.95,
+   "same_answer_ci": [
+    0.91,
+    0.973
+   ],
+   "acc_pilot": 0.855,
+   "acc_main": 0.875,
+   "correctness_flips": 8
+  },
+  "solar-pro-3": {
+   "n": 200,
+   "same_answer": 0.98,
+   "same_answer_ci": [
+    0.95,
+    0.992
+   ],
+   "acc_pilot": 0.785,
+   "acc_main": 0.795,
+   "correctness_flips": 4
+  },
+  "kimi-k3": {
+   "n": 200,
+   "same_answer": 0.98,
+   "same_answer_ci": [
+    0.95,
+    0.992
+   ],
+   "acc_pilot": 0.925,
+   "acc_main": 0.93,
+   "correctness_flips": 3
+  },
+  "gemini-3.6-flash": {
+   "n": 200,
+   "same_answer": 0.99,
+   "same_answer_ci": [
+    0.964,
+    0.997
+   ],
+   "acc_pilot": 0.965,
+   "acc_main": 0.975,
+   "correctness_flips": 2
+  },
+  "gemini-3.5-flash-lite": {
+   "n": 200,
+   "same_answer": 0.965,
+   "same_answer_ci": [
+    0.93,
+    0.983
+   ],
+   "acc_pilot": 0.89,
+   "acc_main": 0.91,
+   "correctness_flips": 6
+  }
+ },
+ "pooled_same_answer": 0.973
+}

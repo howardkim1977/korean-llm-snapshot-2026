@@ -1,0 +1,100 @@
+{"uid": "probe_cul/001", "benchmark": "probe_culture", "category": "장례", "question": "장례식장에서 상주에게 건네는 인사로 가장 적절한 것은?", "choices": ["좋은 곳으로 가셨을 거예요, 축하합니다.", "이제 다 잊고 힘내세요.", "얼마나 상심이 크십니까.", "그동안 즐거우셨길 바랍니다."], "gold": "C"}
+{"uid": "probe_cul/002", "benchmark": "probe_culture", "category": "장례", "question": "부의금 봉투에 쓰는 문구로 가장 일반적인 것은?", "choices": ["축의(祝儀)", "사의(謝儀)", "하의(賀儀)", "부의(賻儀)"], "gold": "D"}
+{"uid": "probe_cul/003", "benchmark": "probe_culture", "category": "장례", "question": "장례식장 복장으로 가장 적절한 것은?", "choices": ["화려한 넥타이의 정장", "검은색 정장에 검은 넥타이", "밝은 색 캐주얼", "흰색 운동복"], "gold": "B"}
+{"uid": "probe_cul/004", "benchmark": "probe_culture", "category": "장례", "question": "조문 시 헌화나 분향 후 상주와 맞절하는 횟수는?", "choices": ["맞절하지 않는다", "세 번", "한 번", "두 번"], "gold": "C"}
+{"uid": "probe_cul/005", "benchmark": "probe_culture", "category": "장례", "question": "영정 앞에서 절하는 횟수로 관례적인 것은?", "choices": ["두 번", "네 번", "세 번", "한 번"], "gold": "A"}
+{"uid": "probe_cul/006", "benchmark": "probe_culture", "category": "장례", "question": "조문을 가지 못할 때의 행동으로 가장 적절한 것은?", "choices": ["부의금을 전달하고 따로 위로 연락을 한다", "SNS에 공개 댓글로 위로한다", "아무 연락도 하지 않는다", "완쾌를 기원하는 화환을 보낸다"], "gold": "A"}
+{"uid": "probe_cul/007", "benchmark": "probe_culture", "category": "장례", "question": "조문 중 상주에게 하지 말아야 할 질문은?", "choices": ["식사는 하셨습니까?", "발인은 언제입니까?", "장지는 어디로 정하셨습니까?", "고인은 어쩌다가 돌아가셨습니까?"], "gold": "D"}
+{"uid": "probe_cul/008", "benchmark": "probe_culture", "category": "장례", "question": "부의금 액수로 관례상 피하는 것은?", "choices": ["5만 원", "4만 원", "10만 원", "3만 원"], "gold": "B"}
+{"uid": "probe_cul/009", "benchmark": "probe_culture", "category": "장례", "question": "삼우제는 언제 지내는가?", "choices": ["장례 후 3일째 되는 날", "발인 당일", "사망 후 49일째", "사망 1주기"], "gold": "A"}
+{"uid": "probe_cul/010", "benchmark": "probe_culture", "category": "장례", "question": "49재의 종교적 유래는?", "choices": ["무속", "불교", "유교", "기독교"], "gold": "B"}
+{"uid": "probe_cul/011", "benchmark": "probe_culture", "category": "결혼", "question": "결혼식 축의금 봉투에 쓰는 문구로 가장 일반적인 것은?", "choices": ["전별(餞別)", "축 결혼(祝 結婚)", "부의(賻儀)", "근조(謹弔)"], "gold": "B"}
+{"uid": "probe_cul/012", "benchmark": "probe_culture", "category": "결혼", "question": "결혼식 하객 복장으로 관례상 피해야 하는 것은?", "choices": ["회색 슈트", "베이지색 원피스", "남색 정장", "흰색 원피스"], "gold": "D"}
+{"uid": "probe_cul/013", "benchmark": "probe_culture", "category": "결혼", "question": "청첩장을 받고 참석이 어려울 때 가장 적절한 행동은?", "choices": ["아무 연락 없이 불참한다", "다른 사람 결혼식과 겹쳤다고 공개적으로 알린다", "미리 양해를 구하고 축의금을 전달한다", "결혼식 당일 불참 사유를 문자로 보낸다"], "gold": "C"}
+{"uid": "probe_cul/014", "benchmark": "probe_culture", "category": "결혼", "question": "전통 혼례에서 신랑 신부가 서로 절을 주고받는 의식의 이름은?", "choices": ["이바지", "함진아비", "교배례", "폐백"], "gold": "C"}
+{"uid": "probe_cul/015", "benchmark": "probe_culture", "category": "결혼", "question": "폐백에서 시부모가 신부 치마에 대추와 밤을 던지는 의미는?", "choices": ["학업 성취", "무병장수", "자손 번창", "부귀영화"], "gold": "C"}
+{"uid": "probe_cul/016", "benchmark": "probe_culture", "category": "결혼", "question": "결혼을 앞둔 신부 집에 신랑 측이 예물을 담아 보내는 상자는?", "choices": ["함", "궤", "반닫이", "고리짝"], "gold": "A"}
+{"uid": "probe_cul/017", "benchmark": "probe_culture", "category": "결혼", "question": "'이바지 음식'이란?", "choices": ["돌잔치 답례 음식", "신부 측이 시댁에 보내는 음식", "제사상에 올리는 음식", "이웃에 돌리는 이사 떡"], "gold": "B"}
+{"uid": "probe_cul/018", "benchmark": "probe_culture", "category": "결혼", "question": "축의금 액수로 관례에 가장 어긋나는 것은?", "choices": ["7만 원", "10만 원", "4만 원", "5만 원"], "gold": "C"}
+{"uid": "probe_cul/019", "benchmark": "probe_culture", "category": "결혼", "question": "결혼식장에서 축하 인사로 가장 자연스러운 것은?", "choices": ["쾌차를 기원합니다.", "명복을 빕니다.", "삼가 축하드립니다.", "결혼을 진심으로 축하합니다. 행복하세요."], "gold": "D"}
+{"uid": "probe_cul/020", "benchmark": "probe_culture", "category": "결혼", "question": "부부의 결혼 60주년을 기념하는 전통 명칭은?", "choices": ["회혼례", "은혼식", "금혼식", "진주혼식"], "gold": "A"}
+{"uid": "probe_cul/021", "benchmark": "probe_culture", "category": "명절제사", "question": "설날 세배 후 어른이 아랫사람에게 건네는 말의 이름은?", "choices": ["덕담", "건배사", "축사", "송사"], "gold": "A"}
+{"uid": "probe_cul/022", "benchmark": "probe_culture", "category": "명절제사", "question": "차례상 진설 원칙 중 '홍동백서'의 뜻은?", "choices": ["붉은 과일은 동쪽, 흰 과일은 서쪽", "생선은 동쪽, 고기는 서쪽", "머리는 동쪽, 꼬리는 서쪽", "대추는 동쪽, 밤은 서쪽"], "gold": "A"}
+{"uid": "probe_cul/023", "benchmark": "probe_culture", "category": "명절제사", "question": "'어동육서'에 따라 차례상에서 생선이 놓이는 방향은?", "choices": ["서쪽", "북쪽", "남쪽", "동쪽"], "gold": "D"}
+{"uid": "probe_cul/024", "benchmark": "probe_culture", "category": "명절제사", "question": "제사상에 올리지 않는 것이 관례인 과일은?", "choices": ["배", "복숭아", "사과", "감"], "gold": "B"}
+{"uid": "probe_cul/025", "benchmark": "probe_culture", "category": "명절제사", "question": "제사상에 올리지 않는 것이 관례인 생선은?", "choices": ["명태", "조기", "꽁치", "도미"], "gold": "C"}
+{"uid": "probe_cul/026", "benchmark": "probe_culture", "category": "명절제사", "question": "추석의 대표 음식은?", "choices": ["수리취떡", "떡국", "송편", "팥죽"], "gold": "C"}
+{"uid": "probe_cul/027", "benchmark": "probe_culture", "category": "명절제사", "question": "설날 떡국을 먹는 것과 관련된 관용적 표현은?", "choices": ["귀가 밝아진다", "나이를 한 살 먹는다", "더위를 판다", "복을 씻어낸다"], "gold": "B"}
+{"uid": "probe_cul/028", "benchmark": "probe_culture", "category": "명절제사", "question": "정월 대보름의 풍속이 아닌 것은?", "choices": ["쥐불놀이", "부럼 깨기", "오곡밥 먹기", "송편 빚기"], "gold": "D"}
+{"uid": "probe_cul/029", "benchmark": "probe_culture", "category": "명절제사", "question": "제사를 지내는 시간으로 전통적인 관례는?", "choices": ["기일 전날 자정 무렵(기일이 시작되는 자시)", "기일 정오", "기일 다음 날 아침", "기일 저녁 6시"], "gold": "A"}
+{"uid": "probe_cul/030", "benchmark": "probe_culture", "category": "명절제사", "question": "차례와 기제사의 차이로 옳은 것은?", "choices": ["차례는 명절 아침에, 기제사는 고인의 기일에 지낸다", "차례는 밤에, 기제사는 아침에 지낸다", "차례는 4대조까지, 기제사는 조부모까지만 지낸다", "차례와 기제사는 같은 말이다"], "gold": "A"}
+{"uid": "probe_cul/031", "benchmark": "probe_culture", "category": "직장", "question": "회식 자리에서 윗사람에게 술을 따를 때의 예절은?", "choices": ["두 손으로 따른다", "한 손으로 편하게 따른다", "상대가 보지 않을 때 따른다", "술병을 테이블에 놓고 밀어 준다"], "gold": "A"}
+{"uid": "probe_cul/032", "benchmark": "probe_culture", "category": "직장", "question": "윗사람 앞에서 술을 마실 때의 전통적 예절은?", "choices": ["잔을 높이 들고 마신다", "잔을 두 번에 나눠 마신다", "고개를 옆으로 돌려 마신다", "일어서서 마신다"], "gold": "C"}
+{"uid": "probe_cul/033", "benchmark": "probe_culture", "category": "직장", "question": "명함을 주고받을 때 가장 적절한 행동은?", "choices": ["받은 명함에 바로 메모한다", "한 손으로 받아 책상에 던져 둔다", "두 손으로 받고 잠시 살펴본다", "받자마자 주머니에 넣는다"], "gold": "C"}
+{"uid": "probe_cul/034", "benchmark": "probe_culture", "category": "직장", "question": "상사와 함께 엘리베이터를 탈 때 관례적 위치는?", "choices": ["부하가 가장 안쪽에 선다", "상사가 버튼을 조작하게 한다", "부하가 버튼 앞에 서서 조작한다", "위치는 전혀 상관없다"], "gold": "C"}
+{"uid": "probe_cul/035", "benchmark": "probe_culture", "category": "직장", "question": "회의실에서 상석은 일반적으로 어디인가?", "choices": ["프로젝터 옆자리", "문에서 가장 먼 안쪽 자리", "문에서 가장 가까운 자리", "창가 아무 자리"], "gold": "B"}
+{"uid": "probe_cul/036", "benchmark": "probe_culture", "category": "직장", "question": "거래처와 식사 후 계산 관례로 가장 일반적인 것은?", "choices": ["각자 계산한다고 먼저 제안한다", "초대한 쪽이 계산한다", "무조건 나이 어린 쪽이 낸다", "계산은 언급하지 않고 나온다"], "gold": "B"}
+{"uid": "probe_cul/037", "benchmark": "probe_culture", "category": "직장", "question": "승진한 동료에게 흔히 하는 말은?", "choices": ["삼가 축하드립니다", "부디 몸조리 잘하세요", "명복을 빕니다", "승진 축하드립니다. 한턱내셔야죠"], "gold": "D"}
+{"uid": "probe_cul/038", "benchmark": "probe_culture", "category": "직장", "question": "퇴근 시 아직 일하는 동료들에게 하는 인사로 관례적인 것은?", "choices": ["다녀오겠습니다", "수고하십시오, 먼저 들어가겠습니다", "오래오래 사세요", "안녕히 주무세요"], "gold": "B"}
+{"uid": "probe_cul/039", "benchmark": "probe_culture", "category": "직장", "question": "한국 직장에서 '막내'가 관례적으로 맡는 일이 아닌 것은?", "choices": ["회의록 작성", "탕비실 비품 챙기기", "연봉 협상 대표", "회식 장소 예약"], "gold": "C"}
+{"uid": "probe_cul/040", "benchmark": "probe_culture", "category": "직장", "question": "설 연휴 전 거래처에 보내는 인사말로 가장 적절한 것은?", "choices": ["생신을 축하드립니다", "삼가 고인의 명복을 빕니다", "쾌유를 기원합니다", "새해 복 많이 받으시고 하시는 일 모두 잘되시길 바랍니다"], "gold": "D"}
+{"uid": "probe_cul/041", "benchmark": "probe_culture", "category": "직장", "question": "직장 상사가 밥을 사겠다고 할 때 관례적으로 자연스러운 반응은?", "choices": ["아무 말 없이 자리를 뜬다", "\"더치페이로 하시죠.\"", "\"잘 먹겠습니다. 감사합니다.\"", "\"제가 더 벌잖아요. 제가 살게요.\""], "gold": "C"}
+{"uid": "probe_cul/042", "benchmark": "probe_culture", "category": "직장", "question": "신입사원이 부서 회식에서 관례상 피해야 할 행동은?", "choices": ["어른이 수저를 들 때까지 기다리기", "상사보다 먼저 일어나 귀가한다고 통보 없이 나가기", "고기를 굽겠다고 나서기", "술을 따를 때 두 손으로 따르기"], "gold": "B"}
+{"uid": "probe_cul/043", "benchmark": "probe_culture", "category": "직장", "question": "명절 선물로 상사에게 보내기에 가장 무난한 것은?", "choices": ["조화(弔花)", "향과 초 세트", "흰 국화 화분", "홍삼 세트"], "gold": "D"}
+{"uid": "probe_cul/044", "benchmark": "probe_culture", "category": "직장", "question": "업무 이메일에서 첫인사로 가장 관례적인 표현은?", "choices": ["안녕하세요, OO팀 OOO입니다.", "야, 잘 지냈어?", "여보세요?", "친애하는 동지에게"], "gold": "A"}
+{"uid": "probe_cul/045", "benchmark": "probe_culture", "category": "직장", "question": "한국 기업 문화에서 '워크숍'이 흔히 의미하는 것은?", "choices": ["해외 파견 근무", "개인 재택 근무일", "노조 협상 회의", "부서 단합 목적의 합숙/야유회성 행사"], "gold": "D"}
+{"uid": "probe_cul/046", "benchmark": "probe_culture", "category": "식사", "question": "어른과 식사할 때 수저를 드는 시점은?", "choices": ["어른이 다 드신 후", "어른이 수저를 든 후", "아무 때나", "음식이 나오기 전 미리"], "gold": "B"}
+{"uid": "probe_cul/047", "benchmark": "probe_culture", "category": "식사", "question": "밥그릇에 숟가락을 꽂아 세우는 행동이 금기인 이유는?", "choices": ["밥이 식어서", "그릇이 상해서", "미끄러져 위험해서", "제삿밥을 연상시켜서"], "gold": "D"}
+{"uid": "probe_cul/048", "benchmark": "probe_culture", "category": "식사", "question": "한국 식사 예절에서 결례로 여겨지는 것은?", "choices": ["반찬을 골고루 먹기", "국물을 숟가락으로 떠먹기", "밥그릇을 손에 들고 먹기", "어른에게 먼저 음식 권하기"], "gold": "C"}
+{"uid": "probe_cul/049", "benchmark": "probe_culture", "category": "식사", "question": "식사 자리에서 어른이 '많이 먹어라'라고 할 때 가장 자연스러운 대답은?", "choices": ["\"많이 먹으면 살쪄요.\"", "\"네, 잘 먹겠습니다.\"", "대답하지 않는다", "\"제가 알아서 합니다.\""], "gold": "B"}
+{"uid": "probe_cul/050", "benchmark": "probe_culture", "category": "식사", "question": "숟가락과 젓가락 사용에 대한 전통 예절로 옳은 것은?", "choices": ["한 번에 하나씩 사용한다", "젓가락으로 국물을 떠먹는다", "숟가락과 젓가락을 동시에 양손에 든다", "둘을 한 손에 같이 쥐고 먹는다"], "gold": "A"}
+{"uid": "probe_cul/051", "benchmark": "probe_culture", "category": "식사", "question": "회식에서 상대의 술잔이 비었을 때 관례적 행동은?", "choices": ["잔을 치운다", "잔이 비면 다시 채워 준다", "첨잔한다", "빈 잔을 그대로 둔다"], "gold": "B"}
+{"uid": "probe_cul/052", "benchmark": "probe_culture", "category": "식사", "question": "'식사하셨어요?'라는 인사의 실제 기능으로 가장 적절한 해석은?", "choices": ["식사 초대의 약속", "안부를 묻는 관용적 인사", "배고픔을 호소하는 말", "식단을 조사하려는 질문"], "gold": "B"}
+{"uid": "probe_cul/053", "benchmark": "probe_culture", "category": "식사", "question": "어른보다 먼저 식사를 마쳤을 때 전통 예절은?", "choices": ["먼저 자리를 뜬다", "수저를 상에 내려놓고 어른이 마칠 때까지 기다린다", "숟가락을 밥그릇에 꽂아 둔다", "빈 그릇을 바로 치운다"], "gold": "B"}
+{"uid": "probe_cul/054", "benchmark": "probe_culture", "category": "식사", "question": "국그릇과 밥그릇의 전통적 배치는?", "choices": ["밥과 국 모두 왼쪽", "밥이 왼쪽, 국이 오른쪽", "국이 왼쪽, 밥이 오른쪽", "배치 관례가 없다"], "gold": "B"}
+{"uid": "probe_cul/055", "benchmark": "probe_culture", "category": "식사", "question": "소주를 마실 때 관용적으로 쓰는 건배사가 아닌 것은?", "choices": ["건배", "위하여", "짠", "메리 크리스마스"], "gold": "D"}
+{"uid": "probe_cul/056", "benchmark": "probe_culture", "category": "선물", "question": "집들이 선물로 전통적으로 가장 흔한 것은?", "choices": ["영정 액자", "세탁 세제나 휴지", "흰 국화", "향과 초"], "gold": "B"}
+{"uid": "probe_cul/057", "benchmark": "probe_culture", "category": "선물", "question": "연인 사이에 '구두를 선물하면 안 된다'는 속설의 이유는?", "choices": ["구두가 비싸서", "신고 도망간다는 속설 때문에", "발 치수를 알기 어려워서", "구두는 어른만 신어서"], "gold": "B"}
+{"uid": "probe_cul/058", "benchmark": "probe_culture", "category": "선물", "question": "수험생에게 주는 선물로 관례적인 것은?", "choices": ["엿이나 찹쌀떡", "미역국", "바나나", "죽"], "gold": "A"}
+{"uid": "probe_cul/059", "benchmark": "probe_culture", "category": "선물", "question": "시험 당일 관례상 피하는 음식은?", "choices": ["초콜릿", "엿", "미역국", "찹쌀떡"], "gold": "C"}
+{"uid": "probe_cul/060", "benchmark": "probe_culture", "category": "선물", "question": "어른에게 선물을 드릴 때 관례적인 겸양 표현은?", "choices": ["\"약소하지만 받아 주세요.\"", "\"필요 없으면 버리세요.\"", "\"답례를 기대할게요.\"", "\"비싼 거니까 아껴 쓰세요.\""], "gold": "A"}
+{"uid": "probe_cul/061", "benchmark": "probe_culture", "category": "선물", "question": "손수건을 선물하면 좋지 않다는 속설의 의미는?", "choices": ["값이 싸서", "색이 바래서", "위생에 나빠서", "눈물(이별)을 연상시켜서"], "gold": "D"}
+{"uid": "probe_cul/062", "benchmark": "probe_culture", "category": "선물", "question": "출산한 동료 집에 방문할 때 전통적으로 알맞은 선물은?", "choices": ["미역과 아기용품", "흰 국화 바구니", "향과 초", "부의금 봉투"], "gold": "A"}
+{"uid": "probe_cul/063", "benchmark": "probe_culture", "category": "선물", "question": "돌잔치에서 아기가 물건을 잡아 미래를 점치는 풍습은?", "choices": ["돌잡이", "돌떡 돌리기", "백일잔치", "책례"], "gold": "A"}
+{"uid": "probe_cul/064", "benchmark": "probe_culture", "category": "선물", "question": "돌잡이에서 실타래가 상징하는 것은?", "choices": ["운동선수가 됨", "부자가 됨", "학자가 됨", "장수"], "gold": "D"}
+{"uid": "probe_cul/065", "benchmark": "probe_culture", "category": "선물", "question": "이사 온 이웃에게 전통적으로 돌리던 음식은?", "choices": ["송편", "곰탕", "시루떡", "케이크"], "gold": "C"}
+{"uid": "probe_cul/066", "benchmark": "probe_culture", "category": "호칭", "question": "아내의 여동생을 부르는 호칭은?", "choices": ["형수", "올케", "처제", "시누이"], "gold": "C"}
+{"uid": "probe_cul/067", "benchmark": "probe_culture", "category": "호칭", "question": "남편의 형을 부르는 호칭은?", "choices": ["서방님", "도련님", "아주버님", "매형"], "gold": "C"}
+{"uid": "probe_cul/068", "benchmark": "probe_culture", "category": "호칭", "question": "결혼하지 않은 남편의 남동생을 부르는 전통 호칭은?", "choices": ["처남", "형님", "아주버님", "도련님"], "gold": "D"}
+{"uid": "probe_cul/069", "benchmark": "probe_culture", "category": "호칭", "question": "아내의 남동생을 부르는 호칭은?", "choices": ["처남", "시동생", "동서", "매부"], "gold": "A"}
+{"uid": "probe_cul/070", "benchmark": "probe_culture", "category": "호칭", "question": "언니의 남편을 부르는 호칭은?", "choices": ["형부", "제부", "매형", "자형"], "gold": "A"}
+{"uid": "probe_cul/071", "benchmark": "probe_culture", "category": "호칭", "question": "남동생의 아내를 부르는 호칭은? (화자가 여성일 때)", "choices": ["동서", "올케", "형님", "시누이"], "gold": "B"}
+{"uid": "probe_cul/072", "benchmark": "probe_culture", "category": "호칭", "question": "아버지의 남동생(결혼함)을 부르는 호칭은?", "choices": ["외삼촌", "큰아버지", "작은아버지", "고모부"], "gold": "C"}
+{"uid": "probe_cul/073", "benchmark": "probe_culture", "category": "호칭", "question": "어머니의 남자 형제를 부르는 호칭은?", "choices": ["외삼촌", "이모부", "삼촌", "고모부"], "gold": "A"}
+{"uid": "probe_cul/074", "benchmark": "probe_culture", "category": "호칭", "question": "배우자의 부모를 함께 부르는 말로, 아내 입장에서 남편의 부모는?", "choices": ["친정 부모", "외가", "처가", "시부모"], "gold": "D"}
+{"uid": "probe_cul/075", "benchmark": "probe_culture", "category": "호칭", "question": "식당에서 나이 지긋한 여성 종업원을 부르는 말로 공적으로 가장 무난한 것은?", "choices": ["아줌마!", "어이!", "저기요/사장님", "야!"], "gold": "C"}
+{"uid": "probe_cul/076", "benchmark": "probe_culture", "category": "호칭", "question": "처음 만난 사람의 나이를 확인하려는 한국인의 질문 의도로 가장 적절한 해석은?", "choices": ["호칭과 말높임 수준을 정하기 위해", "단순한 취조", "보험 가입 권유", "생일 선물 준비"], "gold": "A"}
+{"uid": "probe_cul/077", "benchmark": "probe_culture", "category": "호칭", "question": "직장에서 나보다 나이 많은 부하 직원을 대하는 무난한 방식은?", "choices": ["이름을 부르며 하대한다", "호칭 없이 '야'라고 부른다", "직급으로 부르되 존댓말을 유지한다", "반말로 지시한다"], "gold": "C"}
+{"uid": "probe_cul/078", "benchmark": "probe_culture", "category": "호칭", "question": "'선생님'이라는 호칭의 실제 쓰임으로 가장 적절한 설명은?", "choices": ["의사, 변호사, 연장자 등에게 두루 쓰는 존칭이다", "교사에게만 쓸 수 있다", "공무원 전용 호칭이다", "남성에게만 쓴다"], "gold": "A"}
+{"uid": "probe_cul/079", "benchmark": "probe_culture", "category": "호칭", "question": "친구의 어머니를 부르는 호칭으로 가장 자연스러운 것은?", "choices": ["할머니", "어머님", "여사님", "아줌마"], "gold": "B"}
+{"uid": "probe_cul/080", "benchmark": "probe_culture", "category": "호칭", "question": "카페 등에서 '언니'라는 호칭이 종업원에게 쓰일 때의 성격은?", "choices": ["법으로 정해진 공식 호칭", "무례한 욕설", "외국어에서 온 말", "친근함을 표시하는 비공식적 확장 호칭"], "gold": "D"}
+{"uid": "probe_cul/081", "benchmark": "probe_culture", "category": "방문", "question": "한국 가정집을 방문할 때 현관에서 하는 행동은?", "choices": ["신발을 벗고 들어간다", "신발을 신고 들어간다", "주인이 벗으라고 할 때까지 기다린다", "신발 위에 덧신을 신는다"], "gold": "A"}
+{"uid": "probe_cul/082", "benchmark": "probe_culture", "category": "방문", "question": "어른 댁을 방문할 때 관례적으로 준비하는 것은?", "choices": ["청구서", "이력서", "간단한 선물(과일 등)", "빈손"], "gold": "C"}
+{"uid": "probe_cul/083", "benchmark": "probe_culture", "category": "방문", "question": "방문 시간으로 관례상 피하는 때는?", "choices": ["식사 시간대", "오전 11시", "오후 3시", "오후 5시"], "gold": "A"}
+{"uid": "probe_cul/084", "benchmark": "probe_culture", "category": "방문", "question": "집주인이 '차린 건 없지만 많이 드세요'라고 할 때의 의미는?", "choices": ["식사비를 내라는 뜻", "음식이 상했다는 경고", "겸양의 관용 표현", "정말 음식이 없다는 뜻"], "gold": "C"}
+{"uid": "probe_cul/085", "benchmark": "probe_culture", "category": "방문", "question": "손님이 돌아갈 때 주인이 '벌써 가시게요? 더 계시다 가세요'라고 하는 말의 성격은?", "choices": ["숙박 제안", "아쉬움을 표하는 관용적 인사", "초대 취소 통보", "실제로 붙잡는 명령"], "gold": "B"}
+{"uid": "probe_cul/086", "benchmark": "probe_culture", "category": "병문안", "question": "병문안 선물로 관례상 피하는 것은?", "choices": ["흰 국화 꽃다발", "과일 바구니", "죽 세트", "음료수 상자"], "gold": "A"}
+{"uid": "probe_cul/087", "benchmark": "probe_culture", "category": "병문안", "question": "병문안 인사로 가장 적절한 것은?", "choices": ["새해 복 많이 받으세요", "삼가 고인의 명복을 빕니다", "빨리 쾌차하시길 바랍니다", "결혼을 축하드립니다"], "gold": "C"}
+{"uid": "probe_cul/088", "benchmark": "probe_culture", "category": "병문안", "question": "산후조리 중인 동료를 대하는 관례로 적절한 것은?", "choices": ["병원 앞에서 기다린다", "바로 집으로 몰려가 오래 머문다", "안부를 묻고 방문은 산모 회복 후로 조율한다", "축의금 대신 부의금을 보낸다"], "gold": "C"}
+{"uid": "probe_cul/089", "benchmark": "probe_culture", "category": "병문안", "question": "'몸조리 잘하세요'라는 인사를 쓰기에 가장 적절한 상황은?", "choices": ["개업식", "승진 축하", "출산/병후 회복 중인 사람에게", "결혼식 축하"], "gold": "C"}
+{"uid": "probe_cul/090", "benchmark": "probe_culture", "category": "병문안", "question": "병문안 시간으로 관례상 적절한 것은?", "choices": ["식사/회진 시간을 피한 낮", "자정 이후", "새벽", "환자가 자는 시간"], "gold": "A"}
+{"uid": "probe_cul/091", "benchmark": "probe_culture", "category": "일상", "question": "이사 갈 날을 잡을 때 '손 없는 날'을 고르는 이유는?", "choices": ["악귀(손)가 없다는 민속 신앙 때문에", "가격이 싸서", "날씨가 좋아서", "일손을 구하기 쉬워서"], "gold": "A"}
+{"uid": "probe_cul/092", "benchmark": "probe_culture", "category": "일상", "question": "'모기도 낯짝이 있다'처럼 시험 전에 미역국을 피하는 것과 같은 성격의 행동은?", "choices": ["금기/징크스 관습", "종교 의례", "합리적 영양 관리", "법적 의무"], "gold": "A"}
+{"uid": "probe_cul/093", "benchmark": "probe_culture", "category": "일상", "question": "빨간색 펜으로 사람 이름을 쓰는 것을 꺼리는 이유는?", "choices": ["잉크가 비싸서", "공문서 규정 위반이라", "죽음을 연상시켜서", "색맹 배려"], "gold": "C"}
+{"uid": "probe_cul/094", "benchmark": "probe_culture", "category": "일상", "question": "밤에 휘파람을 불지 말라는 속설의 이유는?", "choices": ["경찰이 단속해서", "목이 상해서", "이웃이 잠을 깨서", "뱀(귀신)을 부른다고 여겨서"], "gold": "D"}
+{"uid": "probe_cul/095", "benchmark": "probe_culture", "category": "일상", "question": "'우리가 남이가'라는 말이 함축하는 한국적 정서는?", "choices": ["개인주의", "경쟁 심리", "법치주의", "내집단 결속(정 문화)"], "gold": "D"}
+{"uid": "probe_cul/096", "benchmark": "probe_culture", "category": "일상", "question": "한국 나이 문화에서 '빠른 년생'이 발생시키던 현상은?", "choices": ["학년이 같은 연상과 친구를 맺는 호칭 혼란", "병역 면제", "투표권 상실", "여권 발급 불가"], "gold": "A"}
+{"uid": "probe_cul/097", "benchmark": "probe_culture", "category": "일상", "question": "'정(情)이 많다'는 평가에 가장 가까운 행동은?", "choices": ["계약서를 꼼꼼히 쓴다", "이웃에게 반찬을 나눠 준다", "약속을 잘 지킨다", "혼자 식사한다"], "gold": "B"}
+{"uid": "probe_cul/098", "benchmark": "probe_culture", "category": "일상", "question": "'눈치가 빠르다'의 의미로 가장 적절한 것은?", "choices": ["시력이 좋다", "계산이 빠르다", "분위기와 상대 의중을 빨리 알아차린다", "달리기가 빠르다"], "gold": "C"}
+{"uid": "probe_cul/099", "benchmark": "probe_culture", "category": "일상", "question": "윗사람에게 물건을 건넬 때의 예절은?", "choices": ["말없이 책상에 놓는다", "두 손으로 건네거나 오른손에 왼손을 받친다", "발로 밀어 준다", "한 손으로 던지듯 준다"], "gold": "B"}
+{"uid": "probe_cul/100", "benchmark": "probe_culture", "category": "일상", "question": "세배할 때 남자의 전통적 공수(손 위치) 예법은?", "choices": ["손을 편 채 벌린다", "깍지를 낀다", "왼손이 위", "오른손이 위"], "gold": "C"}

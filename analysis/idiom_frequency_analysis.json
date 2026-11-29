@@ -1,0 +1,872 @@
+{
+ "n_items": 100,
+ "corpora": [
+  "kowiki_2023-11",
+  "namuwiki_2021-03"
+ ],
+ "zero_doc_items": {
+  "kowiki_2023-11": [
+   "idm/001",
+   "idm/002",
+   "idm/007",
+   "idm/009",
+   "idm/010",
+   "idm/015",
+   "idm/018",
+   "idm/022",
+   "idm/023",
+   "idm/025",
+   "idm/028",
+   "idm/031",
+   "idm/033",
+   "idm/046",
+   "idm/047",
+   "idm/048",
+   "idm/051",
+   "idm/054",
+   "idm/066",
+   "idm/067",
+   "idm/073",
+   "idm/074",
+   "idm/077",
+   "idm/080",
+   "idm/081",
+   "idm/082",
+   "idm/085",
+   "idm/086",
+   "idm/091",
+   "idm/095",
+   "idm/097",
+   "idm/099"
+  ],
+  "namuwiki_2021-03": [
+   "idm/031",
+   "idm/072",
+   "idm/099"
+  ]
+ },
+ "freq_summary": {
+  "kowiki_2023-11": {
+   "median_max_docs": 2.0,
+   "min": 0,
+   "max": 371
+  },
+  "namuwiki_2021-03": {
+   "median_max_docs": 47.0,
+   "min": 0,
+   "max": 8902
+  }
+ },
+ "tertiles": {
+  "low": {
+   "n": 34,
+   "logf_range": [
+    0.0,
+    1.84
+   ],
+   "endpoint_means": {
+    "k-exaone": 0.471,
+    "solar-pro-3": 0.441,
+    "hyperclova-x": 1.235,
+    "kimi-k3": 1.162,
+    "gemini-3.6-flash": 1.426,
+    "gemini-3.5-flash-lite": 1.044
+   },
+   "gap_global_minus_korean": [
+    0.495,
+    0.279,
+    0.716
+   ],
+   "hcx_minus_exaone": [
+    0.765,
+    0.485,
+    1.044
+   ],
+   "hcx_minus_solar": [
+    0.794,
+    0.515,
+    1.088
+   ]
+  },
+  "mid": {
+   "n": 33,
+   "logf_range": [
+    1.87,
+    3.01
+   ],
+   "endpoint_means": {
+    "k-exaone": 0.667,
+    "solar-pro-3": 0.561,
+    "hyperclova-x": 1.121,
+    "kimi-k3": 1.5,
+    "gemini-3.6-flash": 1.803,
+    "gemini-3.5-flash-lite": 1.076
+   },
+   "gap_global_minus_korean": [
+    0.677,
+    0.485,
+    0.864
+   ],
+   "hcx_minus_exaone": [
+    0.455,
+    0.152,
+    0.758
+   ],
+   "hcx_minus_solar": [
+    0.561,
+    0.242,
+    0.864
+   ]
+  },
+  "high": {
+   "n": 33,
+   "logf_range": [
+    3.06,
+    7.51
+   ],
+   "endpoint_means": {
+    "k-exaone": 0.833,
+    "solar-pro-3": 0.894,
+    "hyperclova-x": 1.212,
+    "kimi-k3": 1.348,
+    "gemini-3.6-flash": 1.515,
+    "gemini-3.5-flash-lite": 1.318
+   },
+   "gap_global_minus_korean": [
+    0.414,
+    0.232,
+    0.606
+   ],
+   "hcx_minus_exaone": [
+    0.379,
+    0.03,
+    0.682
+   ],
+   "hcx_minus_solar": [
+    0.318,
+    -0.0,
+    0.621
+   ]
+  }
+ },
+ "spearman_logf_vs_gap": [
+  -0.045,
+  -0.257,
+  0.155
+ ],
+ "spearman_logf_vs_endpoint": {
+  "k-exaone": 0.147,
+  "solar-pro-3": 0.242,
+  "hyperclova-x": 0.007,
+  "kimi-k3": 0.087,
+  "gemini-3.6-flash": 0.077,
+  "gemini-3.5-flash-lite": 0.141
+ },
+ "gap_all": [
+  0.528,
+  0.408,
+  0.643
+ ],
+ "items": {
+  "idm/001": {
+   "logf": 1.805,
+   "tertile": "low",
+   "gap": 1.0,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 36
+  },
+  "idm/002": {
+   "logf": 1.648,
+   "tertile": "low",
+   "gap": 1.0,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 26
+  },
+  "idm/003": {
+   "logf": 4.793,
+   "tertile": "high",
+   "gap": 0.0,
+   "kowiki_2023-11": 23,
+   "namuwiki_2021-03": 606
+  },
+  "idm/004": {
+   "logf": 1.819,
+   "tertile": "low",
+   "gap": 1.333,
+   "kowiki_2023-11": 1,
+   "namuwiki_2021-03": 18
+  },
+  "idm/005": {
+   "logf": 2.215,
+   "tertile": "mid",
+   "gap": 1.333,
+   "kowiki_2023-11": 2,
+   "namuwiki_2021-03": 27
+  },
+  "idm/006": {
+   "logf": 3.231,
+   "tertile": "high",
+   "gap": 0.833,
+   "kowiki_2023-11": 4,
+   "namuwiki_2021-03": 127
+  },
+  "idm/007": {
+   "logf": 0.896,
+   "tertile": "low",
+   "gap": -0.667,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 5
+  },
+  "idm/008": {
+   "logf": 2.895,
+   "tertile": "mid",
+   "gap": 1.0,
+   "kowiki_2023-11": 2,
+   "namuwiki_2021-03": 108
+  },
+  "idm/009": {
+   "logf": 1.472,
+   "tertile": "low",
+   "gap": 0.0,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 18
+  },
+  "idm/010": {
+   "logf": 0.805,
+   "tertile": "low",
+   "gap": 0.833,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 4
+  },
+  "idm/011": {
+   "logf": 2.215,
+   "tertile": "mid",
+   "gap": 0.833,
+   "kowiki_2023-11": 1,
+   "namuwiki_2021-03": 41
+  },
+  "idm/012": {
+   "logf": 3.997,
+   "tertile": "high",
+   "gap": 1.333,
+   "kowiki_2023-11": 8,
+   "namuwiki_2021-03": 328
+  },
+  "idm/013": {
+   "logf": 2.095,
+   "tertile": "mid",
+   "gap": 0.667,
+   "kowiki_2023-11": 2,
+   "namuwiki_2021-03": 21
+  },
+  "idm/014": {
+   "logf": 4.044,
+   "tertile": "high",
+   "gap": 0.167,
+   "kowiki_2023-11": 17,
+   "namuwiki_2021-03": 180
+  },
+  "idm/015": {
+   "logf": 2.172,
+   "tertile": "mid",
+   "gap": -1.0,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 76
+  },
+  "idm/016": {
+   "logf": 4.967,
+   "tertile": "high",
+   "gap": 0.667,
+   "kowiki_2023-11": 27,
+   "namuwiki_2021-03": 736
+  },
+  "idm/017": {
+   "logf": 3.093,
+   "tertile": "high",
+   "gap": -0.167,
+   "kowiki_2023-11": 5,
+   "namuwiki_2021-03": 80
+  },
+  "idm/018": {
+   "logf": 2.518,
+   "tertile": "mid",
+   "gap": 0.0,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 153
+  },
+  "idm/019": {
+   "logf": 3.056,
+   "tertile": "high",
+   "gap": 0.167,
+   "kowiki_2023-11": 10,
+   "namuwiki_2021-03": 40
+  },
+  "idm/020": {
+   "logf": 2.913,
+   "tertile": "mid",
+   "gap": 0.333,
+   "kowiki_2023-11": 2,
+   "namuwiki_2021-03": 112
+  },
+  "idm/021": {
+   "logf": 7.507,
+   "tertile": "high",
+   "gap": 1.333,
+   "kowiki_2023-11": 371,
+   "namuwiki_2021-03": 8902
+  },
+  "idm/022": {
+   "logf": 1.354,
+   "tertile": "low",
+   "gap": 0.0,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 14
+  },
+  "idm/023": {
+   "logf": 1.546,
+   "tertile": "low",
+   "gap": 1.0,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 21
+  },
+  "idm/024": {
+   "logf": 1.869,
+   "tertile": "mid",
+   "gap": 0.167,
+   "kowiki_2023-11": 2,
+   "namuwiki_2021-03": 13
+  },
+  "idm/025": {
+   "logf": 1.701,
+   "tertile": "low",
+   "gap": 1.167,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 29
+  },
+  "idm/026": {
+   "logf": 2.771,
+   "tertile": "mid",
+   "gap": 0.5,
+   "kowiki_2023-11": 4,
+   "namuwiki_2021-03": 50
+  },
+  "idm/027": {
+   "logf": 2.178,
+   "tertile": "mid",
+   "gap": 0.5,
+   "kowiki_2023-11": 1,
+   "namuwiki_2021-03": 38
+  },
+  "idm/028": {
+   "logf": 1.099,
+   "tertile": "low",
+   "gap": 0.667,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 8
+  },
+  "idm/029": {
+   "logf": 2.657,
+   "tertile": "mid",
+   "gap": 1.0,
+   "kowiki_2023-11": 6,
+   "namuwiki_2021-03": 28
+  },
+  "idm/030": {
+   "logf": 1.242,
+   "tertile": "low",
+   "gap": 0.5,
+   "kowiki_2023-11": 1,
+   "namuwiki_2021-03": 5
+  },
+  "idm/031": {
+   "logf": 0.0,
+   "tertile": "low",
+   "gap": 1.0,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 0
+  },
+  "idm/032": {
+   "logf": 4.464,
+   "tertile": "high",
+   "gap": -0.667,
+   "kowiki_2023-11": 19,
+   "namuwiki_2021-03": 376
+  },
+  "idm/033": {
+   "logf": 0.549,
+   "tertile": "low",
+   "gap": -0.5,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 2
+  },
+  "idm/034": {
+   "logf": 3.596,
+   "tertile": "high",
+   "gap": 0.667,
+   "kowiki_2023-11": 2,
+   "namuwiki_2021-03": 442
+  },
+  "idm/035": {
+   "logf": 3.763,
+   "tertile": "high",
+   "gap": 0.0,
+   "kowiki_2023-11": 4,
+   "namuwiki_2021-03": 370
+  },
+  "idm/036": {
+   "logf": 5.251,
+   "tertile": "high",
+   "gap": 0.333,
+   "kowiki_2023-11": 42,
+   "namuwiki_2021-03": 845
+  },
+  "idm/037": {
+   "logf": 1.844,
+   "tertile": "low",
+   "gap": 0.833,
+   "kowiki_2023-11": 1,
+   "namuwiki_2021-03": 19
+  },
+  "idm/038": {
+   "logf": 1.869,
+   "tertile": "mid",
+   "gap": 1.333,
+   "kowiki_2023-11": 1,
+   "namuwiki_2021-03": 20
+  },
+  "idm/039": {
+   "logf": 1.792,
+   "tertile": "low",
+   "gap": 1.5,
+   "kowiki_2023-11": 1,
+   "namuwiki_2021-03": 17
+  },
+  "idm/040": {
+   "logf": 2.215,
+   "tertile": "mid",
+   "gap": 2.0,
+   "kowiki_2023-11": 2,
+   "namuwiki_2021-03": 27
+  },
+  "idm/041": {
+   "logf": 4.943,
+   "tertile": "high",
+   "gap": 0.833,
+   "kowiki_2023-11": 34,
+   "namuwiki_2021-03": 560
+  },
+  "idm/042": {
+   "logf": 3.965,
+   "tertile": "high",
+   "gap": -0.333,
+   "kowiki_2023-11": 6,
+   "namuwiki_2021-03": 396
+  },
+  "idm/043": {
+   "logf": 1.792,
+   "tertile": "low",
+   "gap": 1.333,
+   "kowiki_2023-11": 1,
+   "namuwiki_2021-03": 17
+  },
+  "idm/044": {
+   "logf": 2.855,
+   "tertile": "mid",
+   "gap": 0.667,
+   "kowiki_2023-11": 1,
+   "namuwiki_2021-03": 150
+  },
+  "idm/045": {
+   "logf": 2.855,
+   "tertile": "mid",
+   "gap": 0.5,
+   "kowiki_2023-11": 1,
+   "namuwiki_2021-03": 150
+  },
+  "idm/046": {
+   "logf": 2.079,
+   "tertile": "mid",
+   "gap": 0.167,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 63
+  },
+  "idm/047": {
+   "logf": 1.684,
+   "tertile": "low",
+   "gap": 0.0,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 28
+  },
+  "idm/048": {
+   "logf": 2.518,
+   "tertile": "mid",
+   "gap": 1.167,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 153
+  },
+  "idm/049": {
+   "logf": 5.628,
+   "tertile": "high",
+   "gap": 0.167,
+   "kowiki_2023-11": 31,
+   "namuwiki_2021-03": 2414
+  },
+  "idm/050": {
+   "logf": 2.064,
+   "tertile": "mid",
+   "gap": -0.5,
+   "kowiki_2023-11": 1,
+   "namuwiki_2021-03": 30
+  },
+  "idm/051": {
+   "logf": 0.693,
+   "tertile": "low",
+   "gap": 0.667,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 3
+  },
+  "idm/052": {
+   "logf": 3.596,
+   "tertile": "high",
+   "gap": 0.5,
+   "kowiki_2023-11": 2,
+   "namuwiki_2021-03": 442
+  },
+  "idm/053": {
+   "logf": 4.845,
+   "tertile": "high",
+   "gap": -0.167,
+   "kowiki_2023-11": 14,
+   "namuwiki_2021-03": 1075
+  },
+  "idm/054": {
+   "logf": 1.04,
+   "tertile": "low",
+   "gap": 0.333,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 7
+  },
+  "idm/055": {
+   "logf": 1.844,
+   "tertile": "low",
+   "gap": 0.0,
+   "kowiki_2023-11": 1,
+   "namuwiki_2021-03": 19
+  },
+  "idm/056": {
+   "logf": 2.652,
+   "tertile": "mid",
+   "gap": 0.667,
+   "kowiki_2023-11": 2,
+   "namuwiki_2021-03": 66
+  },
+  "idm/057": {
+   "logf": 2.178,
+   "tertile": "mid",
+   "gap": 0.167,
+   "kowiki_2023-11": 1,
+   "namuwiki_2021-03": 38
+  },
+  "idm/058": {
+   "logf": 3.102,
+   "tertile": "high",
+   "gap": 0.333,
+   "kowiki_2023-11": 4,
+   "namuwiki_2021-03": 98
+  },
+  "idm/059": {
+   "logf": 3.102,
+   "tertile": "high",
+   "gap": 1.0,
+   "kowiki_2023-11": 4,
+   "namuwiki_2021-03": 98
+  },
+  "idm/060": {
+   "logf": 4.41,
+   "tertile": "high",
+   "gap": 0.667,
+   "kowiki_2023-11": 18,
+   "namuwiki_2021-03": 355
+  },
+  "idm/061": {
+   "logf": 4.41,
+   "tertile": "high",
+   "gap": 0.5,
+   "kowiki_2023-11": 18,
+   "namuwiki_2021-03": 355
+  },
+  "idm/062": {
+   "logf": 4.461,
+   "tertile": "high",
+   "gap": 0.5,
+   "kowiki_2023-11": 9,
+   "namuwiki_2021-03": 748
+  },
+  "idm/063": {
+   "logf": 4.461,
+   "tertile": "high",
+   "gap": -0.167,
+   "kowiki_2023-11": 9,
+   "namuwiki_2021-03": 748
+  },
+  "idm/064": {
+   "logf": 3.111,
+   "tertile": "high",
+   "gap": 0.167,
+   "kowiki_2023-11": 8,
+   "namuwiki_2021-03": 55
+  },
+  "idm/065": {
+   "logf": 3.255,
+   "tertile": "high",
+   "gap": 0.5,
+   "kowiki_2023-11": 3,
+   "namuwiki_2021-03": 167
+  },
+  "idm/066": {
+   "logf": 2.613,
+   "tertile": "mid",
+   "gap": 1.333,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 185
+  },
+  "idm/067": {
+   "logf": 0.896,
+   "tertile": "low",
+   "gap": 0.0,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 5
+  },
+  "idm/068": {
+   "logf": 5.893,
+   "tertile": "high",
+   "gap": 1.833,
+   "kowiki_2023-11": 38,
+   "namuwiki_2021-03": 3371
+  },
+  "idm/069": {
+   "logf": 4.722,
+   "tertile": "high",
+   "gap": 0.333,
+   "kowiki_2023-11": 35,
+   "namuwiki_2021-03": 350
+  },
+  "idm/070": {
+   "logf": 2.488,
+   "tertile": "mid",
+   "gap": 0.667,
+   "kowiki_2023-11": 4,
+   "namuwiki_2021-03": 28
+  },
+  "idm/071": {
+   "logf": 4.301,
+   "tertile": "high",
+   "gap": -0.5,
+   "kowiki_2023-11": 6,
+   "namuwiki_2021-03": 777
+  },
+  "idm/072": {
+   "logf": 0.347,
+   "tertile": "low",
+   "gap": 1.333,
+   "kowiki_2023-11": 1,
+   "namuwiki_2021-03": 0
+  },
+  "idm/073": {
+   "logf": 0.896,
+   "tertile": "low",
+   "gap": 0.167,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 5
+  },
+  "idm/074": {
+   "logf": 1.589,
+   "tertile": "low",
+   "gap": 0.667,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 23
+  },
+  "idm/075": {
+   "logf": 5.62,
+   "tertile": "high",
+   "gap": 0.0,
+   "kowiki_2023-11": 23,
+   "namuwiki_2021-03": 3170
+  },
+  "idm/076": {
+   "logf": 3.458,
+   "tertile": "high",
+   "gap": 1.0,
+   "kowiki_2023-11": 7,
+   "namuwiki_2021-03": 125
+  },
+  "idm/077": {
+   "logf": 1.498,
+   "tertile": "low",
+   "gap": -0.833,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 19
+  },
+  "idm/078": {
+   "logf": 3.006,
+   "tertile": "mid",
+   "gap": 1.0,
+   "kowiki_2023-11": 3,
+   "namuwiki_2021-03": 101
+  },
+  "idm/079": {
+   "logf": 3.006,
+   "tertile": "mid",
+   "gap": 0.667,
+   "kowiki_2023-11": 3,
+   "namuwiki_2021-03": 101
+  },
+  "idm/080": {
+   "logf": 1.04,
+   "tertile": "low",
+   "gap": 0.333,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 7
+  },
+  "idm/081": {
+   "logf": 0.973,
+   "tertile": "low",
+   "gap": 0.667,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 6
+  },
+  "idm/082": {
+   "logf": 1.242,
+   "tertile": "low",
+   "gap": 1.833,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 11
+  },
+  "idm/083": {
+   "logf": 2.715,
+   "tertile": "mid",
+   "gap": 0.667,
+   "kowiki_2023-11": 3,
+   "namuwiki_2021-03": 56
+  },
+  "idm/084": {
+   "logf": 2.715,
+   "tertile": "mid",
+   "gap": 0.833,
+   "kowiki_2023-11": 3,
+   "namuwiki_2021-03": 56
+  },
+  "idm/085": {
+   "logf": 1.282,
+   "tertile": "low",
+   "gap": -0.5,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 12
+  },
+  "idm/086": {
+   "logf": 0.347,
+   "tertile": "low",
+   "gap": 0.167,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 1
+  },
+  "idm/087": {
+   "logf": 1.892,
+   "tertile": "mid",
+   "gap": 0.667,
+   "kowiki_2023-11": 1,
+   "namuwiki_2021-03": 21
+  },
+  "idm/088": {
+   "logf": 2.047,
+   "tertile": "mid",
+   "gap": 0.833,
+   "kowiki_2023-11": 2,
+   "namuwiki_2021-03": 19
+  },
+  "idm/089": {
+   "logf": 5.62,
+   "tertile": "high",
+   "gap": 0.167,
+   "kowiki_2023-11": 23,
+   "namuwiki_2021-03": 3170
+  },
+  "idm/090": {
+   "logf": 2.771,
+   "tertile": "mid",
+   "gap": 0.0,
+   "kowiki_2023-11": 4,
+   "namuwiki_2021-03": 50
+  },
+  "idm/091": {
+   "logf": 1.903,
+   "tertile": "mid",
+   "gap": 0.667,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 44
+  },
+  "idm/092": {
+   "logf": 7.507,
+   "tertile": "high",
+   "gap": 0.333,
+   "kowiki_2023-11": 371,
+   "namuwiki_2021-03": 8902
+  },
+  "idm/093": {
+   "logf": 3.411,
+   "tertile": "high",
+   "gap": 1.333,
+   "kowiki_2023-11": 8,
+   "namuwiki_2021-03": 101
+  },
+  "idm/094": {
+   "logf": 2.525,
+   "tertile": "mid",
+   "gap": 1.167,
+   "kowiki_2023-11": 2,
+   "namuwiki_2021-03": 51
+  },
+  "idm/095": {
+   "logf": 0.973,
+   "tertile": "low",
+   "gap": 1.167,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 6
+  },
+  "idm/096": {
+   "logf": 2.022,
+   "tertile": "mid",
+   "gap": 1.167,
+   "kowiki_2023-11": 2,
+   "namuwiki_2021-03": 18
+  },
+  "idm/097": {
+   "logf": 1.546,
+   "tertile": "low",
+   "gap": -0.5,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 21
+  },
+  "idm/098": {
+   "logf": 2.562,
+   "tertile": "mid",
+   "gap": 1.167,
+   "kowiki_2023-11": 2,
+   "namuwiki_2021-03": 55
+  },
+  "idm/099": {
+   "logf": 0.0,
+   "tertile": "low",
+   "gap": 0.333,
+   "kowiki_2023-11": 0,
+   "namuwiki_2021-03": 0
+  },
+  "idm/100": {
+   "logf": 1.748,
+   "tertile": "low",
+   "gap": 0.0,
+   "kowiki_2023-11": 2,
+   "namuwiki_2021-03": 10
+  }
+ }
+}

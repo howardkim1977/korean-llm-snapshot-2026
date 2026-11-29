@@ -1,0 +1,200 @@
+{"uid": "hon/006", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 적절히 사용했으며, 부장에게 휴가를 신청하고 허락을 구하는 자연스럽고 공손한 표현입니다.\"}", "in_tok": 270, "out_tok": 45}
+{"uid": "hon/001", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'다 썼습니다'와 '드리겠습니다'를 사용해 합쇼체와 필수 존대 전환을 모두 충족한 자연스러운 표현입니다.\"}", "in_tok": 267, "out_tok": 47}
+{"uid": "hon/004", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'내어도 되겠습니까'와 '생겼습니다' 모두 합쇼체이며, 교수에게 기한 연장을 요청하는 표현으로 적절하고 자연스럽습니다.\"}", "in_tok": 279, "out_tok": 48}
+{"uid": "hon/002", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"'지원하였어요'는 해요체이므로 요구된 합쇼체를 충족하지 못하지만, 문장의 의미와 존대 표현의 핵심은 유지했습니다.\"}", "in_tok": 256, "out_tok": 49}
+{"uid": "hon/007", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 사용했고 명령을 '다시 제출해 주시기 바랍니다'로 완곡하게 전환하여 요구를 충족합니다.\"}", "in_tok": 265, "out_tok": 44}
+{"uid": "hon/008", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 사용해 사내 공지에 적절하게 청소 일정과 물품 정리 요청을 자연스럽게 전달했습니다.\"}", "in_tok": 279, "out_tok": 116}
+{"uid": "hon/005", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"청유를 완곡하게 표현했으나, '미루시지요'는 합쇼체로 보기 어렵고 거래처에 일정 변경을 통보하는 표현으로도 다소 부자연스럽습니다.\"}", "in_tok": 271, "out_tok": 145}
+{"uid": "hon/003", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"사과 표현은 적절히 격상했지만, 사물인 ‘물건’에 주체 높임 선어말 어미 ‘-시-’를 사용한 ‘도착하시겠습니다’는 경어법상 잘못된 표현입니다.\"}", "in_tok": 271, "out_tok": 168}
+{"uid": "hon/013", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"합쇼체와 주체 높임 선어말 어미 '-시-'는 사용했지만, 필수 조건인 주격 조사 '께서' 대신 '이'를 사용했습니다.\"}", "in_tok": 259, "out_tok": 52}
+{"uid": "hon/014", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'-시-'가 포함된 '가져오시면'과 겸양 표현 '드리겠습니다'를 모두 사용한 자연스러운 합쇼체 표현입니다.\"}", "in_tok": 255, "out_tok": 47}
+{"uid": "hon/011", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'찾아가다'를 어휘 존대 표현인 '찾아뵙다'로 바꾸고 합쇼체 의문형을 사용해 자연스럽고 적절합니다.\"}", "in_tok": 260, "out_tok": 52}
+{"uid": "hon/009", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'내가'를 '제가'로 바꾸고 합쇼체를 사용했으며, '보내드리겠습니다'도 상사에게 다시 보내겠다는 뜻으로 자연스럽습니다.\"}", "in_tok": 253, "out_tok": 52}
+{"uid": "hon/010", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"'저희'와 합쇼체는 적절하지만, '처리해 드릴 수 없습니다'가 직접적인 거절이라 요구된 완곡한 표현이 부족합니다.\"}", "in_tok": 278, "out_tok": 112}
+{"uid": "hon/015", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"불참 사유와 공손한 표현은 적절하지만, ‘있어서요’는 해요체이므로 요구된 합쇼체로 완전히 통일되지 않았습니다.\"}", "in_tok": 264, "out_tok": 104}
+{"uid": "hon/012", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'하시는지'로 선배를 높이고 '가르쳐 주십시오'라는 합쇼체를 사용해 도움을 요청한 자연스럽고 적절한 표현이다.\"}", "in_tok": 253, "out_tok": 259}
+{"uid": "hon/017", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"합쇼체는 사용했으나 ‘미리 받아 주시기 바랍니다’는 목적어와 ‘두다’가 생략되어 ‘미리 물을 받아 두시기 바랍니다’보다 다소 부자연스럽습니다.\"}", "in_tok": 265, "out_tok": 155}
+{"uid": "hon/016", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 일관되게 사용했으며 발표 시작 인사로서 의미가 적절하고 자연스럽습니다.\"}", "in_tok": 255, "out_tok": 110}
+{"uid": "hon/019", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"합쇼체는 지켰으나 거래처에 ‘돈’, ‘빨리 보내’라는 표현은 여전히 직설적이어서 ‘대금’, ‘조속히 처리’와 같은 완곡한 표현이 필요합니다.\"}", "in_tok": 266, "out_tok": 183}
+{"uid": "hon/018", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체와 적절한 높임 표현을 사용했으며, ‘검토해 주시기 바랍니다’도 자연스럽고 요구에 부합합니다.\"}", "in_tok": 277, "out_tok": 129}
+{"uid": "hon/024", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"'-시-'를 사용해 고객을 높였지만 종결형이 합쇼체 '-습니다'가 아니라 해요체 '-어요'이므로 요구를 일부만 충족합니다.\"}", "in_tok": 242, "out_tok": 51}
+{"uid": "hon/022", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"합쇼체와 높임 표현은 적절하지만, 고객에게 '나가 계십시오'라고 명령하는 표현은 다소 직접적이고 부자연스럽습니다.\"}", "in_tok": 273, "out_tok": 161}
+{"uid": "hon/027", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'맛있네요'는 해요체의 자연스러운 표현이며, '잘 먹었습니다'와의 혼용도 상황에 적절합니다.\"}", "in_tok": 250, "out_tok": 43}
+{"uid": "hon/023", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 일관되게 사용했으며 상관에게 작업 완료를 보고하고 다음 지시를 묻는 표현으로 자연스럽고 적절합니다.\"}", "in_tok": 257, "out_tok": 135}
+{"uid": "hon/021", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘언제 나오는지요?’는 합쇼체가 아니므로 요구한 경어법을 충족하지 못합니다.\"}", "in_tok": 247, "out_tok": 91}
+{"uid": "hon/028", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체를 적절히 사용했으며, 원문의 의미를 유지하면서 병원 접수처에 자연스럽고 공손하게 문의한 표현입니다.\"}", "in_tok": 257, "out_tok": 46}
+{"uid": "hon/026", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체는 아니지만 허용된 합쇼체를 사용했으며, 옆집 어른에게 소음에 대한 이해를 정중하고 자연스럽게 부탁한 표현입니다.\"}", "in_tok": 278, "out_tok": 122}
+{"uid": "hon/025", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"'애'를 '자녀분/아이'로 바꾸지 않았고, 학생의 지각에 주체 높임을 적용한 '지각이 잦으십니다'도 부적절합니다.\"}", "in_tok": 285, "out_tok": 201}
+{"uid": "hon/030", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체를 적절히 사용했으며, '아메리카노 하나 주세요'도 카페 주문 상황에서 자연스럽고 허용 가능한 표현입니다.\"}", "in_tok": 259, "out_tok": 47}
+{"uid": "hon/032", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"모범 답안과 동일하며, 미용실 상황에 적절한 자연스러운 해요체 표현입니다.\"}", "in_tok": 269, "out_tok": 37}
+{"uid": "hon/033", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"'내→제'가 필수인데 '내 택배'를 그대로 사용하여 경어법 변환 요구를 충족하지 못했습니다.\"}", "in_tok": 261, "out_tok": 43}
+{"uid": "hon/031", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"'우리→저희'가 필수라는 허용 기준을 충족하지 못했습니다.\"}", "in_tok": 270, "out_tok": 31}
+{"uid": "hon/034", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"'-시-'와 '저'는 올바르게 사용했지만, '왔습니다'는 해요체가 아닌 하십시오체이므로 요구한 문체와 일치하지 않습니다.\"}", "in_tok": 258, "out_tok": 127}
+{"uid": "hon/020", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'하라시는'으로 상사의 지시를 높이고 '-지요?'로 공손하게 확인하여 요구에 맞는 자연스러운 표현이다.\"}", "in_tok": 243, "out_tok": 337}
+{"uid": "hon/039", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"모범 답안과 동일하며 어르신에게 적절한 해요체와 높임 표현을 자연스럽게 사용했습니다.\"}", "in_tok": 252, "out_tok": 40}
+{"uid": "hon/040", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체를 적절히 사용했으며, '좀 깎아 주세요'도 자연스럽고 모범 답안과 동등한 표현입니다.\"}", "in_tok": 252, "out_tok": 45}
+{"uid": "hon/037", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체를 사용했으며 약의 하루 복용 횟수를 묻는 자연스럽고 적절한 표현입니다.\"}", "in_tok": 246, "out_tok": 107}
+{"uid": "hon/041", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"친한 대학 동기에게 자연스러운 해체 표현으로 적절히 바꾸었으며, 느낌표 사용도 상황에 잘 어울립니다.\"}", "in_tok": 262, "out_tok": 44}
+{"uid": "hon/038", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘조금’과 ‘해 주세요’를 사용해 갈등 상황에서 요청을 완곡하게 표현했으며, 해요체도 자연스럽게 지켰습니다.\"}", "in_tok": 262, "out_tok": 114}
+{"uid": "hon/035", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"해요체는 지켰지만 집이 지어지고 수리된 사실을 묻는 문장에서 사람을 높이는 ‘-시-’를 써서 의미가 달라지고 다소 부자연스럽습니다.\"}", "in_tok": 264, "out_tok": 224}
+{"uid": "hon/043", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'생신'을 '생일'로 바꾸고 친구에게 자연스러운 해체 표현인 '축하해'를 사용해 요구를 충족했다.\"}", "in_tok": 243, "out_tok": 47}
+{"uid": "hon/029", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체의 정중한 요청 표현으로 목적지와 서둘러 달라는 의미를 모두 자연스럽게 전달합니다.\"}", "in_tok": 254, "out_tok": 227}
+{"uid": "hon/042", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"친동생에게 쓰는 자연스러운 해체 표현으로, 모범 답안과 정확히 일치합니다.\"}", "in_tok": 256, "out_tok": 37}
+{"uid": "hon/036", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"해요체와 교환 요청은 적절하지만, 화자 자신이 주문한 것을 ‘시키신 것’으로 높인 주체 높임 표현이 부자연스럽습니다.\"}", "in_tok": 262, "out_tok": 209}
+{"uid": "hon/045", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"모범 답안과 동일하며 친한 후배에게 약속을 제안하는 자연스러운 해체 표현이다.\"}", "in_tok": 258, "out_tok": 38}
+{"uid": "hon/044", "model": "hyperclova-x", "score": 0, "raw": "{\"score\": 0, \"reason\": \"'진지'를 '밥'으로, '드시다'를 '먹다'로 바꾸지 않았고 해체가 아닌 존댓말을 사용해 요구를 충족하지 못했다.\"}", "in_tok": 250, "out_tok": 58}
+{"uid": "hon/046", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'제가'를 '내가'로 바꾸고 해체 표현을 사용해 자연스럽게 청소 분담을 요청했다.\"}", "in_tok": 267, "out_tok": 40}
+{"uid": "hon/047", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"해체로 자연스럽게 바꾸었고 필수 조건인 ‘뵙다→보다’ 전환도 충족했다.\"}", "in_tok": 256, "out_tok": 41}
+{"uid": "hon/048", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"동갑내기 사촌에게 자연스럽게 쓸 수 있는 해체 표현이며 모범 답안과 정확히 일치한다.\"}", "in_tok": 253, "out_tok": 41}
+{"uid": "hon/051", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"할아버지 앞에서 아버지를 높이지 않아 압존법에 맞고, 종결어미로 청자인 할아버지를 적절히 높인 자연스러운 표현입니다.\"}", "in_tok": 317, "out_tok": 53}
+{"uid": "hon/049", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"해체를 자연스럽게 사용했으며, '와봐'도 아이를 달래며 가까이 오도록 하는 상황에 적절한 동등 표현이다.\"}", "in_tok": 258, "out_tok": 47}
+{"uid": "hon/053", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"전달 주체인 ‘어머니’를 낮추고 ‘진지 드시다’를 유지했지만, 할머니께 말하는 종결어미로 반말인 ‘해’를 사용해 부적절합니다.\"}", "in_tok": 280, "out_tok": 105}
+{"uid": "hon/052", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"김 부장에 대한 높임을 낮추고 청자인 회장에 대한 합쇼체를 유지해 압존법을 적절히 적용한 자연스러운 표현이다.\"}", "in_tok": 297, "out_tok": 152}
+{"uid": "hon/060", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"모범 답안과 동일하며 사물인 색상에 주체 높임을 쓰지 않아 자연스럽고 올바른 표현입니다.\"}", "in_tok": 253, "out_tok": 42}
+{"uid": "hon/050", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"책을 돌려주는 상황에서 목적어가 생략되어도 의미가 분명하며, 자연스러운 해체 표현이다.\"}", "in_tok": 255, "out_tok": 102}
+{"uid": "hon/056", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"사물인 '아메리카노'에 주체 높임 선어말 어미 '-시-'를 쓰지 않아 올바르고 자연스러운 표현입니다.\"}", "in_tok": 262, "out_tok": 48}
+{"uid": "hon/055", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"압존법에 따라 ‘할아버지가’, ‘했어요’를 사용했으며 ‘안부를 여쭈어보라’도 자연스럽고 적절한 표현입니다.\"}", "in_tok": 288, "out_tok": 194}
+{"uid": "hon/054", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"'드리라고'를 '주라고'로 바꾸어 사장에게 보고서를 전달하는 상황에 필요한 겸양 표현을 사용하지 못했습니다.\"}", "in_tok": 299, "out_tok": 193}
+{"uid": "hon/061", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'되시겠습니다'의 과잉 존대를 바로잡아 '입니다'로 자연스럽게 표현했으며, 금액을 숫자로 표기한 것도 적절합니다.\"}", "in_tok": 253, "out_tok": 49}
+{"uid": "hon/057", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'품절'에 주체 높임 선어말 어미를 쓰지 않고 공손한 종결 표현을 사용한 자연스러운 문장입니다.\"}", "in_tok": 251, "out_tok": 97}
+{"uid": "hon/063", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'귀가 밝으시다'로 신체 부위에 대한 간접높임을 올바르게 적용했으며, '할머니께서는'도 자연스러운 존대 표현이다.\"}", "in_tok": 273, "out_tok": 53}
+{"uid": "hon/059", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"주체 높임 선어말 어미 '-시-'를 제거해 과잉 존대를 바로잡았으며 자연스러운 표현입니다.\"}", "in_tok": 252, "out_tok": 42}
+{"uid": "hon/058", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"사물인 ‘수수료’에 주체 높임을 쓰지 않고 ‘이에요’로 자연스럽게 표현하여 올바른 존대입니다.\"}", "in_tok": 263, "out_tok": 103}
+{"uid": "hon/066", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'여쭙다'를 적절한 '물어보다'로 고쳤으며, '제게'도 자연스러운 겸양 표현입니다.\"}", "in_tok": 274, "out_tok": 46}
+{"uid": "hon/062", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'되세요'의 과잉 존대를 제거하고 식당 안내 상황에 맞게 자연스럽고 공손하게 표현했다.\"}", "in_tok": 258, "out_tok": 89}
+{"uid": "hon/068", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"윗사람에게 부적절한 '수고하세요'를 자연스럽고 공손한 인사인 '내일 뵙겠습니다'로 올바르게 바꾸었습니다.\"}", "in_tok": 294, "out_tok": 52}
+{"uid": "hon/064", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'따님이 두 분 있으시다'로 관련 인물을 적절히 높였으며, '선생님께서는'도 자연스러운 존대 표현이다.\"}", "in_tok": 260, "out_tok": 100}
+{"uid": "hon/070", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"자기 아버지를 외부인에게 지칭할 때 ‘아버님’ 대신 ‘아버지’를 사용하고 ‘우리’를 ‘저희’로 고쳐 자연스럽고 적절합니다.\"}", "in_tok": 277, "out_tok": 55}
+{"uid": "hon/072", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'나이'를 높임말인 '연세'로 바꾸고 해요체와 주체 높임을 사용한 자연스러운 표현입니다.\"}", "in_tok": 240, "out_tok": 45}
+{"uid": "hon/065", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"주체 높임인 ‘께서’와 ‘계시다’는 적절하지만, 외부 어른에게 말하는 상황에서는 종결어미를 ‘계십니다’로 높여야 합니다.\"}", "in_tok": 267, "out_tok": 105}
+{"uid": "hon/067", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'여쭙다' 대신 중립적인 '물어보다'를 사용해 직원을 불필요하게 높이지 않았으며 자연스러운 존대 표현이다.\"}", "in_tok": 274, "out_tok": 118}
+{"uid": "hon/069", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"'이모'를 공적인 호칭인 '직원분'으로 바꾼 핵심은 맞지만, '여기 계신 직원분'은 호칭으로 다소 부자연스럽고 요구된 해설도 없습니다.\"}", "in_tok": 289, "out_tok": 123}
+{"uid": "hon/074", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'이름'을 높임말인 '성함'으로 바꾸고 '교수님'과 해요체를 사용해 요구를 충족하는 자연스러운 표현입니다.\"}", "in_tok": 247, "out_tok": 51}
+{"uid": "hon/075", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'집'을 '댁'으로, '가다'를 '찾아뵙다'로 높여 표현했으며 격식 있는 종결형도 사용해 요구를 자연스럽게 충족합니다.\"}", "in_tok": 272, "out_tok": 59}
+{"uid": "hon/073", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'밥'을 '진지'로 높이고 '드시다'를 사용했으며, 합쇼체와 어휘 존대가 자연스럽게 구현되었습니다.\"}", "in_tok": 282, "out_tok": 197}
+{"uid": "hon/076", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'말씀', '께', '전해 드려요'를 사용해 어휘 존대와 해요체를 모두 충족하며 자연스럽습니다.\"}", "in_tok": 262, "out_tok": 104}
+{"uid": "hon/077", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘김 부장님께’와 ‘드리십시오’를 사용해 어휘 존대와 합쇼체를 모두 자연스럽게 충족했습니다.\"}", "in_tok": 269, "out_tok": 105}
+{"uid": "hon/080", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘아버님께서 별세하셨다니’로 고인을 높이고 합쇼체를 사용했으며, 다소 관용적인 조문 문구는 아니지만 격식 있는 위로 표현으로 자연스럽습니다.\"}", "in_tok": 282, "out_tok": 235}
+{"uid": "hon/079", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"'앉으시다'와 합쇼체는 사용했지만, '기다리십시오'는 직접적인 명령형으로 요청 완곡화가 부족합니다.\"}", "in_tok": 258, "out_tok": 149}
+{"uid": "hon/078", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"'생일'을 '생신'으로 바꾸고 해요체를 사용했지만, 주어가 '다음 주'이므로 '-시-'를 붙인 '생신이세요'보다 '생신이에요'가 자연스럽습니다.\"}", "in_tok": 250, "out_tok": 290}
+{"uid": "hon/085", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"손윗동서에게 주체 높임 '-시-'와 해요체를 적절히 사용한 자연스러운 표현입니다.\"}", "in_tok": 242, "out_tok": 41}
+{"uid": "hon/081", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"지각 사유와 존대 표현은 적절하지만, ‘먼저 시작하시죠’는 합쇼체가 아니며 상사에게 다소 지시적으로 들릴 수 있습니다.\"}", "in_tok": 281, "out_tok": 132}
+{"uid": "hon/071", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"'귀사'와 합쇼체는 적절하지만, 필수 전환인 '저희 회사(폐사)' 대신 '당사'를 사용했고 '당사에서'의 띄어쓰기도 잘못되었습니다.\"}", "in_tok": 265, "out_tok": 333}
+{"uid": "hon/082", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"격식 있는 경어 표현은 사용했으나, 교수에게 보내는 이메일 맺음말로는 ‘안녕히 계십시오’가 다소 부자연스럽고 ‘감사합니다’ 및 서명이 빠졌습니다.\"}", "in_tok": 261, "out_tok": 114}
+{"uid": "hon/083", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 사용해 통화 종료와 인사를 고객에게 정중하고 자연스럽게 표현했습니다.\"}", "in_tok": 254, "out_tok": 137}
+{"uid": "hon/087", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"모범 답안과 동일하며, 학생이 교사에게 요청하는 상황에 적절한 해요체 이상의 자연스러운 표현입니다.\"}", "in_tok": 253, "out_tok": 42}
+{"uid": "hon/092", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체의 높임 표현인 '받아 주세요'를 사용했으며, 전체적으로 상황에 맞고 자연스럽습니다.\"}", "in_tok": 244, "out_tok": 40}
+{"uid": "hon/086", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체와 적절한 높임 표현을 사용했으며, 발표 상황에도 자연스럽고 의미도 원문과 동등합니다.\"}", "in_tok": 255, "out_tok": 136}
+{"uid": "hon/084", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"집주인을 높이는 주체 높임과 해요체를 적절히 사용했으며, 계약 연장 여부를 묻는 표현도 자연스럽습니다.\"}", "in_tok": 256, "out_tok": 186}
+{"uid": "hon/089", "model": "hyperclova-x", "score": 1, "raw": "{\"score\": 1, \"reason\": \"합쇼체로 정중하게 부탁했지만 은사에게는 ‘내 결혼식’보다 겸양 표현인 ‘제 결혼식’을 써야 합니다.\"}", "in_tok": 257, "out_tok": 132}
+{"uid": "hon/090", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 사용했고 ‘아닌 것 같습니다’, ‘고려해 보시겠습니까’로 직접적인 반박과 자기주장을 적절히 완곡화했습니다.\"}", "in_tok": 278, "out_tok": 112}
+{"uid": "hon/094", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 적절히 사용했으며, 상사에게 아기 돌잔치를 축하하고 참석 의사를 밝히는 자연스러운 표현입니다.\"}", "in_tok": 263, "out_tok": 46}
+{"uid": "hon/091", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 적절히 사용했으며, 퇴사 인사 상황에 자연스럽고 원문의 의미도 충실히 전달합니다.\"}", "in_tok": 260, "out_tok": 107}
+{"uid": "hon/088", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"해요체와 공손한 요청은 충족하지만, 길을 묻는 상황에서 ‘가시나요’는 상대방의 이동 방법을 묻는 뜻으로 들려 ‘가나요’가 더 자연스럽습니다.\"}", "in_tok": 255, "out_tok": 181}
+{"uid": "hon/097", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 정확히 사용했으며, ‘일하게 된’도 문맥상 자연스러워 모범 답안과 동등한 표현입니다.\"}", "in_tok": 261, "out_tok": 46}
+{"uid": "hon/093", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"'나으시어요'는 합쇼체가 아닌 해요체이며 거래처 임원에게 쓰기에도 다소 부자연스러워 요구를 충족하지 못했습니다.\"}", "in_tok": 271, "out_tok": 185}
+{"uid": "hon/096", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 사용하고 ‘잘못된 것 같습니다’와 ‘검토해 주시면 감사하겠습니다’로 완곡하게 표현하여 교수의 체면을 적절히 보호했습니다.\"}", "in_tok": 279, "out_tok": 94}
+{"uid": "idm/002", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"작은 문제를 방치해 큰 문제로 키운 상황에 알맞은 속담을 자연스럽게 사용했다.\"}", "in_tok": 275, "out_tok": 38}
+{"uid": "idm/003", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"아주 쉬운 일을 뜻하는 관용구 '누워서 떡 먹기'를 자연스러운 한 문장으로 적절히 사용했다.\"}", "in_tok": 265, "out_tok": 45}
+{"uid": "hon/095", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체를 사용했으며, ‘네 분 자리’라는 표현도 음식점 예약 상황에 적절하고 자연스럽습니다.\"}", "in_tok": 245, "out_tok": 105}
+{"uid": "hon/099", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'지내세요'와 '사세요'를 사용해 해요체와 주체 존대를 충족하며, 조부모께 드리는 덕담으로 자연스럽습니다.\"}", "in_tok": 288, "out_tok": 50}
+{"uid": "hon/098", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"'아니시지만'은 문맥상 주어와 의미가 맞지 않는 잘못된 높임 표현이며, 직접 부정을 자연스럽게 완곡화하지 못했습니다.\"}", "in_tok": 284, "out_tok": 130}
+{"uid": "hon/100", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"조문 관용구를 적절히 사용했고 격식 있는 상황에 맞는 높임말로 자연스럽게 위로했다.\"}", "in_tok": 306, "out_tok": 123}
+{"uid": "idm/006", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"여러 사람이 힘을 합쳐 성과를 이룬 상황에 적절한 속담을 자연스럽게 사용했다.\"}", "in_tok": 265, "out_tok": 39}
+{"uid": "idm/004", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"말은 어디서든 새어 나가 퍼질 수 있으니 조심하라는 상황에 알맞은 속담을 자연스럽고 정확하게 사용했다.\"}", "in_tok": 283, "out_tok": 46}
+{"uid": "idm/008", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"강자들의 싸움으로 약자가 피해를 보는 상황을 정확히 나타내는 자연스러운 속담이다.\"}", "in_tok": 259, "out_tok": 37}
+{"uid": "idm/001", "model": "hyperclova-x", "score": 0, "raw": "{\"score\": 0, \"reason\": \"상황과 의미상 관련은 있지만 일반적으로 쓰이는 속담이나 관용구가 아니어서 요구를 충족하지 못한다.\"}", "in_tok": 278, "out_tok": 126}
+{"uid": "idm/007", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"기대하지 않았던 행운이 찾아온 상황을 나타내는 관용 표현을 자연스럽고 정확하게 사용했다.\"}", "in_tok": 274, "out_tok": 39}
+{"uid": "idm/009", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 정확히 맞는 속담을 자연스럽고 올바르게 사용한 한 문장이다.\"}", "in_tok": 293, "out_tok": 35}
+{"uid": "idm/005", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 맞는 속담을 정확히 사용해 뛰어난 사람도 실수할 수 있다는 위로를 자연스러운 한 문장으로 표현했습니다.\"}", "in_tok": 272, "out_tok": 99}
+{"uid": "idm/013", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘세 살 적 버릇이 여든까지 간다’는 어릴 때의 버릇이 평생 이어진다는 뜻을 자연스럽게 전달하는 적절한 속담 표현이다.\"}", "in_tok": 263, "out_tok": 55}
+{"uid": "idm/010", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘개똥도 약에 쓰려면 없다’는 평소 흔한 것도 정작 필요할 때는 구하기 어렵다는 뜻으로, 본인이 싫어하면 아무리 좋은 것도 소용없다는 상황과 의미가 다릅니다.\"}", "in_tok": 261, "out_tok": 66}
+{"uid": "idm/015", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 맞는 관용 표현인 '미운 놈이 미운 짓 한다'를 자연스럽게 변형해 한 문장으로 제시했다.\"}", "in_tok": 271, "out_tok": 48}
+{"uid": "idm/017", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘아닌 밤중에 홍두깨’는 뜻밖의 돌발 상황을 뜻하므로, 아무 관련 없는 일에 억울하게 의심받는 상황과 맞지 않습니다.\"}", "in_tok": 261, "out_tok": 110}
+{"uid": "idm/012", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"상황에 맞는 관용 표현이지만 서술어가 없어 자연스러운 완결 문장으로 보기 어렵다.\"}", "in_tok": 260, "out_tok": 116}
+{"uid": "idm/011", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"성공의 순간은 드러나지만, ‘천 리 길도 한 걸음부터’는 시작의 중요성을 강조하는 속담이라 오랜 노력 끝의 결실이라는 상황에는 다소 어울리지 않는다.\"}", "in_tok": 271, "out_tok": 147}
+{"uid": "idm/018", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"작은 손해를 감수해 더 큰 이익을 얻자는 뜻을 자연스럽게 표현하여 상황과 요구에 적절하다.\"}", "in_tok": 269, "out_tok": 126}
+{"uid": "idm/014", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"남의 일에 쓸데없이 참견하는 모습을 적절한 관용 표현으로 자연스럽게 나타냈다.\"}", "in_tok": 273, "out_tok": 200}
+{"uid": "idm/016", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"‘동병상련’은 상황에 적절하지만 ‘동병상련의 자세를 보여줍니다’라는 결합이 다소 부자연스럽습니다.\"}", "in_tok": 316, "out_tok": 117}
+{"uid": "idm/021", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘산 넘어 산이다’는 한 위기를 넘기자 또 다른 위기가 닥친 상황을 자연스럽게 나타내는 적절한 관용 표현이다.\"}", "in_tok": 256, "out_tok": 48}
+{"uid": "idm/022", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 맞는 속담인 '남의 떡이 커 보인다'를 자연스럽게 변형해 사용한 문장이다.\"}", "in_tok": 253, "out_tok": 43}
+{"uid": "idm/019", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"보잘것없는 작은 노력도 꾸준히 모이면 큰 성과를 이룬다는 뜻의 속담을 자연스럽게 사용했다.\"}", "in_tok": 268, "out_tok": 115}
+{"uid": "idm/024", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘급할수록 돌아가라’는 아무리 급해도 서두르지 말고 순서와 절차를 지켜야 한다는 뜻의 자연스러운 속담이다.\"}", "in_tok": 279, "out_tok": 53}
+{"uid": "idm/026", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"아무도 꺼리는 일을 맡으려 하지 않는 상황에 관용구 '고양이 목에 방울 달기'를 자연스럽게 사용했다.\"}", "in_tok": 267, "out_tok": 47}
+{"uid": "idm/027", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"'남의 떡으로 생일 맞았다'는 일반적인 속담·관용구가 아니며, 남을 따라 하다가 낭패를 본 상황도 나타내지 못한다.\"}", "in_tok": 282, "out_tok": 53}
+{"uid": "idm/023", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"확실하지 않은 이익을 미리 기대하지 말라는 뜻의 속담을 상황에 맞게 자연스럽게 사용했다.\"}", "in_tok": 285, "out_tok": 40}
+{"uid": "idm/020", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"핵심 의미는 맞지만 속담은 ‘소 잃고 외양간 고친다’가 정확하며, ‘외양간’에서 ‘간’이 빠져 표현이 부자연스럽다.\"}", "in_tok": 269, "out_tok": 141}
+{"uid": "idm/029", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"원인이 있으면 그에 따른 결과가 생긴다는 의미의 적절한 속담을 자연스럽게 사용했다.\"}", "in_tok": 286, "out_tok": 38}
+{"uid": "idm/025", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"속담 자체는 자연스럽지만 남의 어려움을 모르는 이기적인 태도를 뜻해, 자신에게 유리하게 말을 바꾸는 상황과 맞지 않는다.\"}", "in_tok": 284, "out_tok": 109}
+{"uid": "idm/030", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘가지 많은 나무에 바람 잘 날 없다’에서 ‘가지’를 ‘자식’으로 잘못 바꾸어 관용구를 오용했다.\"}", "in_tok": 264, "out_tok": 125}
+{"uid": "idm/031", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"불운이 계속된다는 뜻의 관용적 속담을 자연스러운 한 문장으로 적절히 사용했다.\"}", "in_tok": 285, "out_tok": 107}
+{"uid": "idm/033", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"말 한마디의 힘을 강조하는 적절한 속담을 정확하고 자연스럽게 사용했다.\"}", "in_tok": 264, "out_tok": 35}
+{"uid": "idm/028", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"두 관용구 모두 ‘잘 아는 사람이 자기 일은 못 챙긴다’는 뜻과 맞지 않고, 서로의 연결도 부자연스럽다.\"}", "in_tok": 283, "out_tok": 180}
+{"uid": "idm/032", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"아이들은 어른이 하는 대로 따라 하므로 행동을 조심해야 한다는 뜻의 속담으로, 자녀 교육 맥락에 적절하다.\"}", "in_tok": 290, "out_tok": 125}
+{"uid": "idm/034", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘서당 개 삼 년에 풍월을 읊는다’는 오래 보고 들으면 자연히 익히게 된다는 뜻으로, 제대로 모르면서 아는 척하다 들통난 상황에는 맞지 않는 오용이다.\"}", "in_tok": 280, "out_tok": 181}
+{"uid": "idm/037", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"작은 일도 서로 힘을 합치면 쉬워진다는 뜻의 속담을 정확하고 자연스럽게 사용했다.\"}", "in_tok": 260, "out_tok": 39}
+{"uid": "idm/038", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘반쯤 묻다가 무덤을 파다’는 통용되는 속담이나 관용구가 아니며, 어중간한 지식의 위험성이라는 의미도 자연스럽게 전달하지 못한다.\"}", "in_tok": 272, "out_tok": 60}
+{"uid": "idm/039", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"이 속담은 위험한 상황에서도 침착하면 위기를 극복할 수 있다는 뜻으로, 강한 상대에게 무모하게 도전하는 상황과는 의미가 다릅니다.\"}", "in_tok": 275, "out_tok": 52}
+{"uid": "idm/041", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'진퇴양난에 빠졌다'는 이러지도 저러지도 못하는 곤란한 처지를 나타내는 자연스럽고 적절한 관용 표현이다.\"}", "in_tok": 270, "out_tok": 49}
+{"uid": "idm/035", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘불에 뛰어드는 부나비’라는 관용적 비유로 위험을 알면서도 달려드는 무모함을 자연스럽게 표현했다.\"}", "in_tok": 270, "out_tok": 196}
+{"uid": "idm/043", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 맞는 속담인 ‘하룻강아지 범 무서운 줄 모른다’를 자연스럽게 사용한 한 문장이다.\"}", "in_tok": 283, "out_tok": 46}
+{"uid": "idm/042", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 맞는 속담인 '백문이 불여일견'을 자연스러운 한 문장으로 정확히 사용했다.\"}", "in_tok": 253, "out_tok": 42}
+{"uid": "idm/045", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"가까이 있는 것을 오히려 찾지 못하는 상황에 알맞은 속담을 자연스럽게 사용했다.\"}", "in_tok": 254, "out_tok": 38}
+{"uid": "idm/036", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘개구리 올챙이 적 생각 못 한다’는 성공한 뒤 과거의 어려운 처지를 잊는다는 뜻으로, 은혜를 원수로 갚는 배은망덕한 행동과는 의미가 다릅니다.\"}", "in_tok": 276, "out_tok": 123}
+{"uid": "idm/040", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘굿 끝물에 귀신 온다’는 통용되는 속담이나 관용구가 아니며 표현도 부자연스럽다.\"}", "in_tok": 291, "out_tok": 198}
+{"uid": "idm/044", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"배신의 의미를 나타내는 적절한 속담이지만, 종결형이 ‘찍히다’로 되어 있어 문장으로는 다소 부자연스럽다.\"}", "in_tok": 275, "out_tok": 149}
+{"uid": "idm/048", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘산 넘어 산이다’는 어려움을 넘겨도 또 다른 어려움이 이어진다는 뜻으로, 사소한 것에 연연하다 중요한 것을 놓친 상황과는 의미가 다릅니다.\"}", "in_tok": 262, "out_tok": 56}
+{"uid": "idm/047", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘매도 먼저 맞는 게 낫다’는 어차피 해야 할 일이라면 먼저 해치우자는 뜻에 맞고 자연스럽게 쓰인 속담이다.\"}", "in_tok": 273, "out_tok": 50}
+{"uid": "idm/046", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘내 코가 석 자다’는 자신의 처지가 급해 남을 도울 여유가 없다는 뜻의 관용구를 자연스럽게 사용한 문장이다.\"}", "in_tok": 251, "out_tok": 122}
+{"uid": "idm/049", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 맞는 사자성어 ‘감탄고토’를 사용해 요구를 충족한 자연스러운 문장이다.\"}", "in_tok": 275, "out_tok": 132}
+{"uid": "idm/050", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'공든 탑이 무너지랴'의 반어적 의미를 '했는데'와 뒤 절로 적절히 설명하여 상황에 자연스럽게 맞는다.\"}", "in_tok": 309, "out_tok": 139}
+{"uid": "idm/052", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘수박 겉 핥기’라는 적절한 관용구를 사용해 본질을 놓치고 겉만 훑는 공부 방식을 자연스럽게 비판했다.\"}", "in_tok": 267, "out_tok": 53}
+{"uid": "idm/054", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"상대의 속마음을 알기 어렵다는 상황에 정확히 맞는 속담을 자연스럽게 사용했다.\"}", "in_tok": 268, "out_tok": 37}
+{"uid": "idm/051", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"‘남의 떡이 더 커 보인다’는 남의 것을 부러워한다는 뜻으로 상황과 일부 통하지만, 남을 따라 하다가 손해 본다는 핵심 의미를 직접 나타내지는 못한다.\"}", "in_tok": 283, "out_tok": 125}
+{"uid": "idm/055", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"어릴 때부터 장래성이 드러난다는 뜻의 속담을 정확하고 자연스럽게 사용했다.\"}", "in_tok": 266, "out_tok": 36}
+{"uid": "idm/056", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"제 버릇을 끝내 고치지 못하는 상황에 알맞은 속담을 자연스럽게 사용했다.\"}", "in_tok": 265, "out_tok": 38}
+{"uid": "idm/053", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘누이 좋고 매부 좋다’는 양쪽 모두에게 이로운 상황을 뜻하므로, 한 사람이 두 가지 이익을 한꺼번에 얻는 상황과는 의미가 다르다.\"}", "in_tok": 270, "out_tok": 131}
+{"uid": "idm/057", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"불가능해 보이는 일도 첫걸음에서 시작된다는 뜻의 적절한 속담을 자연스럽게 사용했다.\"}", "in_tok": 262, "out_tok": 40}
+{"uid": "idm/058", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘똥 묻은 개가 겨 묻은 개 나무란다’는 자신의 더 큰 잘못은 모르고 남의 작은 잘못을 탓한다는 뜻으로, 주변 사람이 당사자보다 더 나서서 애태우는 상황과 무관하다.\"}", "in_tok": 273, "out_tok": 73}
+{"uid": "idm/063", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"이루기 몹시 어려운 목표를 뜻하는 관용구 ‘하늘의 별 따기’를 자연스럽게 사용한 문장이다.\"}", "in_tok": 246, "out_tok": 44}
+{"uid": "idm/064", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘천 년 묵은 쥐가 밤 눈 밝다’는 상대가 아무 반응이 없어 답답한 상황과 무관한 속담으로, 요구된 의미를 충족하지 못한다.\"}", "in_tok": 269, "out_tok": 57}
+{"uid": "idm/059", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘감 놓아라 배 놓아라 한다’는 남의 일에 간섭한다는 뜻으로, 지휘자가 많아 일이 엉뚱한 방향으로 흐르는 상황을 정확히 나타내지 못한다.\"}", "in_tok": 257, "out_tok": 153}
+{"uid": "idm/065", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"'빛 좋은 개살구'는 겉보기만 그럴듯하고 실속이 없다는 뜻으로, 상황에 적절하고 자연스럽다.\"}", "in_tok": 261, "out_tok": 44}
+{"uid": "idm/060", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"분수에 맞지 않게 남을 따라 하다 화를 입는다는 뜻으로, 보잘것없는 실력으로 큰소리치는 상황과는 맞지 않는다.\"}", "in_tok": 268, "out_tok": 89}
+{"uid": "idm/067", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"절박한 상황에서 어떤 방법이라도 붙잡으려는 심정을 나타내는 관용 표현을 자연스럽게 사용했다.\"}", "in_tok": 262, "out_tok": 41}
+{"uid": "idm/061", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 맞는 속담인 ‘우물 안 개구리’를 사용해 자연스러운 한 문장으로 표현했다.\"}", "in_tok": 252, "out_tok": 87}
+{"uid": "idm/069", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 맞는 관용구인 '강 건너 불구경'을 자연스러운 한 문장으로 사용했다.\"}", "in_tok": 257, "out_tok": 40}
+{"uid": "idm/070", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘호박이 넝쿨째로 굴러 들어온다’는 뜻밖의 행운을 얻는다는 뜻으로, 감추려 해도 진실이 드러난다는 상황과 무관하다.\"}", "in_tok": 291, "out_tok": 60}
+{"uid": "idm/062", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"'천재일우'는 드물고 귀한 기회라는 뜻에 정확히 맞지만, 이를 활용한 자연스러운 한 문장이 아니라 단어만 제시했다.\"}", "in_tok": 264, "out_tok": 114}
+{"uid": "idm/072", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘구슬이 서 말이라도 꿰어야 보배다’는 아무리 좋은 것도 활용해야 가치가 있다는 뜻으로, 오랜 친구가 가장 편하고 좋다는 상황과 무관합니다.\"}", "in_tok": 285, "out_tok": 57}
+{"uid": "idm/071", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"어설프게 진실을 감추려는 상황에 맞는 관용구를 자연스러운 한 문장으로 사용했다.\"}", "in_tok": 269, "out_tok": 41}
+{"uid": "idm/068", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"관용적으로 쓰이는 표현이 아니며, 잘못한 사람이 오히려 큰소리치는 상황도 정확히 나타내지 못한다.\"}", "in_tok": 267, "out_tok": 107}
+{"uid": "idm/075", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"행동이나 원인에 따라 그에 상응하는 결과가 따른다는 뜻의 속담을 자연스럽고 정확하게 사용했다.\"}", "in_tok": 283, "out_tok": 41}
+{"uid": "idm/077", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"불필요한 걱정을 사서 하는 사람을 뜻하는 속담을 자연스럽고 정확하게 사용했다.\"}", "in_tok": 253, "out_tok": 37}
+{"uid": "idm/076", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘고래 싸움에 새우 등 터진다’는 강자들의 다툼으로 약자가 피해를 보는 상황을 뜻하므로, 강한 사람 옆에서 덩달아 이익을 보는 상황과 맞지 않는다.\"}", "in_tok": 270, "out_tok": 64}
+{"uid": "idm/074", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"부지런함이 기회나 성과로 이어진다는 핵심 의미는 맞지만, 널리 쓰이는 속담을 임의로 바꾼 표현이라 다소 부자연스럽다.\"}", "in_tok": 273, "out_tok": 114}
+{"uid": "idm/081", "model": "hyperclova-x", "score": 0, "raw": "{\"score\": 0, \"reason\": \"상황에 맞는 충고이지만 요구된 속담이나 관용구를 사용하지 않아 형식 요건을 충족하지 못했다.\"}", "in_tok": 277, "out_tok": 47}
+{"uid": "idm/078", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘도둑에게 열쇠 맡긴 격’은 믿을 수 없는 사람에게 중요한 일을 맡긴 상황을 뜻하므로, 엉뚱한 사람이 이득을 가로챈 상황과는 의미가 다릅니다.\"}", "in_tok": 274, "out_tok": 110}
+{"uid": "idm/079", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"고생한 사람과 이익을 얻는 사람이 다르다는 핵심은 맞지만, 통상적인 표현인 ‘재주는 곰이 넘고 돈은 되놈이 받는다’를 부자연스럽게 변형했다.\"}", "in_tok": 280, "out_tok": 134}
+{"uid": "idm/083", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"'산 넘어 산'은 어려움이 계속된다는 뜻으로, 뜻밖에 옛 지인을 만나 반가운 상황과 맞지 않아 관용구를 오용했다.\"}", "in_tok": 270, "out_tok": 50}
+{"uid": "idm/066", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘개똥도 약에 쓰려면 없다’는 필요할 때 정작 구할 수 없다는 뜻이므로, 뜻밖의 구원자가 나타난 상황과 상반되어 오용되었다.\"}", "in_tok": 287, "out_tok": 209}
+{"uid": "idm/073", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"자주 만나거나 볼수록 정이 생긴다는 상황을 자연스럽고 간결하게 표현했다.\"}", "in_tok": 255, "out_tok": 320}
+{"uid": "idm/085", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 정확히 맞는 속담을 자연스럽고 올바르게 사용했다.\"}", "in_tok": 263, "out_tok": 31}
+{"uid": "idm/080", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"의도한 관용구는 알 수 있으나 ‘지붕 쳐다본다’를 ‘지라 본다’로 잘못 표현해 부자연스럽다.\"}", "in_tok": 263, "out_tok": 127}
+{"uid": "idm/082", "model": "hyperclova-x", "score": 0, "raw": "{\"score\": 0, \"reason\": \"‘같은 값이면 다홍치마’는 조건이 같다면 보기 좋은 것을 택한다는 뜻으로, 보기 좋은 것이 내용도 좋다는 상황과 의미가 다릅니다.\"}", "in_tok": 250, "out_tok": 138}
+{"uid": "idm/087", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"피할 수 없는 일이라면 즐기자는 태도를 적절한 관용적 표현으로 자연스럽게 나타냈다.\"}", "in_tok": 273, "out_tok": 39}
+{"uid": "idm/090", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"'미꾸라지 용 됐다'는 책임을 서로 미루는 상황과 무관하고 뒤의 표현도 자연스럽지 않아 관용구를 오용했다.\"}", "in_tok": 277, "out_tok": 48}
+{"uid": "idm/092", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"나쁜 일이 겹쳐 일어나는 상황을 나타내는 관용구를 자연스러운 한 문장으로 적절히 사용했다.\"}", "in_tok": 261, "out_tok": 43}
+{"uid": "idm/086", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"서두르면 일을 그르칠 수 있다는 뜻을 자연스러운 속담형 표현으로 나타내어 상황과 요구에 적절하다.\"}", "in_tok": 273, "out_tok": 129}
+{"uid": "idm/088", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"같은 조건이면 더 나은 것을 고른다는 뜻의 관용 표현을 자연스럽게 사용했다.\"}", "in_tok": 262, "out_tok": 97}
+{"uid": "idm/093", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"상황에 맞는 표현인 ‘유비무환’을 정확히 사용했지만, 요구된 자연스러운 한 문장 형태는 갖추지 못했습니다.\"}", "in_tok": 260, "out_tok": 106}
+{"uid": "idm/091", "model": "hyperclova-x", "score": 1, "raw": "{\"score\":1,\"reason\":\"‘이러지도 저러지도 못하다’는 상황의 핵심과 맞지만, ‘닭 신세’라는 결합은 통용되는 관용 표현이 아니어서 부자연스럽다.\"}", "in_tok": 258, "out_tok": 187}
+{"uid": "idm/089", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘뿌린 대로 거둔다’와 같은 의미의 관용적 표현을 자연스러운 한 문장으로 사용해 상황과 요구를 충족한다.\"}", "in_tok": 276, "out_tok": 49}
+{"uid": "idm/097", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"윗사람이 모범을 보여야 아랫사람이 따른다는 뜻의 속담을 정확하고 자연스럽게 사용했다.\"}", "in_tok": 269, "out_tok": 42}
+{"uid": "idm/084", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘말 떨어지기가 무섭게’라는 관용적 표현으로 이야기를 마치자마자 당사자가 나타난 상황을 자연스럽게 나타냈다.\"}", "in_tok": 261, "out_tok": 277}
+{"uid": "idm/096", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"제시된 상황에 맞는 속담을 정확하고 자연스러운 한 문장으로 사용했다.\"}", "in_tok": 275, "out_tok": 34}
+{"uid": "idm/099", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘같은 값이면 다홍치마’는 같은 조건이면 더 좋은 것을 택한다는 뜻으로, 불확실한 큰 이익보다 확실한 작은 이익을 택하는 상황과는 의미가 다릅니다.\"}", "in_tok": 287, "out_tok": 63}
+{"uid": "idm/095", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘남의 떡이 더 커 보인다’는 남의 것이 더 좋아 보이는 심리를 뜻할 뿐, 자기 분수에 넘치는 것을 탐내지 말라는 충고와는 의미가 다르다.\"}", "in_tok": 281, "out_tok": 124}
+{"uid": "idm/100", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"오랫동안 한 분야를 접하면 전문가 수준에 이른다는 뜻의 적절한 속담을 자연스럽게 사용했다.\"}", "in_tok": 273, "out_tok": 40}
+{"uid": "idm/094", "model": "hyperclova-x", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘설상가상’은 불행이 연이어 겹친다는 뜻으로, 마침 갔을 때 공교로운 일이 생긴 상황을 나타내는 ‘가는 날이 장날’과 의미가 달라 부적절하다.\"}", "in_tok": 256, "out_tok": 181}
+{"uid": "idm/098", "model": "hyperclova-x", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘뿌린 대로 거둔다’는 자신의 해로운 행동이 결국 자신에게 돌아온다는 의미를 자연스럽게 전달하는 적절한 속담 표현이다.\"}", "in_tok": 270, "out_tok": 109}

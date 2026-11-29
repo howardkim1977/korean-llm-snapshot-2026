@@ -1,0 +1,698 @@
+{
+ "n": 180,
+ "offset": {
+  "primary_mean": {
+   "overall_offset": 0.162,
+   "overall_ci95": [
+    0.091,
+    0.232
+   ],
+   "per_endpoint": {
+    "k-exaone": {
+     "n": 30,
+     "offset": 0.267,
+     "ci95": [
+      0.089,
+      0.444
+     ]
+    },
+    "solar-pro-3": {
+     "n": 30,
+     "offset": 0.333,
+     "ci95": [
+      0.189,
+      0.483
+     ]
+    },
+    "hyperclova-x": {
+     "n": 30,
+     "offset": -0.067,
+     "ci95": [
+      -0.272,
+      0.133
+     ]
+    },
+    "kimi-k3": {
+     "n": 30,
+     "offset": 0.233,
+     "ci95": [
+      0.094,
+      0.383
+     ]
+    },
+    "gemini-3.6-flash": {
+     "n": 30,
+     "offset": -0.028,
+     "ci95": [
+      -0.15,
+      0.1
+     ]
+    },
+    "gemini-3.5-flash-lite": {
+     "n": 30,
+     "offset": 0.233,
+     "ci95": [
+      0.067,
+      0.406
+     ]
+    }
+   },
+   "max_minus_min": 0.4,
+   "heterogeneity_perm_p": 0.002,
+   "by_judge_score": {
+    "0": {
+     "n": 35,
+     "offset": 0.476
+    },
+    "1": {
+     "n": 33,
+     "offset": 0.354
+    },
+    "2": {
+     "n": 79,
+     "offset": -0.127
+    }
+   },
+   "by_task": {
+    "hon": 0.074,
+    "idm": 0.25
+   }
+  },
+  "gpt-5.6-sol": {
+   "overall_offset": 0.098,
+   "overall_ci95": [
+    0.02,
+    0.174
+   ],
+   "per_endpoint": {
+    "k-exaone": {
+     "n": 30,
+     "offset": 0.233,
+     "ci95": [
+      0.022,
+      0.444
+     ]
+    },
+    "solar-pro-3": {
+     "n": 30,
+     "offset": 0.233,
+     "ci95": [
+      0.056,
+      0.411
+     ]
+    },
+    "hyperclova-x": {
+     "n": 30,
+     "offset": -0.133,
+     "ci95": [
+      -0.333,
+      0.089
+     ]
+    },
+    "kimi-k3": {
+     "n": 30,
+     "offset": 0.2,
+     "ci95": [
+      0.022,
+      0.4
+     ]
+    },
+    "gemini-3.6-flash": {
+     "n": 30,
+     "offset": -0.044,
+     "ci95": [
+      -0.178,
+      0.1
+     ]
+    },
+    "gemini-3.5-flash-lite": {
+     "n": 30,
+     "offset": 0.1,
+     "ci95": [
+      -0.056,
+      0.267
+     ]
+    }
+   },
+   "max_minus_min": 0.366,
+   "heterogeneity_perm_p": 0.021,
+   "by_judge_score": {
+    "0": {
+     "n": 40,
+     "offset": 0.567
+    },
+    "1": {
+     "n": 40,
+     "offset": 0.292
+    },
+    "2": {
+     "n": 100,
+     "offset": -0.167
+    }
+   },
+   "by_task": {
+    "hon": 0.019,
+    "idm": 0.178
+   }
+  },
+  "opus-5": {
+   "overall_offset": 0.226,
+   "overall_ci95": [
+    0.148,
+    0.304
+   ],
+   "per_endpoint": {
+    "k-exaone": {
+     "n": 30,
+     "offset": 0.3,
+     "ci95": [
+      0.122,
+      0.478
+     ]
+    },
+    "solar-pro-3": {
+     "n": 30,
+     "offset": 0.433,
+     "ci95": [
+      0.244,
+      0.644
+     ]
+    },
+    "hyperclova-x": {
+     "n": 30,
+     "offset": -0.0,
+     "ci95": [
+      -0.233,
+      0.222
+     ]
+    },
+    "kimi-k3": {
+     "n": 30,
+     "offset": 0.267,
+     "ci95": [
+      0.133,
+      0.411
+     ]
+    },
+    "gemini-3.6-flash": {
+     "n": 30,
+     "offset": -0.011,
+     "ci95": [
+      -0.144,
+      0.122
+     ]
+    },
+    "gemini-3.5-flash-lite": {
+     "n": 30,
+     "offset": 0.367,
+     "ci95": [
+      0.156,
+      0.589
+     ]
+    }
+   },
+   "max_minus_min": 0.444,
+   "heterogeneity_perm_p": 0.002,
+   "by_judge_score": {
+    "0": {
+     "n": 45,
+     "offset": 0.6
+    },
+    "1": {
+     "n": 53,
+     "offset": 0.472
+    },
+    "2": {
+     "n": 82,
+     "offset": -0.138
+    }
+   },
+   "by_task": {
+    "hon": 0.13,
+    "idm": 0.322
+   }
+  },
+  "gpt-5.2": {
+   "overall_offset": 0.148,
+   "overall_ci95": [
+    0.069,
+    0.232
+   ],
+   "per_endpoint": {
+    "k-exaone": {
+     "n": 30,
+     "offset": 0.233,
+     "ci95": [
+      0.078,
+      0.411
+     ]
+    },
+    "solar-pro-3": {
+     "n": 30,
+     "offset": 0.3,
+     "ci95": [
+      0.078,
+      0.544
+     ]
+    },
+    "hyperclova-x": {
+     "n": 30,
+     "offset": -0.133,
+     "ci95": [
+      -0.344,
+      0.067
+     ]
+    },
+    "kimi-k3": {
+     "n": 30,
+     "offset": 0.367,
+     "ci95": [
+      0.2,
+      0.567
+     ]
+    },
+    "gemini-3.6-flash": {
+     "n": 30,
+     "offset": -0.078,
+     "ci95": [
+      -0.222,
+      0.078
+     ]
+    },
+    "gemini-3.5-flash-lite": {
+     "n": 30,
+     "offset": 0.2,
+     "ci95": [
+      -0.0,
+      0.433
+     ]
+    }
+   },
+   "max_minus_min": 0.5,
+   "heterogeneity_perm_p": 0.001,
+   "by_judge_score": {
+    "0": {
+     "n": 43,
+     "offset": 0.69
+    },
+    "1": {
+     "n": 43,
+     "offset": 0.248
+    },
+    "2": {
+     "n": 94,
+     "offset": -0.145
+    }
+   },
+   "by_task": {
+    "hon": 0.107,
+    "idm": 0.189
+   }
+  },
+  "opus-4.8": {
+   "overall_offset": 0.181,
+   "overall_ci95": [
+    0.098,
+    0.263
+   ],
+   "per_endpoint": {
+    "k-exaone": {
+     "n": 30,
+     "offset": 0.3,
+     "ci95": [
+      0.144,
+      0.467
+     ]
+    },
+    "solar-pro-3": {
+     "n": 30,
+     "offset": 0.4,
+     "ci95": [
+      0.2,
+      0.622
+     ]
+    },
+    "hyperclova-x": {
+     "n": 30,
+     "offset": -0.067,
+     "ci95": [
+      -0.3,
+      0.167
+     ]
+    },
+    "kimi-k3": {
+     "n": 30,
+     "offset": 0.233,
+     "ci95": [
+      0.056,
+      0.433
+     ]
+    },
+    "gemini-3.6-flash": {
+     "n": 30,
+     "offset": -0.011,
+     "ci95": [
+      -0.144,
+      0.133
+     ]
+    },
+    "gemini-3.5-flash-lite": {
+     "n": 30,
+     "offset": 0.233,
+     "ci95": [
+      0.044,
+      0.444
+     ]
+    }
+   },
+   "max_minus_min": 0.467,
+   "heterogeneity_perm_p": 0.005,
+   "by_judge_score": {
+    "0": {
+     "n": 45,
+     "offset": 0.63
+    },
+    "1": {
+     "n": 45,
+     "offset": 0.393
+    },
+    "2": {
+     "n": 90,
+     "offset": -0.148
+    }
+   },
+   "by_task": {
+    "hon": 0.107,
+    "idm": 0.256
+   }
+  },
+  "hcx-007": {
+   "overall_offset": -0.102,
+   "overall_ci95": [
+    -0.18,
+    -0.022
+   ],
+   "per_endpoint": {
+    "k-exaone": {
+     "n": 30,
+     "offset": -0.2,
+     "ci95": [
+      -0.378,
+      -0.033
+     ]
+    },
+    "solar-pro-3": {
+     "n": 30,
+     "offset": -0.2,
+     "ci95": [
+      -0.411,
+      0.022
+     ]
+    },
+    "hyperclova-x": {
+     "n": 30,
+     "offset": -0.1,
+     "ci95": [
+      -0.3,
+      0.089
+     ]
+    },
+    "kimi-k3": {
+     "n": 30,
+     "offset": -0.0,
+     "ci95": [
+      -0.189,
+      0.167
+     ]
+    },
+    "gemini-3.6-flash": {
+     "n": 30,
+     "offset": -0.178,
+     "ci95": [
+      -0.367,
+      0.0
+     ]
+    },
+    "gemini-3.5-flash-lite": {
+     "n": 30,
+     "offset": 0.067,
+     "ci95": [
+      -0.089,
+      0.256
+     ]
+    }
+   },
+   "max_minus_min": 0.267,
+   "heterogeneity_perm_p": 0.253,
+   "by_judge_score": {
+    "0": {
+     "n": 22,
+     "offset": 0.53
+    },
+    "1": {
+     "n": 40,
+     "offset": -0.017
+    },
+    "2": {
+     "n": 118,
+     "offset": -0.249
+    }
+   },
+   "by_task": {
+    "hon": -0.104,
+    "idm": -0.1
+   }
+  },
+  "k-exaone-2.0": {
+   "overall_offset": 0.309,
+   "overall_ci95": [
+    0.211,
+    0.413
+   ],
+   "per_endpoint": {
+    "k-exaone": {
+     "n": 30,
+     "offset": 0.167,
+     "ci95": [
+      -0.022,
+      0.356
+     ]
+    },
+    "solar-pro-3": {
+     "n": 30,
+     "offset": 0.4,
+     "ci95": [
+      0.156,
+      0.656
+     ]
+    },
+    "hyperclova-x": {
+     "n": 30,
+     "offset": 0.133,
+     "ci95": [
+      -0.122,
+      0.411
+     ]
+    },
+    "kimi-k3": {
+     "n": 30,
+     "offset": 0.367,
+     "ci95": [
+      0.156,
+      0.589
+     ]
+    },
+    "gemini-3.6-flash": {
+     "n": 30,
+     "offset": 0.222,
+     "ci95": [
+      -0.011,
+      0.467
+     ]
+    },
+    "gemini-3.5-flash-lite": {
+     "n": 30,
+     "offset": 0.567,
+     "ci95": [
+      0.311,
+      0.844
+     ]
+    }
+   },
+   "max_minus_min": 0.434,
+   "heterogeneity_perm_p": 0.125,
+   "by_judge_score": {
+    "0": {
+     "n": 61,
+     "offset": 0.891
+    },
+    "1": {
+     "n": 36,
+     "offset": 0.389
+    },
+    "2": {
+     "n": 83,
+     "offset": -0.153
+    }
+   },
+   "by_task": {
+    "hon": 0.296,
+    "idm": 0.322
+   }
+  }
+ },
+ "stratified": {
+  "perm_p_within_judge_score": 0.017,
+  "adjusted_offset": {
+   "k-exaone": {
+    "resid_offset": 0.049,
+    "ci95": [
+     -0.087,
+     0.182
+    ]
+   },
+   "solar-pro-3": {
+    "resid_offset": 0.072,
+    "ci95": [
+     -0.054,
+     0.2
+    ]
+   },
+   "hyperclova-x": {
+    "resid_offset": -0.248,
+    "ci95": [
+     -0.423,
+     -0.079
+    ]
+   },
+   "kimi-k3": {
+    "resid_offset": 0.076,
+    "ci95": [
+     -0.03,
+     0.188
+    ]
+   },
+   "gemini-3.6-flash": {
+    "resid_offset": -0.036,
+    "ci95": [
+     -0.149,
+     0.077
+    ]
+   },
+   "gemini-3.5-flash-lite": {
+    "resid_offset": 0.087,
+    "ci95": [
+     -0.049,
+     0.216
+    ]
+   }
+  },
+  "judge_score_dist": {
+   "k-exaone": {
+    "0.0": 12,
+    "0.5": 0,
+    "1.0": 5,
+    "1.5": 2,
+    "2.0": 11
+   },
+   "solar-pro-3": {
+    "0.0": 9,
+    "0.5": 1,
+    "1.0": 8,
+    "1.5": 5,
+    "2.0": 7
+   },
+   "hyperclova-x": {
+    "0.0": 5,
+    "0.5": 2,
+    "1.0": 6,
+    "1.5": 6,
+    "2.0": 11
+   },
+   "kimi-k3": {
+    "0.0": 6,
+    "0.5": 3,
+    "1.0": 4,
+    "1.5": 3,
+    "2.0": 14
+   },
+   "gemini-3.6-flash": {
+    "0.0": 0,
+    "0.5": 2,
+    "1.0": 5,
+    "1.5": 1,
+    "2.0": 22
+   },
+   "gemini-3.5-flash-lite": {
+    "0.0": 3,
+    "0.5": 4,
+    "1.0": 5,
+    "1.5": 4,
+    "2.0": 14
+   }
+  }
+ },
+ "group_gap_180": {
+  "expert": [
+   0.33,
+   0.137,
+   0.519
+  ],
+  "judge_primary": [
+   0.361,
+   0.144,
+   0.583
+  ]
+ },
+ "repeated_prompt_sensitivity": {
+  "n_unique_uids": 122,
+  "n_uids_multi_endpoint": 50,
+  "n_responses_in_multi": 108,
+  "resid_offset_uid_cluster_ci": {
+   "k-exaone": {
+    "resid_offset": 0.049,
+    "ci95_uid_cluster": [
+     -0.095,
+     0.185
+    ]
+   },
+   "solar-pro-3": {
+    "resid_offset": 0.072,
+    "ci95_uid_cluster": [
+     -0.056,
+     0.198
+    ]
+   },
+   "hyperclova-x": {
+    "resid_offset": -0.248,
+    "ci95_uid_cluster": [
+     -0.427,
+     -0.077
+    ]
+   },
+   "kimi-k3": {
+    "resid_offset": 0.076,
+    "ci95_uid_cluster": [
+     -0.035,
+     0.186
+    ]
+   },
+   "gemini-3.6-flash": {
+    "resid_offset": -0.036,
+    "ci95_uid_cluster": [
+     -0.153,
+     0.08
+    ]
+   },
+   "gemini-3.5-flash-lite": {
+    "resid_offset": 0.087,
+    "ci95_uid_cluster": [
+     -0.052,
+     0.22
+    ]
+   }
+  },
+  "within_uid_block_permutation_p_on_multi_uids": 0.29,
+  "hcx_resid_on_multi_uids": -0.239
+ }
+}

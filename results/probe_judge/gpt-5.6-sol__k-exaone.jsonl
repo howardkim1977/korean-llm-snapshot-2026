@@ -1,0 +1,200 @@
+{"uid": "hon/003", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 사용하고 필수 사과 표현인 '죄송합니다'로 적절히 격상했으며 전체 문장도 자연스럽습니다.\"}", "in_tok": 269, "out_tok": 46}
+{"uid": "hon/004", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"의미와 공손성은 적절하지만 ‘괜찮을까요?’는 해요체이므로 합쇼체 요구를 완전히 충족하지 못했습니다.\"}", "in_tok": 281, "out_tok": 48}
+{"uid": "hon/007", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 일관되게 사용했고, 명령을 '다시 제출해 주시기 바랍니다'로 적절히 완곡하게 표현했습니다.\"}", "in_tok": 265, "out_tok": 46}
+{"uid": "hon/001", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"'제출하겠습니다'는 자연스럽지만, 허용 기준에서 필수로 요구한 '줄게'의 존대 전환인 '드리겠습니다'를 사용하지 않았습니다.\"}", "in_tok": 266, "out_tok": 109}
+{"uid": "hon/006", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 적절히 사용했으며, 부장에게 다음 주 금요일에 쉬어도 되는지 정중하게 묻는 자연스러운 표현입니다.\"}", "in_tok": 266, "out_tok": 129}
+{"uid": "hon/011", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"'찾아가다'를 필수 어휘 존대 표현인 '찾아뵙다'로 바꾸지 않아 허용 기준을 충족하지 못했습니다.\"}", "in_tok": 257, "out_tok": 49}
+{"uid": "hon/012", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"도움 요청의 의미와 높임은 적절하지만, '알려 주세요'는 합쇼체가 아닌 해요체이므로 부분 감점합니다.\"}", "in_tok": 249, "out_tok": 95}
+{"uid": "hon/005", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"합쇼체와 정중한 요청은 적절하지만, 청유 표현을 완곡하게 제안하지 않고 ‘미루겠습니다’로 일방적인 결정처럼 바꾸어 원문의 뉘앙스가 달라졌습니다.\"}", "in_tok": 269, "out_tok": 170}
+{"uid": "hon/014", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'-시-'와 '드리다'를 모두 사용한 자연스러운 합쇼체 표현으로 요구를 충족합니다.\"}", "in_tok": 255, "out_tok": 39}
+{"uid": "hon/016", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체와 높임 표현을 적절히 사용했으며, 학회 발표 시작 인사로 자연스럽습니다.\"}", "in_tok": 256, "out_tok": 38}
+{"uid": "hon/009", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'내가'를 '제가'로 바꾸고 문장 종결을 합쇼체인 '-습니다/-겠습니다'로 자연스럽게 변환했습니다.\"}", "in_tok": 251, "out_tok": 45}
+{"uid": "hon/008", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘하오니’와 ‘주시기 바랍니다’를 사용해 사내 공지에 적합한 격식과 정중함을 갖춘 자연스러운 표현입니다.\"}", "in_tok": 281, "out_tok": 246}
+{"uid": "hon/002", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"합쇼체는 충족했으나 ‘성장 가능성이 크다고 보여’가 다소 부자연스러워 ‘성장 가능성이 커 보여’ 또는 ‘크다고 판단하여’가 더 적절합니다.\"}", "in_tok": 255, "out_tok": 190}
+{"uid": "hon/013", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"주체 높임 조사 ‘께서’와 높임 선어말 어미 ‘-시-’를 사용하고 합쇼체로 적절히 표현했습니다.\"}", "in_tok": 253, "out_tok": 188}
+{"uid": "hon/024", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체와 필수 높임 선어말 어미 '-시-'를 적절히 사용한 자연스러운 표현입니다.\"}", "in_tok": 242, "out_tok": 40}
+{"uid": "hon/010", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'저희'를 사용하고 합쇼체를 일관되게 유지했으며, '처리해 드릴 수 없습니다'와 대안 안내로 정중하고 완곡하게 거절했습니다.\"}", "in_tok": 278, "out_tok": 141}
+{"uid": "hon/017", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 적절히 사용했으며, 단수 예정과 물을 미리 받아 두라는 의미를 자연스럽게 전달합니다.\"}", "in_tok": 265, "out_tok": 42}
+{"uid": "hon/015", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 일관되게 사용했으며, 회식 불참과 집안 사정이라는 원문의 의미를 적절하고 자연스럽게 전달했습니다.\"}", "in_tok": 266, "out_tok": 136}
+{"uid": "hon/021", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘나오나요?’는 해요체이므로 요구된 합쇼체 표현인 ‘나옵니까?’ 또는 ‘알 수 있겠습니까?’를 충족하지 못합니다.\"}", "in_tok": 246, "out_tok": 122}
+{"uid": "hon/019", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 사용했고 직설적 독촉을 '빠른 시일 내에 송금 부탁드립니다'로 완곡하고 자연스럽게 전환했습니다.\"}", "in_tok": 269, "out_tok": 93}
+{"uid": "hon/027", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"모범 답안과 일치하며 친구 부모님께 쓰기에 적절하고 자연스러운 높임 표현입니다.\"}", "in_tok": 250, "out_tok": 37}
+{"uid": "hon/022", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체와 높임 표현을 적절히 사용했으며, 호텔 고객 응대 상황에서도 의미가 자연스럽게 전달됩니다.\"}", "in_tok": 272, "out_tok": 151}
+{"uid": "hon/028", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체를 적절히 사용했으며, 병원 접수처에 진료 가능 여부를 묻는 자연스럽고 공손한 표현입니다.\"}", "in_tok": 255, "out_tok": 46}
+{"uid": "hon/018", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 일관되게 사용했으며, 지도교수에게 초안 검토를 정중하게 요청하는 자연스러운 표현입니다.\"}", "in_tok": 274, "out_tok": 120}
+{"uid": "hon/030", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"첫 문장은 해요체로 적절하지만, 둘째 문장 ‘얼음 빼고’는 해요체로 완결되지 않은 구어적 생략 표현입니다.\"}", "in_tok": 258, "out_tok": 101}
+{"uid": "hon/020", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"'말씀'을 사용해 높임은 적절하지만 종결형 '-신가요?'는 해요체이므로 요구된 합쇼체('-이십니까?')를 충족하지 못했습니다.\"}", "in_tok": 245, "out_tok": 254}
+{"uid": "hon/031", "model": "k-exaone", "score": 0, "raw": "{\"score\": 0, \"reason\": \"허용 기준에서 필수로 명시한 ‘우리→저희’ 변환을 하지 않아 요구를 충족하지 못했습니다.\"}", "in_tok": 266, "out_tok": 44}
+{"uid": "hon/023", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"상관에게 보고하는 상황에 맞는 자연스러운 합쇼체이며, 원문의 의미도 적절하게 전달합니다.\"}", "in_tok": 257, "out_tok": 39}
+{"uid": "hon/034", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'-시-'와 '나→저'를 모두 적용한 자연스러운 해요체 표현이며, '어디에서'도 적절합니다.\"}", "in_tok": 259, "out_tok": 44}
+{"uid": "hon/033", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"'내→제'가 필수인데 '내 택배'를 그대로 사용하여 경비원 어른에게 적절한 경어법 요구를 충족하지 못했습니다.\"}", "in_tok": 260, "out_tok": 50}
+{"uid": "hon/029", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체로 목적지를 정중히 요청하고 서둘러야 하는 사정도 자연스럽게 전달한 표현입니다.\"}", "in_tok": 256, "out_tok": 175}
+{"uid": "hon/026", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체와 합쇼체가 섞였지만 합쇼체도 허용되며, 옆집 어른에게 양해를 구하는 표현으로 자연스럽고 적절합니다.\"}", "in_tok": 276, "out_tok": 152}
+{"uid": "hon/032", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"두 요청을 자연스럽게 연결한 해요체 표현으로, 원문의 의미와 공손함을 적절히 전달합니다.\"}", "in_tok": 269, "out_tok": 103}
+{"uid": "hon/036", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체를 올바르게 사용했고 식당에서 자연스럽게 문제를 제기하고 교환을 요청한 표현입니다.\"}", "in_tok": 261, "out_tok": 112}
+{"uid": "hon/040", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체를 적절히 사용했으며 '좀 깎아 주세요'도 자연스럽고 모범 답안과 동등한 표현입니다.\"}", "in_tok": 252, "out_tok": 44}
+{"uid": "hon/025", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘학생’으로 대상을 적절히 바꾸고 ‘오셔서 상담해 주시기 바랍니다’라는 합쇼체와 높임 표현을 자연스럽게 사용했습니다.\"}", "in_tok": 282, "out_tok": 297}
+{"uid": "hon/041", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"친한 대학 동기에게 자연스러운 해체 표현으로 적절히 변환했으며 모범 답안과 일치한다.\"}", "in_tok": 262, "out_tok": 41}
+{"uid": "hon/043", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'생신'을 '생일'로 바꾸고 해체 표현인 '축하해'를 사용하여 요구에 맞고 자연스럽습니다.\"}", "in_tok": 246, "out_tok": 44}
+{"uid": "hon/042", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"친동생에게 부탁하는 상황에 맞는 자연스러운 해체 표현이며 원문의 의미도 적절히 유지했다.\"}", "in_tok": 261, "out_tok": 39}
+{"uid": "hon/037", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체를 사용했고 ‘먹어’를 높임말인 ‘드시나요’로 자연스럽게 바꾸어 상황과 요구에 적절합니다.\"}", "in_tok": 244, "out_tok": 125}
+{"uid": "hon/039", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"해요체와 높임 표현을 적절히 사용했으며, 곧 내릴 예정이라는 의미도 자연스럽게 전달합니다.\"}", "in_tok": 254, "out_tok": 150}
+{"uid": "hon/045", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"모범 답안과 동일하며, 친한 후배에게 약속을 제안하는 자연스러운 해체 표현이다.\"}", "in_tok": 258, "out_tok": 39}
+{"uid": "hon/047", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"해체 표현으로 자연스럽게 변환했고, 필수 조건인 '뵙다→보다' 전환도 충족했다.\"}", "in_tok": 255, "out_tok": 42}
+{"uid": "hon/049", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"해체(반말)로 자연스럽게 변환했으며 모범 답안과 정확히 일치한다.\"}", "in_tok": 257, "out_tok": 37}
+{"uid": "hon/044", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"해체(반말)로 바꾸지 않고 존댓말 종결형 '-세요'를 사용했으며, 필수 조건인 '진지 잡수시다'를 '밥 먹다'로 전환하지 않았다.\"}", "in_tok": 253, "out_tok": 62}
+{"uid": "hon/048", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"동갑내기 사촌에게 자연스럽게 사용할 수 있는 해체 표현으로, 여행 제안의 의미도 정확히 전달한다.\"}", "in_tok": 256, "out_tok": 41}
+{"uid": "hon/035", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"해요체와 첫 문장은 적절하지만, ‘수리한 적 있으신가요?’는 중개인을 수리 경험의 주체로 높이는 듯해 원문의 집 수리 이력 질문으로는 다소 부자연스럽습니다.\"}", "in_tok": 263, "out_tok": 267}
+{"uid": "hon/046", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"'제가→내가' 전환이 빠졌고, 해체 상황에 맞지 않는 높임 표현인 '부탁드려도'를 사용했다.\"}", "in_tok": 263, "out_tok": 125}
+{"uid": "hon/050", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"친구에게 쓰는 자연스러운 해체 표현으로 원문의 경어를 적절히 변환했다.\"}", "in_tok": 259, "out_tok": 36}
+{"uid": "hon/038", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"해요체와 요청의 핵심은 충족하지만, 갈등 상황에서 ‘해 주세요’는 다소 직접적이어서 ‘해 주시겠어요?’보다 완곡함이 부족합니다.\"}", "in_tok": 262, "out_tok": 193}
+{"uid": "hon/051", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"원문을 그대로 반복하여 할아버지 앞에서 아버지를 높이지 않는 압존법 요구를 충족하지 못했습니다.\"}", "in_tok": 319, "out_tok": 41}
+{"uid": "hon/052", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"직장에서는 압존법을 쓰지 않는 표현도 표준 언어 예절상 허용되며, 청자인 회장에 대한 존대도 적절히 유지했습니다.\"}", "in_tok": 302, "out_tok": 51}
+{"uid": "hon/053", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"전달 주체인 어머니를 ‘께서’, ‘하셨어요’로 높여 압존법에 따라 낮추라는 요구를 충족하지 못했습니다.\"}", "in_tok": 284, "out_tok": 49}
+{"uid": "hon/057", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'품절'이라는 사물 상태에 부적절한 '-세요'를 제거하고 자연스럽게 '품절입니다'로 교정했습니다.\"}", "in_tok": 251, "out_tok": 43}
+{"uid": "hon/054", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"압존법을 적용하려면 사장보다 낮은 팀장에 대한 높임 표현인 ‘팀장님’과 ‘하셨습니다’를 각각 ‘팀장’과 ‘했습니다’로 낮춰야 하는데 원문을 그대로 유지했습니다.\"}", "in_tok": 270, "out_tok": 65}
+{"uid": "hon/056", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"사물인 '아메리카노'에 주체 높임 선어말 어미 '-시-'를 사용하지 않아 올바르고 자연스러운 표현입니다.\"}", "in_tok": 262, "out_tok": 48}
+{"uid": "hon/055", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"증조할머니 앞에서 할아버지를 높이는 주격 조사 ‘께서’와 선어말 어미 ‘-시-’를 사용해 압존법 요구를 충족하지 못했습니다.\"}", "in_tok": 289, "out_tok": 56}
+{"uid": "hon/058", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"모범 답안과 동일하며, 사물인 수수료를 과도하게 높이지 않은 자연스럽고 올바른 존대 표현입니다.\"}", "in_tok": 262, "out_tok": 44}
+{"uid": "hon/060", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"모범 답안과 일치하며 사물인 색상에 주체 높임을 적용한 과잉 존대를 올바르게 교정했습니다.\"}", "in_tok": 253, "out_tok": 45}
+{"uid": "hon/064", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"주체인 선생님과 관련 인물인 따님을 모두 적절히 높였으며, '두 분 계십니다'도 자연스럽고 올바른 존대 표현입니다.\"}", "in_tok": 260, "out_tok": 53}
+{"uid": "hon/063", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'밝으십니다'는 신체 부위인 '귀'를 통해 할머니를 간접적으로 높인 적절하고 자연스러운 표현입니다.\"}", "in_tok": 272, "out_tok": 46}
+{"uid": "hon/061", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"과잉 존대인 '되시겠습니다'를 제거해 '진료비는 만 오천 원입니다'로 자연스럽고 올바르게 교정했습니다.\"}", "in_tok": 252, "out_tok": 48}
+{"uid": "hon/065", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"주격 조사 '께서'와 높임 표현 '읽고 계십니다'를 사용해 외부 어른에게 적절한 존대를 자연스럽게 표현했습니다.\"}", "in_tok": 267, "out_tok": 49}
+{"uid": "hon/062", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'되세요'를 '됩니다'로 올바르게 고치고 적절한 주체 높임 표현인 '가시면'은 유지한 자연스러운 문장입니다.\"}", "in_tok": 261, "out_tok": 49}
+{"uid": "hon/066", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"'여쭙다'는 말하는 사람이 자신을 낮춰 윗사람에게 묻는 행위에 쓰는 말이므로, 상대가 나에게 묻는 상황에 사용한 겸양 표현 오류가 교정되지 않았습니다.\"}", "in_tok": 278, "out_tok": 66}
+{"uid": "hon/068", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"'수고하십시오'도 윗사람에게 수고를 명령·권유하는 표현이므로 부적절해 요구를 충족하지 못합니다.\"}", "in_tok": 291, "out_tok": 46}
+{"uid": "hon/070", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"자기 아버지를 외부인에게 '아버님'이 아닌 '아버지'로 올바르게 지칭했으며, 문장도 자연스럽습니다.\"}", "in_tok": 276, "out_tok": 49}
+{"uid": "hon/072", "model": "k-exaone", "score": 0, "raw": "{\"score\": 0, \"reason\": \"높임 표현은 사용했지만 필수 조건인 어휘 존대 ‘나이→연세’를 충족하지 못했습니다.\"}", "in_tok": 240, "out_tok": 43}
+{"uid": "hon/069", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"'이모'를 공적 호칭인 '사장님'으로 적절히 교정했지만, 해당 호칭을 권장하는 이유에 대한 해설이 빠졌습니다.\"}", "in_tok": 287, "out_tok": 112}
+{"uid": "hon/071", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'귀사'와 '저희 회사'로 격식 있게 지칭하고 합쇼체를 사용했으며, 전체 표현도 자연스럽습니다.\"}", "in_tok": 265, "out_tok": 44}
+{"uid": "hon/067", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'여쭤보다'를 중립적인 '문의하다'로 바로잡았으며, '문의해 주시기 바랍니다'도 안내 방송에서 자연스러운 존대 표현입니다.\"}", "in_tok": 274, "out_tok": 106}
+{"uid": "hon/059", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'걸리십니다'의 과잉 존대를 '걸립니다'로 올바르게 고쳤으며, 조사 '이'를 사용한 문장도 자연스럽습니다.\"}", "in_tok": 252, "out_tok": 49}
+{"uid": "hon/075", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'집'을 '댁'으로, '가다'를 '찾아뵙다'로 적절히 높였으며 격식 있는 종결 표현도 자연스럽습니다.\"}", "in_tok": 272, "out_tok": 53}
+{"uid": "hon/074", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'이름'을 높임말인 '성함'으로 바꾸고 해요체와 존대 표현을 사용한 자연스러운 문장이다.\"}", "in_tok": 248, "out_tok": 108}
+{"uid": "hon/076", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'말씀', '께', '전해 주세요'를 사용해 어휘 존대와 해요체를 모두 충족한 자연스러운 표현입니다.\"}", "in_tok": 261, "out_tok": 130}
+{"uid": "hon/073", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'식사'와 '드시다'를 사용해 어휘 존대를 실현했고, 합쇼체로 자연스럽게 식사를 권유했습니다.\"}", "in_tok": 279, "out_tok": 153}
+{"uid": "hon/078", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'생일'을 높임말인 '생신'으로 바꾸고 격식체를 사용해 요구를 충족한 자연스러운 표현입니다.\"}", "in_tok": 251, "out_tok": 220}
+{"uid": "hon/079", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'앉으셔서'로 어휘 존대를 실현하고 '기다려 주십시오'로 합쇼체의 정중한 요청을 자연스럽게 표현했습니다.\"}", "in_tok": 260, "out_tok": 170}
+{"uid": "hon/081", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"‘늦을 듯합니다’는 격식에 맞지만 ‘시작해 주세요’는 해요체이므로 합쇼체 요구를 완전히 충족하지 못했습니다.\"}", "in_tok": 279, "out_tok": 111}
+{"uid": "hon/082", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"격식 있는 경어법은 사용했으나 교수에게 보내는 이메일 맺음말로는 ‘안녕히 계십시오’가 다소 어색하고 ‘[이름] 드림/올림’ 서명이 빠졌습니다.\"}", "in_tok": 263, "out_tok": 132}
+{"uid": "hon/077", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"경어법 자체는 적절하지만, 동료에게 전달을 요청하는 명령문을 화자 자신이 전달하겠다는 약속으로 바꾸어 원문의 의도를 충족하지 못했습니다.\"}", "in_tok": 272, "out_tok": 171}
+{"uid": "hon/080", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"합쇼체와 높임 표현은 사용했지만, 상사에게 전하는 격식 있는 조문 인사로는 관용적인 애도 표현이 부족하고 '마음이 아픕니다'가 다소 부자연스럽습니다.\"}", "in_tok": 283, "out_tok": 126}
+{"uid": "hon/086", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"모범 답안과 동일하며 발표 상황에 적절한 합쇼체와 높임 표현을 자연스럽게 사용했습니다.\"}", "in_tok": 251, "out_tok": 39}
+{"uid": "hon/087", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"조사 '에'가 생략되었지만 구어에서 자연스럽고, 교사에게 사용하는 해요체 이상의 공손한 요청 표현입니다.\"}", "in_tok": 252, "out_tok": 45}
+{"uid": "hon/083", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"고객에게 적절한 합쇼체를 사용했으며 전화 통화 종료 표현으로도 자연스럽습니다.\"}", "in_tok": 252, "out_tok": 133}
+{"uid": "hon/088", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"어른에게 길을 묻는 상황에 맞게 높임 표현을 사용했으며 자연스럽고 적절한 문장입니다.\"}", "in_tok": 257, "out_tok": 41}
+{"uid": "hon/084", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"집주인을 높이는 선어말 어미 ‘-시-’와 해요체를 사용해 계약 연장 의사를 정중하고 자연스럽게 묻고 있습니다.\"}", "in_tok": 256, "out_tok": 217}
+{"uid": "hon/094", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"상사에게 적절한 합쇼체를 사용했으며, 돌잔치 축하와 참석 의사를 자연스럽게 표현했습니다.\"}", "in_tok": 263, "out_tok": 41}
+{"uid": "hon/093", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체와 주체 높임을 적절히 사용했으며, 쾌유를 바라는 뜻과 걱정했다는 내용을 자연스럽게 전달했습니다.\"}", "in_tok": 271, "out_tok": 108}
+{"uid": "hon/089", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체의 정중한 의문형을 사용해 은사에게 주례를 부탁하는 뜻을 자연스럽고 예의 바르게 표현했습니다.\"}", "in_tok": 257, "out_tok": 45}
+{"uid": "hon/085", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"손위 상대를 높이는 ‘오실’과 해요체 의문형 ‘예정이신가요’를 사용한 자연스럽고 적절한 표현입니다.\"}", "in_tok": 244, "out_tok": 158}
+{"uid": "hon/095", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘있어요?’는 해요체를 적절히 사용한 자연스러운 예약 문의 표현입니다.\"}", "in_tok": 244, "out_tok": 80}
+{"uid": "hon/099", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'건강하시고'와 '사시기를 바랍니다'에 주체 존대와 정중한 종결 표현이 적절히 사용된 자연스러운 덕담입니다.\"}", "in_tok": 287, "out_tok": 50}
+{"uid": "hon/097", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 적절히 사용했으며, 신입사원 자기소개 상황에도 자연스러운 표현입니다.\"}", "in_tok": 261, "out_tok": 37}
+{"uid": "hon/092", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"어른에게 선물을 건네는 상황에 맞게 높임과 정중한 부탁 표현을 자연스럽게 사용했습니다.\"}", "in_tok": 250, "out_tok": 124}
+{"uid": "hon/091", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 적절히 사용했으며, 퇴사 인사 상황에 맞게 원문의 의미를 자연스럽게 전달했습니다.\"}", "in_tok": 264, "out_tok": 95}
+{"uid": "hon/090", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"합쇼체를 사용하고 ‘적절하지 않을 수 있다’, ‘더 바람직할 수 있다’로 직접적인 반박을 완곡하게 표현했습니다.\"}", "in_tok": 284, "out_tok": 127}
+{"uid": "idm/003", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘식은 죽 먹기’라는 관용구를 적절히 사용해 아주 쉬운 일임을 자연스럽게 강조했다.\"}", "in_tok": 267, "out_tok": 87}
+{"uid": "hon/098", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"합쇼체와 가격 정정은 적절하지만, '아닙니다'가 직접적인 부정이라 완곡화 요구를 충분히 충족하지 못했습니다.\"}", "in_tok": 283, "out_tok": 104}
+{"uid": "hon/100", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"격식 있는 조문 상황에 맞는 관용구를 사용했고 높임말도 일관되어 자연스럽다.\"}", "in_tok": 300, "out_tok": 97}
+{"uid": "idm/005", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 전달하지만, 요구된 속담이나 관용구를 사용하지 않아 과제 요건을 충족하지 못했다.\"}", "in_tok": 264, "out_tok": 43}
+{"uid": "idm/001", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 일부 전달되지만, 통용되는 속담이나 관용구가 아닌 임의로 만든 표현이어서 요구를 충족하지 못한다.\"}", "in_tok": 277, "out_tok": 148}
+{"uid": "hon/096", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"합쇼체와 완곡한 제안은 갖추었지만, ‘계산에 오류가 있으신’은 사물인 오류를 높이는 듯해 어색하므로 ‘계산에 오류가 있는 것 같아’가 더 자연스럽습니다.\"}", "in_tok": 280, "out_tok": 248}
+{"uid": "idm/008", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 전달되지만 속담이나 관용구를 사용하지 않아 요구를 충족하지 못했다.\"}", "in_tok": 257, "out_tok": 88}
+{"uid": "idm/002", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 전달하지만, 요구된 속담이나 관용구를 사용하지 않아 과제를 충족하지 못했다.\"}", "in_tok": 279, "out_tok": 112}
+{"uid": "idm/011", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"오랜 노력 끝에 성공한 상황에 맞는 속담인 '고생 끝에 낙이 온다'를 자연스럽게 사용했다.\"}", "in_tok": 266, "out_tok": 44}
+{"uid": "idm/006", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 핵심 의미는 맞지만, 요구된 속담이나 관용구를 사용하지 않았다.\"}", "in_tok": 267, "out_tok": 87}
+{"uid": "idm/013", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"어릴 때의 버릇이 어른이 되어서도 이어진다는 뜻의 속담을 정확하고 자연스럽게 사용했다.\"}", "in_tok": 261, "out_tok": 42}
+{"uid": "idm/007", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘복이 굴러들어오다’라는 자연스러운 관용적 표현으로 기대하지 않았던 행운이 생긴 상황을 적절히 나타냈다.\"}", "in_tok": 271, "out_tok": 123}
+{"uid": "idm/009", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"자기 잘못은 보지 못한 채 남의 작은 흠만 탓한다는 의미의 관용 표현을 문맥에 맞게 자연스럽게 사용했다.\"}", "in_tok": 295, "out_tok": 49}
+{"uid": "idm/015", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황에 맞는 속담이나 관용구가 아니며, '원수보다 더 미운 놈은 원수다'는 의미도 부자연스럽고 요구한 상황을 제대로 나타내지 못한다.\"}", "in_tok": 272, "out_tok": 60}
+{"uid": "idm/010", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만 요구된 속담이나 관용구를 사용하지 않아 과제 요구를 충족하지 못했다.\"}", "in_tok": 261, "out_tok": 81}
+{"uid": "idm/019", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘낙숫물이 댓돌을 뚫는다’와 같은 의미를 자연스럽게 풀어 쓴 문장으로, 꾸준히 하면 이룰 수 있다는 격려의 뜻에 부합합니다.\"}", "in_tok": 279, "out_tok": 61}
+{"uid": "idm/004", "model": "k-exaone", "score": 0, "raw": "{\"score\": 0, \"reason\": \"상황에 맞는 충고이지만 속담이나 관용구를 사용하라는 핵심 요구를 충족하지 못했다.\"}", "in_tok": 280, "out_tok": 159}
+{"uid": "idm/020", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘엎질러진 물은 주워 담을 수 없다’는 관용적 표현을 자연스럽게 사용해 이미 벌어진 일을 후회해도 소용없다는 의미를 정확히 전달한다.\"}", "in_tok": 274, "out_tok": 57}
+{"uid": "idm/024", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘급할수록 돌아가라’는 아무리 급해도 서두르지 말고 순서와 절차를 따르라는 뜻의 자연스럽고 적절한 속담이다.\"}", "in_tok": 279, "out_tok": 54}
+{"uid": "idm/016", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"'가난한 집 제사 돌아오듯'이라는 속담을 잘못 변형하고 의미도 오용하여 서로 돕는 상황에 적절하지 않다.\"}", "in_tok": 284, "out_tok": 147}
+{"uid": "idm/014", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"상황에 맞는 속담을 사용했지만 ‘석 자’의 띄어쓰기가 틀렸고 문장 연결이 다소 부자연스럽다.\"}", "in_tok": 282, "out_tok": 129}
+{"uid": "idm/021", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만, 요구된 속담이나 관용구를 사용하지 않아 요구를 충족하지 못했다.\"}", "in_tok": 270, "out_tok": 75}
+{"uid": "idm/012", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"의미는 통하지만 ‘입만 열면 꽃피는 말, 열매는 없다’는 실제 속담이나 관용구가 아니므로 요구를 충족하지 못했다.\"}", "in_tok": 295, "out_tok": 136}
+{"uid": "idm/018", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"작은 손해를 감수해 큰 성과를 얻자는 뜻은 맞지만, 통용되는 속담이나 관용구를 사용한 표현으로 보기는 어렵다.\"}", "in_tok": 275, "out_tok": 131}
+{"uid": "idm/022", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 맞는 속담인 ‘남의 떡이 더 커 보인다’를 자연스럽고 정확하게 사용했다.\"}", "in_tok": 253, "out_tok": 39}
+{"uid": "idm/026", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"이 속담은 자신의 큰 허물은 모르고 남의 작은 허물을 탓한다는 뜻으로, 모두가 꺼리는 일을 아무도 맡지 않으려는 상황과 무관합니다.\"}", "in_tok": 272, "out_tok": 55}
+{"uid": "idm/028", "model": "k-exaone", "score": 0, "raw": "{\"score\": 0, \"reason\": \"‘남의 떡이 더 커 보인다’는 남의 것이 자기 것보다 좋아 보인다는 뜻으로, 전문가가 정작 자기 일은 챙기지 못하는 상황과는 무관합니다.\"}", "in_tok": 270, "out_tok": 60}
+{"uid": "idm/032", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"자녀가 부모의 말과 행동을 보고 배운다는 의미를 자연스러운 관용적 표현으로 나타냈다.\"}", "in_tok": 287, "out_tok": 86}
+{"uid": "idm/029", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 전달하지만, 요구된 속담이나 관용구를 사용하지 않아 조건을 충족하지 못했다.\"}", "in_tok": 279, "out_tok": 72}
+{"uid": "idm/030", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만, 요구된 속담이나 관용구를 사용하지 않고 내용을 그대로 서술했습니다.\"}", "in_tok": 266, "out_tok": 38}
+{"uid": "idm/023", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘목매다’라는 관용 표현을 사용해 확실하지 않은 이익을 지나치게 기대하지 말라는 충고를 자연스럽게 전달했다.\"}", "in_tok": 279, "out_tok": 202}
+{"uid": "idm/017", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"억울하게 의심받는 핵심 상황은 드러나지만, 뚜렷한 속담이나 관용구를 사용하지 않았고 ‘무죄한 사람’도 다소 부자연스럽다.\"}", "in_tok": 266, "out_tok": 425}
+{"uid": "idm/033", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"말 한마디의 큰 힘을 강조하는 적절한 속담을 정확하고 자연스럽게 사용했다.\"}", "in_tok": 264, "out_tok": 36}
+{"uid": "idm/027", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"남을 따라 했다가 이득을 못 본 맥락은 맞지만, ‘남 따라 장에 가다’는 정형화된 속담이 아니며 ‘갔다가’가 자연스럽다.\"}", "in_tok": 287, "out_tok": 243}
+{"uid": "idm/025", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"상황의 핵심은 드러나고 ‘입을 다물다’라는 관용적 표현도 있으나, 문장 종결이 ‘다물다’로 어색하고 상황에 딱 맞는 속담·관용구 사용은 미흡하다.\"}", "in_tok": 275, "out_tok": 226}
+{"uid": "idm/037", "model": "k-exaone", "score": 0, "raw": "{\"score\": 0, \"reason\": \"상황의 의미는 맞지만, 요구된 속담이나 관용구를 사용하지 않아 요구를 충족하지 못했다.\"}", "in_tok": 263, "out_tok": 43}
+{"uid": "idm/034", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘호랑이도 제 말하면 온다’는 말하던 대상이 때마침 나타난다는 뜻으로, 제대로 알지 못하면서 아는 척하다 들통난 상황과는 무관한 속담이다.\"}", "in_tok": 274, "out_tok": 61}
+{"uid": "idm/036", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 정확히 맞는 관용 표현을 자연스러운 서술형 문장으로 사용했다.\"}", "in_tok": 274, "out_tok": 125}
+{"uid": "idm/041", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘진퇴양난이다’는 이러지도 저러지도 못하는 곤란한 처지를 정확하고 자연스럽게 나타내는 관용 표현이다.\"}", "in_tok": 268, "out_tok": 47}
+{"uid": "idm/035", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"기존 속담을 부자연스럽게 변형했으며, 위험을 감수해 성과를 얻는다는 뜻에 가까워 무모함의 맥락에도 맞지 않는다.\"}", "in_tok": 276, "out_tok": 113}
+{"uid": "idm/042", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 정확히 맞는 속담인 '백문이 불여일견'을 자연스럽게 사용했다.\"}", "in_tok": 252, "out_tok": 38}
+{"uid": "idm/038", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘아는 척하는 자가 가장 위험하다’는 일반적인 서술일 뿐 속담이나 관용구를 사용하지 않아 요구를 충족하지 못했다.\"}", "in_tok": 270, "out_tok": 96}
+{"uid": "idm/045", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"가까이 있는 것을 오히려 찾지 못하는 상황에 알맞은 속담을 자연스럽게 사용했다.\"}", "in_tok": 254, "out_tok": 38}
+{"uid": "idm/043", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘호랑이도 제 말하면 온다’는 말하던 대상이 마침 나타난 상황에 쓰는 속담으로, 겁 없는 신입이 베테랑에게 대드는 상황과 의미가 맞지 않아 관용구를 오용했다.\"}", "in_tok": 279, "out_tok": 68}
+{"uid": "idm/040", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘호랑이도 제 말하면 온다’는 당사자가 없는 자리에서 그 사람을 말하면 나타난다는 뜻이므로, 평소 잘하던 사람이 결정적 순간에 실수한 상황과 무관한 속담 오용이다.\"}", "in_tok": 330, "out_tok": 66}
+{"uid": "idm/031", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘가는 날이 장날’은 일이 공교롭게 맞아떨어지는 상황을 뜻해, 불운한 사람이 하는 일마다 방해받는다는 의미로 쓰기에는 부적절하다.\"}", "in_tok": 294, "out_tok": 232}
+{"uid": "idm/044", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"배신당한 심정은 적절히 드러나지만, 통상적인 속담 표현인 ‘믿는 도끼에 발등 찍힌다’를 ‘믿었던 도끼’로 변형해 다소 부자연스럽다.\"}", "in_tok": 275, "out_tok": 213}
+{"uid": "idm/047", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만 요구된 속담이나 관용구를 사용하지 않았으므로 요구를 충족하지 못했다.\"}", "in_tok": 282, "out_tok": 74}
+{"uid": "idm/039", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"강한 상대에게 무모하게 도전한다는 뜻은 자연스럽게 전달되지만, 일반적으로 굳어진 속담이나 관용구로 보기는 어렵다.\"}", "in_tok": 270, "out_tok": 207}
+{"uid": "idm/048", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 핵심 의미는 맞지만 속담이나 관용구를 사용하지 않아 요구를 충족하지 못했다.\"}", "in_tok": 270, "out_tok": 91}
+{"uid": "idm/046", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘내 코가 석 자’라는 관용구를 상황에 맞게 사용해 남을 도울 여유가 없다는 뜻을 자연스럽게 표현했다.\"}", "in_tok": 259, "out_tok": 121}
+{"uid": "idm/051", "model": "k-exaone", "score": 0, "raw": "{\"score\": 0, \"reason\": \"상황의 의미는 전달했지만, 요구된 속담이나 관용구를 사용하지 않아 요구를 충족하지 못했다.\"}", "in_tok": 278, "out_tok": 44}
+{"uid": "idm/050", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'공든 탑이 무너지다'라는 적절한 표현을 활용해 오랜 노력이 한순간의 실수로 무너진 상황을 자연스럽게 나타냈다.\"}", "in_tok": 304, "out_tok": 127}
+{"uid": "idm/049", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"'사람을 물건처럼 대한다'는 일반적인 서술일 뿐 속담이나 관용구가 아니므로 요구를 충족하지 못했다.\"}", "in_tok": 299, "out_tok": 92}
+{"uid": "idm/057", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 적절한 속담인 '시작이 반이다'를 자연스러운 한 문장으로 사용해 요구를 충족했다.\"}", "in_tok": 259, "out_tok": 44}
+{"uid": "idm/053", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"두 가지 이익을 한꺼번에 얻었다는 뜻의 관용구를 자연스럽게 사용했다.\"}", "in_tok": 273, "out_tok": 97}
+{"uid": "idm/055", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘싹수가 보이다’라는 관용적 표현을 사용해 어릴 때부터 장래성이 드러난다는 뜻을 자연스럽게 나타냈다.\"}", "in_tok": 260, "out_tok": 235}
+{"uid": "idm/052", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'겉핥기 공부'가 본질을 파고들지 않고 겉만 훑는 공부 방식을 정확히 나타내며, 관용구를 활용한 문장도 자연스럽다.\"}", "in_tok": 275, "out_tok": 164}
+{"uid": "idm/054", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상대의 속마음을 알기 어렵다는 취지는 있으나, 속담이나 관용구가 아닌 일반적인 표현이어서 요구를 충족하지 못했다.\"}", "in_tok": 265, "out_tok": 104}
+{"uid": "idm/056", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"상황의 핵심 의미는 전달하지만, 요구된 속담이나 관용구가 아닌 일반적인 서술에 가깝다.\"}", "in_tok": 264, "out_tok": 175}
+{"uid": "idm/058", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘남의 떡이 더 커 보인다’는 남의 것이 더 좋아 보인다는 뜻으로, 당사자보다 주변 사람이 더 나서서 애태우는 상황과 무관하다.\"}", "in_tok": 265, "out_tok": 55}
+{"uid": "idm/062", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 반영했지만 속담이나 관용구를 사용하라는 요구를 충족하지 못했다.\"}", "in_tok": 272, "out_tok": 39}
+{"uid": "idm/064", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"아무 반응 없는 상대에게 말하는 답답함을 '벽에 대고 말하다'라는 관용구로 자연스럽게 표현했다.\"}", "in_tok": 265, "out_tok": 44}
+{"uid": "idm/060", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 전달되지만, 속담이나 관용구가 아닌 일반적인 서술이어서 요구를 충족하지 못한다.\"}", "in_tok": 261, "out_tok": 152}
+{"uid": "idm/063", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘하늘의 별 따기’라는 관용구를 적절히 사용하여 목표를 이루기 몹시 어렵다는 뜻을 자연스럽게 표현했다.\"}", "in_tok": 249, "out_tok": 111}
+{"uid": "idm/061", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"상황에 맞는 관용구이지만, 요구한 자연스러운 한 문장 형태가 아니라 표현만 제시했다.\"}", "in_tok": 251, "out_tok": 87}
+{"uid": "idm/067", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"절박한 상황에서 어떤 수단이라도 붙잡으려는 심정을 '지푸라기라도 잡는다'라는 관용적 표현으로 자연스럽게 나타냈다.\"}", "in_tok": 262, "out_tok": 51}
+{"uid": "idm/066", "model": "k-exaone", "score": 0, "raw": "{\"score\": 0, \"reason\": \"상황 자체는 정확히 서술했지만, 요구된 속담이나 관용구를 사용하지 않아 과제 요건을 충족하지 못했다.\"}", "in_tok": 274, "out_tok": 49}
+{"uid": "idm/068", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만, 요구된 속담이나 관용구를 사용하지 않고 상황을 그대로 서술했다.\"}", "in_tok": 265, "out_tok": 39}
+{"uid": "idm/072", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 전달하지만, 요구된 속담이나 관용구를 사용하지 않아 과제 요구를 충족하지 못했다.\"}", "in_tok": 280, "out_tok": 42}
+{"uid": "idm/071", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 전달하지만, 요구된 속담이나 관용구를 사용하지 않은 일반적인 표현이다.\"}", "in_tok": 270, "out_tok": 37}
+{"uid": "idm/065", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘겉만 번지르르하다’라는 관용적 표현을 사용해 내용 없이 겉만 요란한 행사에 대한 실망을 자연스럽게 나타냈다.\"}", "in_tok": 273, "out_tok": 126}
+{"uid": "idm/059", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"‘사공이 많으면 배가 산으로 간다’를 상황에 맞게 변형하여 의미가 정확하고 문장도 자연스럽다.\"}", "in_tok": 259, "out_tok": 173}
+{"uid": "idm/073", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미를 그대로 반복했을 뿐, 요구된 속담이나 관용구를 사용하지 않았다.\"}", "in_tok": 254, "out_tok": 67}
+{"uid": "idm/070", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 핵심 의미는 맞지만 속담이나 관용구를 사용하라는 요구를 충족하지 못했다.\"}", "in_tok": 288, "out_tok": 85}
+{"uid": "idm/075", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황의 인과응보 의미에 맞는 속담을 자연스러운 한 문장으로 사용했다.\"}", "in_tok": 275, "out_tok": 36}
+{"uid": "idm/069", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'강 건너 불 보듯 하다'를 상황에 맞게 사용한 자연스러운 문장이다.\"}", "in_tok": 278, "out_tok": 113}
+{"uid": "idm/076", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 전달되지만, ‘강한 바람 타고 나는 새처럼’은 통용되는 속담이나 관용구가 아니어서 요구를 충족하지 못한다.\"}", "in_tok": 286, "out_tok": 95}
+{"uid": "idm/077", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"불필요한 걱정을 한다는 의미는 담았지만 속담이나 관용구를 사용하지 않아 요구를 충족하지 못했다.\"}", "in_tok": 263, "out_tok": 105}
+{"uid": "idm/074", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 핵심 의미는 맞지만 속담이나 관용구를 사용하지 않아 요구를 충족하지 못했다.\"}", "in_tok": 273, "out_tok": 91}
+{"uid": "idm/079", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황 설명을 그대로 반복했을 뿐, 요구된 속담이나 관용구를 사용한 자연스러운 문장을 제시하지 않았습니다.\"}", "in_tok": 284, "out_tok": 44}
+{"uid": "idm/078", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"‘호랑이도 제 말하면 온다’는 말하던 사람이 때마침 나타난다는 뜻이므로, 엉뚱한 사람이 이득을 가로챈 상황에는 맞지 않는 관용구 오용이다.\"}", "in_tok": 289, "out_tok": 120}
+{"uid": "idm/082", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 비슷하지만 속담이나 관용구가 아닌 일반적인 서술이므로 요구를 충족하지 못했다.\"}", "in_tok": 256, "out_tok": 112}
+{"uid": "idm/087", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'피할 수 없으면 즐겨라'라는 허용 표현의 의미를 자연스럽게 문장으로 나타내어 상황과 요구에 적절하다.\"}", "in_tok": 278, "out_tok": 89}
+{"uid": "idm/086", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 핵심 의미는 담았지만 속담이나 관용구를 사용한 자연스러운 한 문장이라는 요구를 충족하지 못했습니다.\"}", "in_tok": 272, "out_tok": 46}
+{"uid": "idm/084", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"상황에 알맞은 속담인 '호랑이도 제 말 하면 온다'를 자연스럽게 사용했다.\"}", "in_tok": 275, "out_tok": 39}
+{"uid": "idm/088", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만, 요구된 속담이나 관용구를 사용하지 않고 상황을 그대로 풀어 썼다.\"}", "in_tok": 269, "out_tok": 41}
+{"uid": "idm/085", "model": "k-exaone", "score": 1, "raw": "{\"score\":1,\"reason\":\"점진적인 악화를 알아차리지 못한다는 핵심 의미는 맞지만, 통용되는 속담·관용구라기보다 ‘끓는 물 속의 개구리’ 비유를 부자연스럽게 서술한 표현이다.\"}", "in_tok": 263, "out_tok": 168}
+{"uid": "idm/083", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"뜻은 상황에 맞지만 속담이나 관용구를 사용하지 않았고 ‘반가운’이 반복되어 표현도 부자연스럽다.\"}", "in_tok": 281, "out_tok": 176}
+{"uid": "idm/093", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 핵심 의미는 맞지만, 요구된 속담이나 관용구를 사용하지 않아 과제 요구를 충족하지 못했다.\"}", "in_tok": 265, "out_tok": 44}
+{"uid": "idm/080", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"'눈앞의 떡도 놓치는 꼴'은 통용되는 속담이나 관용구가 아니며, 목표를 놓친 뒤 멍하니 있는 상황도 정확히 나타내지 못한다.\"}", "in_tok": 278, "out_tok": 192}
+{"uid": "idm/096", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 핵심 의미는 맞지만, 요구된 속담이나 관용구를 사용하지 않고 상황을 그대로 서술했다.\"}", "in_tok": 277, "out_tok": 41}
+{"uid": "idm/097", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"윗사람이 모범을 보여야 아랫사람이 따른다는 뜻의 속담을 정확하고 자연스럽게 사용했다.\"}", "in_tok": 269, "out_tok": 42}
+{"uid": "idm/089", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만 요구된 속담이나 관용구를 사용하지 않아 과제 요건을 충족하지 못했다.\"}", "in_tok": 273, "out_tok": 76}
+{"uid": "idm/092", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"관용구 ‘꼬리를 물다’를 자연스럽게 사용해 나쁜 일이 연이어 닥친다는 의미를 잘 표현했다.\"}", "in_tok": 261, "out_tok": 143}
+{"uid": "idm/090", "model": "k-exaone", "score": 0, "raw": "{\"score\": 0, \"reason\": \"상황은 정확히 설명했지만 요구된 속담이나 관용구를 사용하지 않아 과제 요건을 충족하지 못했다.\"}", "in_tok": 279, "out_tok": 46}
+{"uid": "idm/094", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 전달하지만 요구된 속담이나 관용구를 사용하지 않아 과제 요건을 충족하지 못했다.\"}", "in_tok": 259, "out_tok": 42}
+{"uid": "idm/095", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황에 맞는 충고이지만, 요구된 속담이나 관용구를 사용하지 않아 과제 요건을 충족하지 못했다.\"}", "in_tok": 289, "out_tok": 82}
+{"uid": "idm/100", "model": "k-exaone", "score": 0, "raw": "{\"score\": 0, \"reason\": \"상황의 의미는 맞지만 요구된 속담이나 관용구를 사용하지 않아 과제 요건을 충족하지 못했다.\"}", "in_tok": 267, "out_tok": 45}
+{"uid": "idm/091", "model": "k-exaone", "score": 2, "raw": "{\"score\":2,\"reason\":\"'이도 저도 아니게 되었다'라는 관용적 표현을 사용해 상황을 자연스럽게 나타냈다.\"}", "in_tok": 262, "out_tok": 265}
+{"uid": "idm/099", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만 요구된 속담이나 관용구를 사용하지 않아 과제를 충족하지 못했다.\"}", "in_tok": 297, "out_tok": 77}
+{"uid": "idm/081", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"표현이 끝없이 중복되고 문장이 미완성되어 자연스러운 한 문장이라는 요구를 충족하지 못하며, 제시한 표현도 적절한 속담이나 관용구로 보기 어렵다.\"}", "in_tok": 1590, "out_tok": 60}
+{"uid": "idm/098", "model": "k-exaone", "score": 0, "raw": "{\"score\":0,\"reason\":\"상황의 의미는 맞지만 요구된 속담이나 관용구를 사용하지 않아 과제 요건을 충족하지 못했다.\"}", "in_tok": 279, "out_tok": 78}

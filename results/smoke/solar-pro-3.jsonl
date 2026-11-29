@@ -1,0 +1,8 @@
+{"uid": "haerae/correct_definition_matching/0", "parsed": "D", "gold": "D", "correct": true, "content": "D", "reasoning_chars": 0, "in_tok": 391, "out_tok": 3}
+{"uid": "haerae/correct_definition_matching/1", "parsed": "A", "gold": "A", "correct": true, "content": "A", "reasoning_chars": 0, "in_tok": 191, "out_tok": 3}
+{"uid": "kmmlu/Accounting/14", "parsed": "A", "gold": "A", "correct": true, "content": "A", "reasoning_chars": 0, "in_tok": 129, "out_tok": 3}
+{"uid": "click/KIIP_economy_1", "parsed": "A", "gold": "C", "correct": false, "content": "A", "reasoning_chars": 0, "in_tok": 139, "out_tok": 3}
+{"uid": "click/KIIP_economy_2", "parsed": "A", "gold": "A", "correct": true, "content": "A", "reasoning_chars": 0, "in_tok": 144, "out_tok": 3}
+{"uid": "kobest/boolq/0", "parsed": "B", "gold": "B", "correct": true, "content": "B", "reasoning_chars": 0, "in_tok": 151, "out_tok": 3}
+{"uid": "kobest/boolq/1", "parsed": "B", "gold": "B", "correct": true, "content": "B", "reasoning_chars": 0, "in_tok": 137, "out_tok": 3}
+{"uid": "kmmlu/Accounting/81", "parsed": "D", "gold": "D", "correct": true, "content": "D", "reasoning_chars": 0, "in_tok": 247, "out_tok": 3}

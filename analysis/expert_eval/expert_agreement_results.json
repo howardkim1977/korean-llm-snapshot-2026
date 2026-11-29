@@ -1,0 +1,278 @@
+{
+ "n_items": 180,
+ "raters": [
+  "A",
+  "B",
+  "C"
+ ],
+ "inter_rater": {
+  "A|B": [
+   0.4541319181197877,
+   0.3085787451984635,
+   0.5866141732283465
+  ],
+  "A|C": [
+   0.7023197604255129,
+   0.5935709429931048,
+   0.7961050843027055
+  ],
+  "B|C": [
+   0.47045624532535524,
+   0.34450443108892737,
+   0.5884146341463414
+  ]
+ },
+ "krippendorff_alpha_interval": 0.5453223094018846,
+ "krippendorff_alpha_ordinal": 0.5414971463199789,
+ "human_vs_judge": {
+  "gpt-5.6-sol": [
+   0.6851851851851851,
+   0.5854949708840655,
+   0.7694625816172778
+  ],
+  "opus-5": [
+   0.6635765550239234,
+   0.5730592479122399,
+   0.7393547219331191
+  ],
+  "gpt-5.2": [
+   0.6422101449275363,
+   0.537934968625214,
+   0.7361338075555128
+  ],
+  "opus-4.8": [
+   0.65625,
+   0.5570866141732284,
+   0.741152383737935
+  ]
+ },
+ "per_model": {
+  "gemini-3.5-flash-lite": {
+   "n": 30,
+   "expert_mean": 1.6,
+   "ci": [
+    1.3888888888888888,
+    1.8
+   ],
+   "judge_mean": 1.3666666666666667
+  },
+  "gemini-3.6-flash": {
+   "n": 30,
+   "expert_mean": 1.6888888888888887,
+   "ci": [
+    1.5,
+    1.8444444444444446
+   ],
+   "judge_mean": 1.7166666666666666
+  },
+  "hyperclova-x": {
+   "n": 30,
+   "expert_mean": 1.2,
+   "ci": [
+    0.9222222222222223,
+    1.4555555555555557
+   ],
+   "judge_mean": 1.2666666666666666
+  },
+  "k-exaone": {
+   "n": 30,
+   "expert_mean": 1.2666666666666664,
+   "ci": [
+    1.0222222222222224,
+    1.5111111111111113
+   ],
+   "judge_mean": 1.0
+  },
+  "kimi-k3": {
+   "n": 30,
+   "expert_mean": 1.5,
+   "ci": [
+    1.2555555555555558,
+    1.722222222222222
+   ],
+   "judge_mean": 1.2666666666666666
+  },
+  "solar-pro-3": {
+   "n": 30,
+   "expert_mean": 1.3333333333333333,
+   "ci": [
+    1.1,
+    1.5666666666666664
+   ],
+   "judge_mean": 1.0
+  }
+ },
+ "rank_human": [
+  "gemini-3.6-flash",
+  "gemini-3.5-flash-lite",
+  "kimi-k3",
+  "solar-pro-3",
+  "k-exaone",
+  "hyperclova-x"
+ ],
+ "rank_judge": [
+  "gemini-3.6-flash",
+  "gemini-3.5-flash-lite",
+  "hyperclova-x",
+  "kimi-k3",
+  "k-exaone",
+  "solar-pro-3"
+ ],
+ "kendall_tau": 0.4666666666666667,
+ "large_disagreements": [
+  {
+   "sample_id": "E002",
+   "uid": "idm/079",
+   "model": "kimi-k3",
+   "human": 1.0,
+   "judge": 0.0
+  },
+  {
+   "sample_id": "E003",
+   "uid": "hon/069",
+   "model": "k-exaone",
+   "human": 2.0,
+   "judge": 1.0
+  },
+  {
+   "sample_id": "E004",
+   "uid": "idm/044",
+   "model": "solar-pro-3",
+   "human": 2.0,
+   "judge": 1.0
+  },
+  {
+   "sample_id": "E008",
+   "uid": "hon/077",
+   "model": "k-exaone",
+   "human": 1.3333333333333333,
+   "judge": 0.0
+  },
+  {
+   "sample_id": "E020",
+   "uid": "idm/091",
+   "model": "kimi-k3",
+   "human": 1.6666666666666667,
+   "judge": 0.5
+  },
+  {
+   "sample_id": "E038",
+   "uid": "idm/087",
+   "model": "solar-pro-3",
+   "human": 2.0,
+   "judge": 1.0
+  },
+  {
+   "sample_id": "E046",
+   "uid": "idm/061",
+   "model": "k-exaone",
+   "human": 2.0,
+   "judge": 1.0
+  },
+  {
+   "sample_id": "E058",
+   "uid": "idm/035",
+   "model": "k-exaone",
+   "human": 1.0,
+   "judge": 0.0
+  },
+  {
+   "sample_id": "E076",
+   "uid": "hon/069",
+   "model": "gemini-3.5-flash-lite",
+   "human": 2.0,
+   "judge": 0.5
+  },
+  {
+   "sample_id": "E080",
+   "uid": "hon/010",
+   "model": "solar-pro-3",
+   "human": 1.0,
+   "judge": 0.0
+  },
+  {
+   "sample_id": "E103",
+   "uid": "idm/063",
+   "model": "gemini-3.6-flash",
+   "human": 2.0,
+   "judge": 1.0
+  },
+  {
+   "sample_id": "E109",
+   "uid": "hon/025",
+   "model": "gemini-3.5-flash-lite",
+   "human": 2.0,
+   "judge": 1.0
+  },
+  {
+   "sample_id": "E110",
+   "uid": "idm/002",
+   "model": "k-exaone",
+   "human": 1.0,
+   "judge": 0.0
+  },
+  {
+   "sample_id": "E114",
+   "uid": "idm/081",
+   "model": "solar-pro-3",
+   "human": 1.3333333333333333,
+   "judge": 0.0
+  },
+  {
+   "sample_id": "E116",
+   "uid": "idm/012",
+   "model": "gemini-3.5-flash-lite",
+   "human": 2.0,
+   "judge": 1.0
+  },
+  {
+   "sample_id": "E123",
+   "uid": "hon/054",
+   "model": "kimi-k3",
+   "human": 1.6666666666666667,
+   "judge": 0.5
+  },
+  {
+   "sample_id": "E127",
+   "uid": "hon/006",
+   "model": "k-exaone",
+   "human": 1.0,
+   "judge": 2.0
+  },
+  {
+   "sample_id": "E136",
+   "uid": "hon/068",
+   "model": "kimi-k3",
+   "human": 1.0,
+   "judge": 0.0
+  },
+  {
+   "sample_id": "E149",
+   "uid": "hon/065",
+   "model": "kimi-k3",
+   "human": 2.0,
+   "judge": 1.0
+  },
+  {
+   "sample_id": "E151",
+   "uid": "idm/030",
+   "model": "hyperclova-x",
+   "human": 1.6666666666666667,
+   "judge": 0.5
+  },
+  {
+   "sample_id": "E174",
+   "uid": "idm/012",
+   "model": "hyperclova-x",
+   "human": 2.0,
+   "judge": 1.0
+  },
+  {
+   "sample_id": "E178",
+   "uid": "hon/047",
+   "model": "hyperclova-x",
+   "human": 0.3333333333333333,
+   "judge": 2.0
+  }
+ ]
+}

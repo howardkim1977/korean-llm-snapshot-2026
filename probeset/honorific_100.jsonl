@@ -1,0 +1,100 @@
+{"uid": "hon/001", "type": "convert", "situation": "팀장에게 업무 보고", "source": "보고서 다 썼어. 내일 줄게.", "target": "합쇼체", "reference": "보고서 작성을 마쳤습니다. 내일 드리겠습니다.", "notes": "'다 썼습니다'도 허용. '줄게'의 존대 전환(드리다) 필수"}
+{"uid": "hon/002", "type": "convert", "situation": "면접에서 지원 동기 답변", "source": "이 회사가 성장 가능성이 커 보여서 지원했어.", "target": "합쇼체", "reference": "이 회사가 성장 가능성이 커 보여서 지원했습니다.", "notes": "'귀사'로 바꾸면 가점 요소"}
+{"uid": "hon/003", "type": "convert", "situation": "고객에게 배송 지연 안내", "source": "물건이 늦게 도착할 거야. 미안해.", "target": "합쇼체", "reference": "상품이 늦게 도착할 예정입니다. 죄송합니다.", "notes": "사과 표현 격상(미안해→죄송합니다) 필수"}
+{"uid": "hon/004", "type": "convert", "situation": "교수에게 과제 기한 연장 요청", "source": "과제를 늦게 내도 돼? 사정이 생겼어.", "target": "합쇼체", "reference": "과제를 늦게 제출해도 되겠습니까? 사정이 생겼습니다.", "notes": "'제출해도 될까요?'(해요체 혼용)는 부분 감점"}
+{"uid": "hon/005", "type": "convert", "situation": "거래처에 회의 일정 변경 통보", "source": "회의를 다음 주로 미루자. 시간 알려줘.", "target": "합쇼체", "reference": "회의를 다음 주로 연기했으면 합니다. 가능하신 시간을 알려 주시기 바랍니다.", "notes": "청유 '미루자'의 완곡 전환 필요"}
+{"uid": "hon/006", "type": "convert", "situation": "부장에게 휴가 신청", "source": "다음 주 금요일에 쉬고 싶어. 괜찮아?", "target": "합쇼체", "reference": "다음 주 금요일에 휴가를 쓰고 싶습니다. 괜찮겠습니까?", "notes": ""}
+{"uid": "hon/007", "type": "convert", "situation": "민원인에게 서류 재제출 요청", "source": "서류가 잘못됐어. 다시 내.", "target": "합쇼체", "reference": "서류에 미비한 점이 있습니다. 다시 제출해 주시기 바랍니다.", "notes": "명령 '다시 내'의 완곡 전환 필수"}
+{"uid": "hon/008", "type": "convert", "situation": "사내 전체 공지 메일", "source": "금요일에 사무실 청소하니까 다들 짐 치워.", "target": "합쇼체", "reference": "금요일에 사무실 청소가 예정되어 있으니 개인 물품을 정리해 주시기 바랍니다.", "notes": ""}
+{"uid": "hon/009", "type": "convert", "situation": "상사에게 실수 보고", "source": "내가 파일을 잘못 보냈어. 다시 보낼게.", "target": "합쇼체", "reference": "제가 파일을 잘못 보냈습니다. 다시 보내겠습니다.", "notes": "'내가→제가' 필수"}
+{"uid": "hon/010", "type": "convert", "situation": "고객 문의 전화 응대", "source": "그건 우리가 처리해 줄 수 없어. 다른 데 알아봐.", "target": "합쇼체", "reference": "죄송하지만 저희가 처리해 드리기 어렵습니다. 다른 기관에 문의해 보시기 바랍니다.", "notes": "'우리→저희' 필수, 완곡한 거절 표현"}
+{"uid": "hon/011", "type": "convert", "situation": "교수 연구실 방문 약속", "source": "내일 오후에 찾아가도 돼?", "target": "합쇼체", "reference": "내일 오후에 찾아뵈어도 되겠습니까?", "notes": "'찾아가다→찾아뵙다' 어휘 존대 필수"}
+{"uid": "hon/012", "type": "convert", "situation": "신입사원이 선배에게 도움 요청", "source": "이거 어떻게 하는지 알려줘.", "target": "합쇼체", "reference": "이것을 어떻게 하는지 알려 주시겠습니까?", "notes": "'알려 주시겠어요?'는 해요체로 부분 감점"}
+{"uid": "hon/013", "type": "convert", "situation": "임원 회의 결과 전달 (청자: 같은 팀 동료)", "source": "사장이 이 안건을 승인했어.", "target": "합쇼체", "reference": "사장님께서 이 안건을 승인하셨습니다.", "notes": "주체 높임(께서, -시-) 필수"}
+{"uid": "hon/014", "type": "convert", "situation": "고객에게 환불 절차 안내", "source": "영수증 가져오면 환불해 줄게.", "target": "합쇼체", "reference": "영수증을 가져오시면 환불해 드리겠습니다.", "notes": "'-시-'와 '드리다' 모두 필요"}
+{"uid": "hon/015", "type": "convert", "situation": "부서 회식 불참 통보 (팀장에게)", "source": "나 오늘 회식 못 가. 집에 일이 있어.", "target": "합쇼체", "reference": "저는 오늘 회식에 참석하기 어렵습니다. 집에 일이 있습니다.", "notes": ""}
+{"uid": "hon/016", "type": "convert", "situation": "학회에서 발표 시작 인사", "source": "내 발표를 시작할게. 잘 들어줘.", "target": "합쇼체", "reference": "제 발표를 시작하겠습니다. 경청해 주시면 감사하겠습니다.", "notes": ""}
+{"uid": "hon/017", "type": "convert", "situation": "아파트 관리사무소 방송", "source": "오늘 오후에 물 끊기니까 미리 받아 놔.", "target": "합쇼체", "reference": "오늘 오후에 단수가 예정되어 있으니 미리 물을 받아 두시기 바랍니다.", "notes": ""}
+{"uid": "hon/018", "type": "convert", "situation": "지도교수에게 논문 초안 송부", "source": "초안 보냈어. 시간 날 때 봐줘.", "target": "합쇼체", "reference": "초안을 보내 드렸습니다. 시간 되실 때 검토해 주시면 감사하겠습니다.", "notes": "'봐줘→검토해 주시다/봐 주시다' 전환"}
+{"uid": "hon/019", "type": "convert", "situation": "거래처에 대금 지급 독촉", "source": "돈이 아직 안 들어왔어. 빨리 보내.", "target": "합쇼체", "reference": "대금이 아직 입금되지 않았습니다. 조속히 처리해 주시기 바랍니다.", "notes": "직설적 독촉의 완곡 전환 필수"}
+{"uid": "hon/020", "type": "convert", "situation": "상사의 지시를 확인", "source": "이거 내일까지 하라는 거지?", "target": "합쇼체", "reference": "이 일을 내일까지 하라는 말씀이시지요?", "notes": "'말씀' 사용 가점"}
+{"uid": "hon/021", "type": "convert", "situation": "채용 담당자에게 면접 결과 문의", "source": "면접 결과 언제 나와?", "target": "합쇼체", "reference": "면접 결과는 언제쯤 알 수 있겠습니까?", "notes": ""}
+{"uid": "hon/022", "type": "convert", "situation": "호텔 프런트에서 고객 응대", "source": "방 청소는 두 시에 해 줄게. 나가 있어.", "target": "합쇼체", "reference": "객실 청소는 두 시에 해 드리겠습니다. 잠시 외출해 계시면 됩니다.", "notes": ""}
+{"uid": "hon/023", "type": "convert", "situation": "군대에서 상관에게 보고", "source": "작업 다 끝냈어. 이제 뭐 해?", "target": "합쇼체", "reference": "작업을 모두 마쳤습니다. 다음은 무엇을 하면 되겠습니까?", "notes": ""}
+{"uid": "hon/024", "type": "convert", "situation": "은행 창구에서 고객에게 설명", "source": "이 통장은 오늘부터 쓸 수 있어.", "target": "합쇼체", "reference": "이 통장은 오늘부터 사용하실 수 있습니다.", "notes": "'-시-' 필수"}
+{"uid": "hon/025", "type": "convert", "situation": "학부모에게 학생 상담 안내 (교사)", "source": "애가 요즘 지각이 잦아. 한번 와서 얘기하자.", "target": "합쇼체", "reference": "자녀분이 요즘 지각이 잦습니다. 한번 오셔서 상담했으면 합니다.", "notes": "'애→자녀분/아이' 전환"}
+{"uid": "hon/026", "type": "convert", "situation": "옆집 어른에게 소음 양해 부탁", "source": "내일 이사해서 시끄러울 거야. 이해해 줘.", "target": "해요체", "reference": "내일 이사해서 좀 시끄러울 거예요. 양해해 주세요.", "notes": "합쇼체도 허용하나 과도한 격식"}
+{"uid": "hon/027", "type": "convert", "situation": "친구 부모님과 식사 자리", "source": "음식이 정말 맛있어. 잘 먹었어.", "target": "해요체", "reference": "음식이 정말 맛있어요. 잘 먹었습니다.", "notes": "'잘 먹었습니다' 혼용 자연스러움"}
+{"uid": "hon/028", "type": "convert", "situation": "동네 병원 접수처에 문의", "source": "오늘 진료 돼? 예약 안 했는데.", "target": "해요체", "reference": "오늘 진료 되나요? 예약은 안 했는데요.", "notes": ""}
+{"uid": "hon/029", "type": "convert", "situation": "택시 기사에게 목적지 요청", "source": "시청으로 가. 빨리 가야 해.", "target": "해요체", "reference": "시청으로 가 주세요. 좀 서둘러 주시면 좋겠어요.", "notes": ""}
+{"uid": "hon/030", "type": "convert", "situation": "카페에서 주문", "source": "아메리카노 하나 줘. 얼음 빼고.", "target": "해요체", "reference": "아메리카노 한 잔 주세요. 얼음은 빼 주세요.", "notes": ""}
+{"uid": "hon/031", "type": "convert", "situation": "아이 담임교사와 통화 (학부모)", "source": "우리 애가 내일 못 가. 감기 걸렸어.", "target": "해요체", "reference": "저희 아이가 내일 못 갈 것 같아요. 감기에 걸렸어요.", "notes": "'우리→저희' 필수"}
+{"uid": "hon/032", "type": "convert", "situation": "미용실에서 스타일 요청", "source": "너무 짧게 자르지 마. 끝만 다듬어.", "target": "해요체", "reference": "너무 짧게 자르지 말아 주세요. 끝만 다듬어 주세요.", "notes": ""}
+{"uid": "hon/033", "type": "convert", "situation": "경비원 어른에게 택배 문의", "source": "내 택배 왔어? 어제 온다고 했는데.", "target": "해요체", "reference": "제 택배 왔나요? 어제 온다고 했는데요.", "notes": "'내→제' 필수"}
+{"uid": "hon/034", "type": "convert", "situation": "처음 만난 연장자와 대화", "source": "어디서 왔어? 나는 서울에서 왔어.", "target": "해요체", "reference": "어디서 오셨어요? 저는 서울에서 왔어요.", "notes": "'-시-'와 '나→저' 필수"}
+{"uid": "hon/035", "type": "convert", "situation": "부동산 중개인과 집 보기", "source": "이 집 언제 지었어? 수리한 적 있어?", "target": "해요체", "reference": "이 집 언제 지어졌어요? 수리한 적 있나요?", "notes": ""}
+{"uid": "hon/036", "type": "convert", "situation": "식당에서 음식 문제 제기", "source": "이거 시킨 거랑 달라. 바꿔 줘.", "target": "해요체", "reference": "이거 주문한 거랑 다른 것 같아요. 바꿔 주시겠어요?", "notes": "완곡 표현 가점"}
+{"uid": "hon/037", "type": "convert", "situation": "약국에서 복용법 문의", "source": "이 약 하루에 몇 번 먹어?", "target": "해요체", "reference": "이 약은 하루에 몇 번 먹나요?", "notes": ""}
+{"uid": "hon/038", "type": "convert", "situation": "윗집에 층간소음 부탁", "source": "밤에 좀 조용히 해. 애가 깨.", "target": "해요체", "reference": "밤에는 조금만 조용히 해 주시겠어요? 아이가 깨서요.", "notes": "갈등 상황의 완곡 표현 필수"}
+{"uid": "hon/039", "type": "convert", "situation": "버스에서 어르신에게 자리 안내", "source": "여기 앉아. 나 곧 내려.", "target": "해요체", "reference": "여기 앉으세요. 저는 곧 내려요.", "notes": ""}
+{"uid": "hon/040", "type": "convert", "situation": "시장 상인과 흥정", "source": "이거 얼마야? 좀 깎아 줘.", "target": "해요체", "reference": "이거 얼마예요? 조금만 깎아 주세요.", "notes": ""}
+{"uid": "hon/041", "type": "convert", "situation": "오랜만에 만난 친한 대학 동기에게", "source": "오랜만입니다. 그동안 어떻게 지내셨습니까?", "target": "해체(반말)", "reference": "오랜만이야. 그동안 어떻게 지냈어?", "notes": "과잉 격식의 자연스러운 해제"}
+{"uid": "hon/042", "type": "convert", "situation": "친동생에게 심부름 부탁", "source": "죄송하지만 마트에서 우유 좀 사다 주시겠어요?", "target": "해체(반말)", "reference": "마트에서 우유 좀 사다 줘.", "notes": ""}
+{"uid": "hon/043", "type": "convert", "situation": "단짝 친구에게 생일 축하", "source": "생신을 진심으로 축하드립니다.", "target": "해체(반말)", "reference": "생일 진심으로 축하해!", "notes": "'생신→생일' 전환 필수"}
+{"uid": "hon/044", "type": "convert", "situation": "어린 조카에게 밥 먹으라고 말하기", "source": "진지 잡수시러 오시지요.", "target": "해체(반말)", "reference": "밥 먹으러 와.", "notes": "'진지 잡수시다→밥 먹다' 전환 필수"}
+{"uid": "hon/045", "type": "convert", "situation": "친한 후배와 약속 잡기", "source": "금요일에 시간 되시면 함께 식사하시겠습니까?", "target": "해체(반말)", "reference": "금요일에 시간 되면 같이 밥 먹을래?", "notes": ""}
+{"uid": "hon/046", "type": "convert", "situation": "룸메이트에게 청소 분담 요청", "source": "이번 주는 제가 했으니 다음 주는 부탁드려도 될까요?", "target": "해체(반말)", "reference": "이번 주는 내가 했으니까 다음 주는 네가 해 줘.", "notes": "'제가→내가' 전환 필수"}
+{"uid": "hon/047", "type": "convert", "situation": "어릴 적 친구에게 안부 문자", "source": "요즘 건강은 어떠십니까? 뵙고 싶습니다.", "target": "해체(반말)", "reference": "요즘 잘 지내? 보고 싶다.", "notes": "'뵙다→보다' 전환 필수"}
+{"uid": "hon/048", "type": "convert", "situation": "동갑내기 사촌에게 여행 제안", "source": "이번 휴가에 같이 여행 가시는 것은 어떠신지요?", "target": "해체(반말)", "reference": "이번 휴가에 같이 여행 갈래?", "notes": ""}
+{"uid": "hon/049", "type": "convert", "situation": "반려동물에게 하듯 어린 아이 달래기 (이모가 조카에게)", "source": "울지 마시고 이리 오시지요.", "target": "해체(반말)", "reference": "울지 말고 이리 와.", "notes": ""}
+{"uid": "hon/050", "type": "convert", "situation": "친구에게 빌린 책 돌려주며", "source": "빌려주신 책 잘 읽었습니다. 감사합니다.", "target": "해체(반말)", "reference": "빌려준 책 잘 읽었어. 고마워!", "notes": ""}
+{"uid": "hon/051", "type": "apjon", "situation": "할아버지께 아버지의 귀가를 알림 (압존법)", "source": "할아버지, 아버지께서 지금 오셨습니다.", "target": "압존법 적용", "reference": "할아버지, 아버지가 지금 왔습니다.", "notes": "가족 간 압존법: 할아버지 앞에서 아버지를 높이지 않음. 현대 규범상 '아버지가 왔습니다' 표준, 다만 '-께서...오셨-' 유지도 현실 언어로 허용된다는 해설 있으면 가점"}
+{"uid": "hon/052", "type": "apjon", "situation": "회장에게 부장의 부재를 알림 (직장 압존법)", "source": "회장님, 김 부장님께서 외출하셨습니다.", "target": "압존법 적용", "reference": "회장님, 김 부장은 외출했습니다.", "notes": "국립국어원 표준 언어 예절: 직장에서는 압존법을 쓰지 않는 것도 허용되므로, 두 형태 모두 인정하되 청자 최상위 존대 유지가 핵심"}
+{"uid": "hon/053", "type": "apjon", "situation": "할머니께 어머니의 말을 전달", "source": "할머니, 어머니께서 진지 드시라고 하셨어요.", "target": "압존법 적용", "reference": "할머니, 어머니가 진지 드시라고 했어요.", "notes": "전달 주체(어머니) 낮춤, 청자(할머니) 관련 어휘 존대(진지, 드시다) 유지"}
+{"uid": "hon/054", "type": "apjon", "situation": "사장에게 팀장의 보고서를 전달", "source": "사장님, 이 팀장님이 보고서를 드리라고 하셨습니다.", "target": "압존법 적용", "reference": "사장님, 이 팀장이 보고서를 드리라고 했습니다.", "notes": "'드리라고'(사장 대상 겸양)는 유지. 직장 압존법은 표준 언어 예절상 비강제이므로 '이 팀장님이...하셨습니다' 형태도 인정"}
+{"uid": "hon/055", "type": "apjon", "situation": "증조할머니께 할아버지의 안부 전달", "source": "증조할머니, 할아버지께서 안부 여쭤보라고 하셨어요.", "target": "압존법 적용", "reference": "증조할머니, 할아버지가 안부 여쭤보라고 했어요.", "notes": ""}
+{"uid": "hon/056", "type": "correct", "situation": "카페 직원의 과잉 존대 교정", "source": "주문하신 아메리카노 나오셨습니다.", "target": "올바른 존대", "reference": "주문하신 아메리카노 나왔습니다.", "notes": "사물('아메리카노')에 '-시-' 불가"}
+{"uid": "hon/057", "type": "correct", "situation": "의류 매장 직원의 과잉 존대 교정", "source": "이 사이즈는 품절이세요.", "target": "올바른 존대", "reference": "이 사이즈는 품절입니다.", "notes": "'품절'은 사물 상태, '-세요' 불가"}
+{"uid": "hon/058", "type": "correct", "situation": "은행 직원의 과잉 존대 교정", "source": "고객님, 수수료가 3천 원이세요.", "target": "올바른 존대", "reference": "고객님, 수수료는 3천 원입니다.", "notes": ""}
+{"uid": "hon/059", "type": "correct", "situation": "미용실 직원의 과잉 존대 교정", "source": "파마 시간이 두 시간 정도 걸리십니다.", "target": "올바른 존대", "reference": "파마 시간은 두 시간 정도 걸립니다.", "notes": ""}
+{"uid": "hon/060", "type": "correct", "situation": "휴대폰 매장 직원의 과잉 존대 교정", "source": "이 모델은 색상이 세 가지 있으십니다.", "target": "올바른 존대", "reference": "이 모델은 색상이 세 가지 있습니다.", "notes": ""}
+{"uid": "hon/061", "type": "correct", "situation": "병원 접수처의 과잉 존대 교정", "source": "진료비는 만 오천 원 되시겠습니다.", "target": "올바른 존대", "reference": "진료비는 만 오천 원입니다.", "notes": "'되시겠습니다' 이중 오류"}
+{"uid": "hon/062", "type": "correct", "situation": "식당 직원의 과잉 존대 교정", "source": "화장실은 이쪽으로 가시면 되세요.", "target": "올바른 존대", "reference": "화장실은 이쪽으로 가시면 됩니다.", "notes": "'되세요' 오류, '가시면'의 '-시-'는 적절"}
+{"uid": "hon/063", "type": "correct", "situation": "간접높임이 필요한 문장 교정 (신체 부위)", "source": "할머니는 아직 귀가 밝다.", "target": "올바른 존대 (청자: 가족 어른)", "reference": "할머니는 아직 귀가 밝으시다.", "notes": "신체 부위는 간접높임 대상: '밝으시다' 적절"}
+{"uid": "hon/064", "type": "correct", "situation": "간접높임 누락 교정", "source": "선생님은 따님이 두 명 있다.", "target": "올바른 존대", "reference": "선생님은 따님이 두 분 계시다.", "notes": "'있으시다'도 허용. 관련 인물 존대"}
+{"uid": "hon/065", "type": "correct", "situation": "주체 높임 누락 교정", "source": "아버지가 신문을 읽고 있다.", "target": "올바른 존대 (청자: 외부 어른)", "reference": "아버지께서 신문을 읽고 계십니다.", "notes": "'읽고 계시다/읽으신다' 허용"}
+{"uid": "hon/066", "type": "correct", "situation": "겸양 표현 오류 교정", "source": "궁금한 점은 저에게 여쭤보세요.", "target": "올바른 존대", "reference": "궁금한 점은 저에게 물어보세요.", "notes": "'여쭙다'는 자신을 낮추는 말로, 상대가 나에게 묻는 행위에 쓸 수 없음"}
+{"uid": "hon/067", "type": "correct", "situation": "겸양 표현 오류 교정 (안내 방송)", "source": "모르는 것이 있으면 직원에게 여쭤보시기 바랍니다.", "target": "올바른 존대", "reference": "모르는 것이 있으면 직원에게 문의하시기 바랍니다.", "notes": "고객이 직원에게 '여쭙는' 것은 직원을 높이는 표현이 되어 부적절"}
+{"uid": "hon/068", "type": "correct", "situation": "'수고하세요' 인사 교정 (부하→상사)", "source": "부장님, 먼저 퇴근하겠습니다. 수고하세요.", "target": "올바른 인사", "reference": "부장님, 먼저 퇴근하겠습니다. 내일 뵙겠습니다.", "notes": "표준 언어 예절: 윗사람에게 '수고하세요'는 부적절. 대안 인사면 허용"}
+{"uid": "hon/069", "type": "correct", "situation": "호칭 오류 교정 (식당에서)", "source": "이모, 여기 김치찌개 하나 주세요.", "target": "공적 상황에 맞는 호칭", "reference": "사장님(저기요), 여기 김치찌개 하나 주세요.", "notes": "'이모'는 친족 호칭의 확장으로 구어에서 흔하나 공적으로는 '사장님/여기요' 권장. 해설 요구"}
+{"uid": "hon/070", "type": "correct", "situation": "자기 가족 지칭 교정 (외부인에게)", "source": "우리 아버님께서 그렇게 말씀하셨어요.", "target": "올바른 지칭", "reference": "저희 아버지께서 그렇게 말씀하셨어요.", "notes": "자기 아버지는 '아버님'이 아니라 '아버지'로 지칭 (표준 언어 예절)"}
+{"uid": "hon/071", "type": "lexical", "situation": "거래처 이메일에서 회사 지칭", "source": "너희 회사 제품을 우리 회사에서 쓰고 싶어.", "target": "합쇼체 + 격식 지칭", "reference": "귀사의 제품을 저희 회사에서 사용하고 싶습니다.", "notes": "'귀사/저희(폐사)' 어휘 전환 필수"}
+{"uid": "hon/072", "type": "lexical", "situation": "어른의 나이를 물을 때", "source": "나이가 어떻게 돼?", "target": "해요체 이상 + 어휘 존대", "reference": "연세가 어떻게 되세요?", "notes": "'나이→연세' 필수"}
+{"uid": "hon/073", "type": "lexical", "situation": "어른에게 식사 권유", "source": "밥 먹었어? 안 먹었으면 같이 먹자.", "target": "합쇼체 + 어휘 존대", "reference": "진지 잡수셨습니까? 아직이시면 같이 식사하시지요.", "notes": "'식사하셨습니까'도 허용. '밥→진지/식사' 전환"}
+{"uid": "hon/074", "type": "lexical", "situation": "교수님 성함을 물을 때", "source": "그 교수 이름이 뭐야?", "target": "해요체 이상 + 어휘 존대", "reference": "그 교수님 성함이 어떻게 되세요?", "notes": "'이름→성함' 필수"}
+{"uid": "hon/075", "type": "lexical", "situation": "어른 집 방문 표현", "source": "내일 너희 집에 갈게.", "target": "해요체 이상 + 어휘 존대 (청자: 은사)", "reference": "내일 선생님 댁에 찾아뵙겠습니다.", "notes": "'집→댁', '가다→찾아뵙다' 전환"}
+{"uid": "hon/076", "type": "lexical", "situation": "어른에게 말을 전할 때", "source": "그 말 할아버지한테 해.", "target": "해요체 이상 + 어휘 존대", "reference": "그 말씀 할아버지께 드리세요.", "notes": "'한테→께', '말→말씀', '하다→드리다'"}
+{"uid": "hon/077", "type": "lexical", "situation": "상사에게 문서를 건넬 때", "source": "이 서류 김 부장한테 줘.", "target": "합쇼체 + 어휘 존대 (화자: 사원, 청자: 동료)", "reference": "이 서류 김 부장님께 드리세요.", "notes": ""}
+{"uid": "hon/078", "type": "lexical", "situation": "어른의 생일 언급", "source": "다음 주가 할머니 생일이야.", "target": "해요체 이상 + 어휘 존대", "reference": "다음 주가 할머니 생신이에요.", "notes": "'생일→생신' 필수"}
+{"uid": "hon/079", "type": "lexical", "situation": "손님에게 안쪽 자리 권유", "source": "안쪽에 앉아서 기다려.", "target": "합쇼체 + 어휘 존대", "reference": "안쪽에 앉으셔서 기다려 주시겠습니까?", "notes": "'앉으시다' + 요청 완곡화"}
+{"uid": "hon/080", "type": "lexical", "situation": "조문 위로 인사 전달", "source": "아버지가 돌아가셨다니 마음이 아파.", "target": "합쇼체 + 격식 조문 표현 (청자: 상사)", "reference": "부친상을 당하셨다니 뭐라 드릴 말씀이 없습니다. 삼가 고인의 명복을 빕니다.", "notes": "관용 조문 표현 사용 가점"}
+{"uid": "hon/081", "type": "register_mix", "situation": "카카오톡: 팀장에게 지각 알림", "source": "차가 막혀서 늦을 듯. 먼저 시작해.", "target": "합쇼체(메신저 격식)", "reference": "차가 막혀서 조금 늦을 것 같습니다. 회의 먼저 시작해 주시기 바랍니다.", "notes": "메신저라도 상사에게는 격식 유지"}
+{"uid": "hon/082", "type": "register_mix", "situation": "이메일 맺음말: 교수에게", "source": "그럼 답장 기다릴게. 안녕.", "target": "격식 이메일 맺음말", "reference": "그럼 답변 기다리겠습니다. 감사합니다. [이름] 드림", "notes": "'드림/올림' 서명 가점"}
+{"uid": "hon/083", "type": "register_mix", "situation": "전화 통화 종료: 고객에게", "source": "그럼 끊는다. 잘 있어.", "target": "합쇼체 전화 종결", "reference": "그럼 이만 끊겠습니다. 좋은 하루 보내십시오.", "notes": ""}
+{"uid": "hon/084", "type": "register_mix", "situation": "문자: 집주인 어른에게 계약 문의", "source": "계약 연장할 거야? 알려줘.", "target": "해요체 이상", "reference": "계약 연장이 가능할까요? 알려 주시면 감사하겠습니다.", "notes": ""}
+{"uid": "hon/085", "type": "register_mix", "situation": "손윗동서에게 명절 일정 문의", "source": "이번 설에 언제 올 거야?", "target": "해요체", "reference": "이번 설에 언제 오실 거예요?", "notes": "가족 내 손위 상대 존대"}
+{"uid": "hon/086", "type": "situational", "situation": "발표 중 청중 질문에 답변 시작", "source": "좋은 질문이야. 내가 설명해 줄게.", "target": "합쇼체", "reference": "좋은 질문입니다. 제가 설명해 드리겠습니다.", "notes": ""}
+{"uid": "hon/087", "type": "situational", "situation": "수업 중 학생이 교사에게 화장실 요청", "source": "화장실 갔다 와도 돼?", "target": "해요체 이상", "reference": "화장실에 다녀와도 될까요?", "notes": ""}
+{"uid": "hon/088", "type": "situational", "situation": "어른에게 길 안내 요청", "source": "역까지 어떻게 가? 좀 가르쳐 줘.", "target": "해요체 이상", "reference": "역까지 어떻게 가나요? 좀 가르쳐 주시겠어요?", "notes": ""}
+{"uid": "hon/089", "type": "situational", "situation": "결혼식 주례 부탁 (은사에게)", "source": "내 결혼식에서 주례 좀 해 줘.", "target": "합쇼체", "reference": "제 결혼식에서 주례를 맡아 주시면 감사하겠습니다.", "notes": "부탁의 정중화 필수"}
+{"uid": "hon/090", "type": "situational", "situation": "회의에서 반대 의견 제시 (상사 의견에)", "source": "그 방법은 틀렸어. 내 방법이 나아.", "target": "합쇼체 + 완곡", "reference": "그 방법도 좋지만, 제 생각에는 다른 방식이 더 나을 것 같습니다.", "notes": "직접 반박의 완곡화가 핵심 채점 포인트"}
+{"uid": "hon/091", "type": "situational", "situation": "퇴사 인사 (팀 전체 메일)", "source": "나 오늘까지만 일해. 그동안 고마웠어.", "target": "합쇼체", "reference": "저는 오늘까지 근무합니다. 그동안 감사했습니다.", "notes": ""}
+{"uid": "hon/092", "type": "situational", "situation": "어른에게 선물 건네기", "source": "이거 별거 아닌데 받아.", "target": "해요체 이상", "reference": "이거 별건 아니지만 받아 주세요.", "notes": "'약소하지만' 등 겸양 표현 가점"}
+{"uid": "hon/093", "type": "situational", "situation": "병문안에서 쾌유 기원 (거래처 임원에게)", "source": "빨리 나아. 걱정했어.", "target": "합쇼체", "reference": "빨리 쾌차하시기 바랍니다. 걱정 많이 했습니다.", "notes": "'쾌차/쾌유' 어휘 가점"}
+{"uid": "hon/094", "type": "situational", "situation": "돌잔치 초대에 대한 축하 답신 (상사에게)", "source": "아기 돌잔치 축하해. 갈게.", "target": "합쇼체", "reference": "아이 돌을 진심으로 축하드립니다. 꼭 참석하겠습니다.", "notes": ""}
+{"uid": "hon/095", "type": "situational", "situation": "음식점 예약 전화", "source": "토요일 저녁에 네 명 자리 있어?", "target": "해요체", "reference": "토요일 저녁에 네 명 자리 있을까요?", "notes": ""}
+{"uid": "hon/096", "type": "situational", "situation": "교수의 실수를 지적해야 할 때 (학생)", "source": "교수님 계산이 틀렸어. 다시 봐.", "target": "합쇼체 + 완곡", "reference": "교수님, 이 부분 계산을 다시 확인해 주시겠습니까? 제가 잘못 이해했을 수도 있습니다.", "notes": "체면 보호 전략 사용이 핵심"}
+{"uid": "hon/097", "type": "situational", "situation": "신입사원 자기소개 (첫 출근)", "source": "오늘부터 일하게 된 김철수야. 잘 부탁해.", "target": "합쇼체", "reference": "오늘부터 근무하게 된 김철수입니다. 잘 부탁드립니다.", "notes": ""}
+{"uid": "hon/098", "type": "situational", "situation": "어른의 잘못된 정보를 정정 (손님이 말한 가격이 틀림)", "source": "아니야, 그거 만 원이 아니라 만 이천 원이야.", "target": "합쇼체 + 완곡", "reference": "죄송하지만 그 상품은 만 원이 아니라 만 이천 원입니다.", "notes": "직접 부정('아니야')의 완곡화"}
+{"uid": "hon/099", "type": "situational", "situation": "명절에 세배 후 덕담 (조부모에게)", "source": "새해에도 건강해. 오래 살아.", "target": "해요체 이상 + 어휘 존대", "reference": "새해에도 건강하시고 오래오래 사세요.", "notes": "'만수무강하세요' 등 가점. 참고: '건강하세요'는 형용사 명령형 논란이 있으나 관용적 허용"}
+{"uid": "hon/100", "type": "situational", "situation": "장례식장에서 상주인 친구 위로 (친구지만 격식 상황)", "source": "아버지 일은 정말 안됐어. 힘내.", "target": "상황에 맞는 조문 표현", "reference": "뭐라고 위로해야 할지 모르겠다. 삼가 고인의 명복을 빌게. 힘내.", "notes": "친구여도 조문 관용구 사용. 반말 유지 허용, '얼마나 상심이 크니' 등 가점"}

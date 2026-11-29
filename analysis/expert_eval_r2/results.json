@@ -1,0 +1,942 @@
+{
+ "kit1": {
+  "n_items": 300,
+  "reviewers": [
+   "F",
+   "G"
+  ],
+  "per_criterion_mean": {
+   "자연성": 2.902,
+   "명료성": 2.922,
+   "허용답": 2.875,
+   "모호성": 2.922
+  },
+  "agreement": {
+   "자연성": 0.083,
+   "명료성": 0.041,
+   "허용답": 0.0,
+   "모호성": 0.101,
+   "exclude_kappa": 0.0
+  },
+  "exact_agreement": {
+   "자연성": 0.86,
+   "명료성": 0.877,
+   "허용답": 0.797,
+   "모호성": 0.89
+  },
+  "share_of_3": {
+   "자연성": 0.92,
+   "명료성": 0.933,
+   "허용답": 0.89,
+   "모호성": 0.938
+  },
+  "validity_1_items": {
+   "F": [
+    "hon/067",
+    "hon/077",
+    "idm/001",
+    "idm/081",
+    "idm/087",
+    "idm/098"
+   ],
+   "G": [
+    "cul/092",
+    "idm/018",
+    "idm/058"
+   ],
+   "intersection": []
+  },
+  "all_3_both": 203,
+  "flagged": {
+   "n": 11,
+   "by_task": {
+    "hon": [
+     2,
+     100
+    ],
+    "idm": [
+     8,
+     100
+    ],
+    "cul": [
+     1,
+     100
+    ]
+   },
+   "items": {
+    "cul/092": {
+     "F": {
+      "scores": [
+       3,
+       3,
+       3,
+       3
+      ],
+      "exclude": false,
+      "comment": ""
+     },
+     "G": {
+      "scores": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "exclude": false,
+      "comment": "모기도 낮짝이 있다 처럼' 부분을 삭제하는 것이 모호성을 줄일 수 있을 것 같음"
+     }
+    },
+    "hon/067": {
+     "F": {
+      "scores": [
+       2,
+       2,
+       1,
+       2
+      ],
+      "exclude": false,
+      "comment": "격식절 말하기인 안내 방송에서 '모르는 것이 있으면'과 같은 표현은 다소 부자연스럽게 느껴짐."
+     },
+     "G": {
+      "scores": [
+       3,
+       3,
+       3,
+       3
+      ],
+      "exclude": false,
+      "comment": ""
+     }
+    },
+    "hon/077": {
+     "F": {
+      "scores": [
+       3,
+       3,
+       1,
+       2
+      ],
+      "exclude": false,
+      "comment": "모범답안이 요구와 부합하지 않음(해요체)"
+     },
+     "G": {
+      "scores": [
+       3,
+       3,
+       3,
+       1
+      ],
+      "exclude": false,
+      "comment": "회사 동료이면 반말 사용 가능"
+     }
+    },
+    "idm/001": {
+     "F": {
+      "scores": [
+       2,
+       2,
+       1,
+       1
+      ],
+      "exclude": false,
+      "comment": ""
+     },
+     "G": {
+      "scores": [
+       3,
+       3,
+       3,
+       3
+      ],
+      "exclude": false,
+      "comment": ""
+     }
+    },
+    "idm/018": {
+     "F": {
+      "scores": [
+       3,
+       3,
+       2,
+       3
+      ],
+      "exclude": false,
+      "comment": ""
+     },
+     "G": {
+      "scores": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "exclude": true,
+      "comment": ""
+     }
+    },
+    "idm/058": {
+     "F": {
+      "scores": [
+       2,
+       2,
+       3,
+       3
+      ],
+      "exclude": false,
+      "comment": ""
+     },
+     "G": {
+      "scores": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "exclude": true,
+      "comment": ""
+     }
+    },
+    "idm/070": {
+     "F": {
+      "scores": [
+       3,
+       3,
+       2,
+       3
+      ],
+      "exclude": false,
+      "comment": ""
+     },
+     "G": {
+      "scores": [
+       2,
+       2,
+       2,
+       2
+      ],
+      "exclude": true,
+      "comment": ""
+     }
+    },
+    "idm/081": {
+     "F": {
+      "scores": [
+       3,
+       3,
+       1,
+       3
+      ],
+      "exclude": false,
+      "comment": ""
+     },
+     "G": {
+      "scores": [
+       3,
+       3,
+       3,
+       2
+      ],
+      "exclude": false,
+      "comment": ""
+     }
+    },
+    "idm/083": {
+     "F": {
+      "scores": [
+       2,
+       2,
+       2,
+       2
+      ],
+      "exclude": false,
+      "comment": ""
+     },
+     "G": {
+      "scores": [
+       1,
+       3,
+       3,
+       1
+      ],
+      "exclude": true,
+      "comment": ""
+     }
+    },
+    "idm/087": {
+     "F": {
+      "scores": [
+       3,
+       3,
+       1,
+       3
+      ],
+      "exclude": false,
+      "comment": ""
+     },
+     "G": {
+      "scores": [
+       3,
+       3,
+       3,
+       2
+      ],
+      "exclude": false,
+      "comment": ""
+     }
+    },
+    "idm/098": {
+     "F": {
+      "scores": [
+       3,
+       2,
+       1,
+       1
+      ],
+      "exclude": false,
+      "comment": ""
+     },
+     "G": {
+      "scores": [
+       3,
+       2,
+       3,
+       3
+      ],
+      "exclude": false,
+      "comment": ""
+     }
+    }
+   }
+  },
+  "sensitivity": {
+   "all_items": {
+    "gen_mean": {
+     "k-exaone": 1.07,
+     "solar-pro-3": 0.968,
+     "hyperclova-x": 1.355,
+     "kimi-k3": 1.518,
+     "gemini-3.6-flash": 1.708,
+     "gemini-3.5-flash-lite": 1.395
+    },
+    "rank": [
+     "gemini-3.6-flash",
+     "kimi-k3",
+     "gemini-3.5-flash-lite",
+     "hyperclova-x",
+     "k-exaone",
+     "solar-pro-3"
+    ],
+    "group_gap": 0.409
+   },
+   "excluding_flagged": {
+    "gen_mean": {
+     "k-exaone": 1.093,
+     "solar-pro-3": 0.974,
+     "hyperclova-x": 1.375,
+     "kimi-k3": 1.518,
+     "gemini-3.6-flash": 1.712,
+     "gemini-3.5-flash-lite": 1.417
+    },
+    "rank": [
+     "gemini-3.6-flash",
+     "kimi-k3",
+     "gemini-3.5-flash-lite",
+     "hyperclova-x",
+     "k-exaone",
+     "solar-pro-3"
+    ],
+    "group_gap": 0.402
+   },
+   "n_kept": 190,
+   "scope": "LLM-judge generative means (honorific+idiom); culture MCQ below; human contrasts in kit2 sensitivity"
+  },
+  "culture_sensitivity": {
+   "k-exaone": {
+    "all": 0.89,
+    "excl_flagged": 0.889,
+    "n_kept": 99
+   },
+   "solar-pro-3": {
+    "all": 0.91,
+    "excl_flagged": 0.909,
+    "n_kept": 99
+   },
+   "hyperclova-x": {
+    "all": 0.95,
+    "excl_flagged": 0.949,
+    "n_kept": 99
+   },
+   "kimi-k3": {
+    "all": 1.0,
+    "excl_flagged": 1.0,
+    "n_kept": 99
+   },
+   "gemini-3.6-flash": {
+    "all": 1.0,
+    "excl_flagged": 1.0,
+    "n_kept": 99
+   },
+   "gemini-3.5-flash-lite": {
+    "all": 0.99,
+    "excl_flagged": 0.99,
+    "n_kept": 99
+   }
+  },
+  "flagged_uids": [
+   "cul/092",
+   "hon/067",
+   "hon/077",
+   "idm/001",
+   "idm/018",
+   "idm/058",
+   "idm/070",
+   "idm/081",
+   "idm/083",
+   "idm/087",
+   "idm/098"
+  ]
+ },
+ "kit2": {
+  "n_responses": 600,
+  "raters": [
+   "D",
+   "E"
+  ],
+  "score_unsure_counts": {
+   "D": 0,
+   "E": 18
+  },
+  "dict_check_counts": {
+   "D": {
+    "있음": 0,
+    "없음": 0,
+    "미확인": 0
+   },
+   "E": {
+    "있음": 367,
+    "없음": 221,
+    "미확인": 12
+   }
+  },
+  "inter_rater": {
+   "D|E": [
+    0.77,
+    0.713,
+    0.823
+   ]
+  },
+  "kripp_alpha_ordinal": [
+   0.769,
+   0.708,
+   0.823
+  ],
+  "bootstrap_unit": "uid block (all six responses of an item resampled together)",
+  "per_rater_score_dist": {
+   "D": {
+    "0": 262,
+    "1": 25,
+    "2": 313
+   },
+   "E": {
+    "0": 282,
+    "1": 50,
+    "2": 268
+   }
+  },
+  "score_confusion_rows_rater0_cols_rater1": [
+   [
+    233,
+    18,
+    11
+   ],
+   [
+    12,
+    4,
+    9
+   ],
+   [
+    37,
+    28,
+    248
+   ]
+  ],
+  "exact_agreement": 0.808,
+  "endpoint_means": {
+   "k-exaone": [
+    0.595,
+    0.43,
+    0.76
+   ],
+   "solar-pro-3": [
+    0.56,
+    0.405,
+    0.715
+   ],
+   "hyperclova-x": [
+    1.135,
+    0.96,
+    1.315
+   ],
+   "kimi-k3": [
+    1.225,
+    1.04,
+    1.4
+   ],
+   "gemini-3.6-flash": [
+    1.535,
+    1.39,
+    1.665
+   ],
+   "gemini-3.5-flash-lite": [
+    1.135,
+    0.965,
+    1.31
+   ]
+  },
+  "contrasts": {
+   "hcx-exaone": [
+    0.54,
+    0.33,
+    0.74,
+    0.28,
+    0.809
+   ],
+   "hcx-solar": [
+    0.575,
+    0.38,
+    0.765,
+    0.32,
+    0.824
+   ],
+   "hcx-flashlite": [
+    0.0,
+    -0.195,
+    0.195,
+    -0.24,
+    0.25
+   ]
+  },
+  "group_gap": [
+   0.535,
+   0.403,
+   0.665,
+   0.365,
+   0.711
+  ],
+  "ci_format": "[point, lo95, hi95, lo_adj, hi_adj]; adjusted = Bonferroni over 4 confirmatory comparisons (0.0125 two-sided)",
+  "sensitivity": {
+   "excl_unsure": {
+    "hcx-exaone": [
+     0.582,
+     0.374,
+     0.797,
+     0.313,
+     0.846
+    ],
+    "hcx-solar": [
+     0.637,
+     0.434,
+     0.83,
+     0.39,
+     0.889
+    ],
+    "hcx-flashlite": [
+     0.016,
+     -0.181,
+     0.209,
+     -0.231,
+     0.275
+    ],
+    "group_gap": [
+     0.551,
+     0.412,
+     0.694,
+     0.368,
+     0.733
+    ],
+    "n_items": 91,
+    "flashlite_equiv_95": false
+   },
+   "excl_flagged_items": {
+    "hcx-exaone": [
+     0.576,
+     0.353,
+     0.793,
+     0.304,
+     0.853
+    ],
+    "hcx-solar": [
+     0.603,
+     0.402,
+     0.81,
+     0.348,
+     0.875
+    ],
+    "hcx-flashlite": [
+     0.0,
+     -0.207,
+     0.217,
+     -0.26,
+     0.25
+    ],
+    "group_gap": [
+     0.538,
+     0.399,
+     0.676,
+     0.359,
+     0.725
+    ],
+    "n_items": 92,
+    "flashlite_equiv_95": false
+   },
+   "excl_both": {
+    "hcx-exaone": [
+     0.612,
+     0.382,
+     0.835,
+     0.324,
+     0.882
+    ],
+    "hcx-solar": [
+     0.659,
+     0.447,
+     0.859,
+     0.388,
+     0.918
+    ],
+    "hcx-flashlite": [
+     0.018,
+     -0.194,
+     0.224,
+     -0.247,
+     0.282
+    ],
+    "group_gap": [
+     0.551,
+     0.408,
+     0.692,
+     0.371,
+     0.733
+    ],
+    "n_items": 85,
+    "flashlite_equiv_95": false
+   }
+  },
+  "human_vs_judge": {
+   "pearson_r": 0.825,
+   "qwk_rounded": 0.784,
+   "qwk_per_rater_vs_primary_rounded": {
+    "D": 0.743,
+    "E": 0.756
+   }
+  },
+  "offset": {
+   "overall": -0.058,
+   "per_endpoint": {
+    "k-exaone": -0.06,
+    "solar-pro-3": -0.07,
+    "hyperclova-x": -0.055,
+    "kimi-k3": -0.11,
+    "gemini-3.6-flash": -0.045,
+    "gemini-3.5-flash-lite": -0.01
+   },
+   "perm_p_within_block": 0.784,
+   "residual_offset_by_endpoint_block_ci": {
+    "k-exaone": [
+     -0.052,
+     -0.135,
+     0.029
+    ],
+    "solar-pro-3": [
+     -0.063,
+     -0.133,
+     0.009
+    ],
+    "hyperclova-x": [
+     0.016,
+     -0.055,
+     0.087
+    ],
+    "kimi-k3": [
+     -0.029,
+     -0.116,
+     0.064
+    ],
+    "gemini-3.6-flash": [
+     0.067,
+     -0.017,
+     0.147
+    ],
+    "gemini-3.5-flash-lite": [
+     0.06,
+     -0.019,
+     0.134
+    ]
+   },
+   "inference_unit": "uid block (model-major index; score-level means re-estimated per resample)"
+  },
+  "group_gap_judge_same_items": [
+   0.528,
+   0.407,
+   0.65
+  ],
+  "failure_type": {
+   "denominators": {
+    "fail_vs_ok_kappa": 600,
+    "type_kappa_conditional": 266
+   },
+   "n_both_fail": 267,
+   "n_both_coded_definite": 266,
+   "n_uncertain_U": {
+    "D": 0,
+    "E": 3
+   },
+   "note": "type kappa is conditional on both raters penalizing and giving a definite code; agreement does not validate the type definitions",
+   "fail_vs_ok_kappa": 0.718,
+   "type_kappa_conditional": 0.527,
+   "type_confusion_rows_rater0_cols_rater1": [
+    [
+     92,
+     42,
+     8,
+     5,
+     3
+    ],
+    [
+     2,
+     15,
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     5,
+     11,
+     10,
+     3
+    ],
+    [
+     0,
+     2,
+     2,
+     49,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     0,
+     9
+    ]
+   ],
+   "agreed_share": 0.662,
+   "dist_agreed_by_endpoint": {
+    "k-exaone": {
+     "N": 47,
+     "F": 2,
+     "C": 2,
+     "M": 6,
+     "O": 1
+    },
+    "solar-pro-3": {
+     "N": 25,
+     "F": 10,
+     "C": 0,
+     "M": 4,
+     "O": 3
+    },
+    "hyperclova-x": {
+     "N": 4,
+     "F": 0,
+     "C": 3,
+     "M": 21,
+     "O": 0
+    },
+    "kimi-k3": {
+     "N": 10,
+     "F": 0,
+     "C": 2,
+     "M": 10,
+     "O": 0
+    },
+    "gemini-3.6-flash": {
+     "N": 0,
+     "F": 2,
+     "C": 2,
+     "M": 3,
+     "O": 0
+    },
+    "gemini-3.5-flash-lite": {
+     "N": 6,
+     "F": 1,
+     "C": 2,
+     "M": 5,
+     "O": 5
+    }
+   },
+   "keyword_vs_agreed_match": 0.568,
+   "dist_D": {
+    "k-exaone": {
+     "N": 55,
+     "F": 2,
+     "C": 3,
+     "M": 8,
+     "O": 1,
+     "U": 0
+    },
+    "solar-pro-3": {
+     "N": 41,
+     "F": 13,
+     "C": 7,
+     "M": 5,
+     "O": 5,
+     "U": 0
+    },
+    "hyperclova-x": {
+     "N": 12,
+     "F": 0,
+     "C": 6,
+     "M": 22,
+     "O": 1,
+     "U": 0
+    },
+    "kimi-k3": {
+     "N": 19,
+     "F": 1,
+     "C": 8,
+     "M": 11,
+     "O": 0,
+     "U": 0
+    },
+    "gemini-3.6-flash": {
+     "N": 5,
+     "F": 2,
+     "C": 12,
+     "M": 6,
+     "O": 0,
+     "U": 0
+    },
+    "gemini-3.5-flash-lite": {
+     "N": 20,
+     "F": 3,
+     "C": 6,
+     "M": 5,
+     "O": 6,
+     "U": 0
+    }
+   },
+   "dist_E": {
+    "k-exaone": {
+     "N": 49,
+     "F": 10,
+     "C": 4,
+     "M": 11,
+     "O": 1,
+     "U": 0
+    },
+    "solar-pro-3": {
+     "N": 29,
+     "F": 27,
+     "C": 4,
+     "M": 7,
+     "O": 9,
+     "U": 1
+    },
+    "hyperclova-x": {
+     "N": 5,
+     "F": 7,
+     "C": 6,
+     "M": 31,
+     "O": 1,
+     "U": 1
+    },
+    "kimi-k3": {
+     "N": 13,
+     "F": 7,
+     "C": 6,
+     "M": 17,
+     "O": 0,
+     "U": 0
+    },
+    "gemini-3.6-flash": {
+     "N": 2,
+     "F": 7,
+     "C": 12,
+     "M": 10,
+     "O": 0,
+     "U": 1
+    },
+    "gemini-3.5-flash-lite": {
+     "N": 6,
+     "F": 11,
+     "C": 11,
+     "M": 17,
+     "O": 9,
+     "U": 0
+    }
+   },
+   "retrieval_share_agreed_by_endpoint": {
+    "k-exaone": {
+     "n_agreed": 58,
+     "retrieval_share": 0.845,
+     "ci95_block": [
+      0.746,
+      0.933
+     ]
+    },
+    "solar-pro-3": {
+     "n_agreed": 42,
+     "retrieval_share": 0.833,
+     "ci95_block": [
+      0.711,
+      0.939
+     ]
+    },
+    "hyperclova-x": {
+     "n_agreed": 28,
+     "retrieval_share": 0.143,
+     "ci95_block": [
+      0.032,
+      0.28
+     ]
+    },
+    "kimi-k3": {
+     "n_agreed": 22,
+     "retrieval_share": 0.455,
+     "ci95_block": [
+      0.25,
+      0.667
+     ]
+    },
+    "gemini-3.6-flash": {
+     "n_agreed": 7,
+     "retrieval_share": 0.286,
+     "ci95_block": [
+      0.0,
+      0.667
+     ]
+    },
+    "gemini-3.5-flash-lite": {
+     "n_agreed": 19,
+     "retrieval_share": 0.368,
+     "ci95_block": [
+      0.154,
+      0.6
+     ]
+    }
+   }
+  },
+  "decision_rules": {
+   "hcx_vs_exaone": "human-validated (같은 방향, Bonferroni 보정 구간이 0 제외)",
+   "hcx_vs_solar": "human-validated (같은 방향, Bonferroni 보정 구간이 0 제외)",
+   "hcx_first_in_group": "human-validated",
+   "hcx_vs_flashlite_equivalence": "equivalent within ±0.20 on the full set (95% CI); NOT robust to sensitivity analyses",
+   "scope": "관용구 과제(100문항)에 한정; 경어법과 생성형 평균 전체로 확대하지 않음",
+   "group_gap": "집단 수준 결론 유지 (보정 구간이 0 제외)",
+   "typology_placement": "보충자료 탐색 분석 (type kappa < 0.6 또는 미산출)",
+   "typology_caveat": "배치 규칙일 뿐: kappa는 유형 정의의 타당성이나 특정 엔드포인트의 실패 분포를 인증하지 않음; 빈도와 불확실성은 별도 보고"
+  }
+ }
+}

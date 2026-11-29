@@ -1,0 +1,902 @@
+[
+ {
+  "sample_id": "E001",
+  "model": "gemini-3.6-flash",
+  "uid": "hon/085"
+ },
+ {
+  "sample_id": "E002",
+  "model": "kimi-k3",
+  "uid": "idm/079"
+ },
+ {
+  "sample_id": "E003",
+  "model": "k-exaone",
+  "uid": "hon/069"
+ },
+ {
+  "sample_id": "E004",
+  "model": "solar-pro-3",
+  "uid": "idm/044"
+ },
+ {
+  "sample_id": "E005",
+  "model": "kimi-k3",
+  "uid": "hon/010"
+ },
+ {
+  "sample_id": "E006",
+  "model": "gemini-3.6-flash",
+  "uid": "hon/070"
+ },
+ {
+  "sample_id": "E007",
+  "model": "k-exaone",
+  "uid": "hon/030"
+ },
+ {
+  "sample_id": "E008",
+  "model": "k-exaone",
+  "uid": "hon/077"
+ },
+ {
+  "sample_id": "E009",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "idm/013"
+ },
+ {
+  "sample_id": "E010",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "hon/051"
+ },
+ {
+  "sample_id": "E011",
+  "model": "gemini-3.6-flash",
+  "uid": "hon/073"
+ },
+ {
+  "sample_id": "E012",
+  "model": "k-exaone",
+  "uid": "hon/044"
+ },
+ {
+  "sample_id": "E013",
+  "model": "k-exaone",
+  "uid": "idm/083"
+ },
+ {
+  "sample_id": "E014",
+  "model": "solar-pro-3",
+  "uid": "idm/071"
+ },
+ {
+  "sample_id": "E015",
+  "model": "k-exaone",
+  "uid": "hon/050"
+ },
+ {
+  "sample_id": "E016",
+  "model": "kimi-k3",
+  "uid": "hon/086"
+ },
+ {
+  "sample_id": "E017",
+  "model": "gemini-3.6-flash",
+  "uid": "hon/036"
+ },
+ {
+  "sample_id": "E018",
+  "model": "kimi-k3",
+  "uid": "hon/045"
+ },
+ {
+  "sample_id": "E019",
+  "model": "kimi-k3",
+  "uid": "idm/007"
+ },
+ {
+  "sample_id": "E020",
+  "model": "kimi-k3",
+  "uid": "idm/091"
+ },
+ {
+  "sample_id": "E021",
+  "model": "solar-pro-3",
+  "uid": "idm/084"
+ },
+ {
+  "sample_id": "E022",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "hon/096"
+ },
+ {
+  "sample_id": "E023",
+  "model": "gemini-3.6-flash",
+  "uid": "idm/018"
+ },
+ {
+  "sample_id": "E024",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "idm/099"
+ },
+ {
+  "sample_id": "E025",
+  "model": "k-exaone",
+  "uid": "hon/086"
+ },
+ {
+  "sample_id": "E026",
+  "model": "solar-pro-3",
+  "uid": "hon/043"
+ },
+ {
+  "sample_id": "E027",
+  "model": "gemini-3.6-flash",
+  "uid": "hon/002"
+ },
+ {
+  "sample_id": "E028",
+  "model": "kimi-k3",
+  "uid": "idm/078"
+ },
+ {
+  "sample_id": "E029",
+  "model": "gemini-3.6-flash",
+  "uid": "idm/035"
+ },
+ {
+  "sample_id": "E030",
+  "model": "solar-pro-3",
+  "uid": "idm/082"
+ },
+ {
+  "sample_id": "E031",
+  "model": "k-exaone",
+  "uid": "hon/037"
+ },
+ {
+  "sample_id": "E032",
+  "model": "k-exaone",
+  "uid": "idm/090"
+ },
+ {
+  "sample_id": "E033",
+  "model": "gemini-3.6-flash",
+  "uid": "hon/033"
+ },
+ {
+  "sample_id": "E034",
+  "model": "gemini-3.6-flash",
+  "uid": "idm/042"
+ },
+ {
+  "sample_id": "E035",
+  "model": "solar-pro-3",
+  "uid": "hon/083"
+ },
+ {
+  "sample_id": "E036",
+  "model": "gemini-3.6-flash",
+  "uid": "idm/046"
+ },
+ {
+  "sample_id": "E037",
+  "model": "solar-pro-3",
+  "uid": "idm/070"
+ },
+ {
+  "sample_id": "E038",
+  "model": "solar-pro-3",
+  "uid": "idm/087"
+ },
+ {
+  "sample_id": "E039",
+  "model": "kimi-k3",
+  "uid": "idm/090"
+ },
+ {
+  "sample_id": "E040",
+  "model": "kimi-k3",
+  "uid": "idm/066"
+ },
+ {
+  "sample_id": "E041",
+  "model": "gemini-3.6-flash",
+  "uid": "hon/071"
+ },
+ {
+  "sample_id": "E042",
+  "model": "solar-pro-3",
+  "uid": "idm/055"
+ },
+ {
+  "sample_id": "E043",
+  "model": "kimi-k3",
+  "uid": "idm/020"
+ },
+ {
+  "sample_id": "E044",
+  "model": "solar-pro-3",
+  "uid": "hon/095"
+ },
+ {
+  "sample_id": "E045",
+  "model": "solar-pro-3",
+  "uid": "idm/046"
+ },
+ {
+  "sample_id": "E046",
+  "model": "k-exaone",
+  "uid": "idm/061"
+ },
+ {
+  "sample_id": "E047",
+  "model": "solar-pro-3",
+  "uid": "hon/089"
+ },
+ {
+  "sample_id": "E048",
+  "model": "kimi-k3",
+  "uid": "hon/019"
+ },
+ {
+  "sample_id": "E049",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "idm/057"
+ },
+ {
+  "sample_id": "E050",
+  "model": "gemini-3.6-flash",
+  "uid": "idm/021"
+ },
+ {
+  "sample_id": "E051",
+  "model": "gemini-3.6-flash",
+  "uid": "idm/011"
+ },
+ {
+  "sample_id": "E052",
+  "model": "kimi-k3",
+  "uid": "idm/087"
+ },
+ {
+  "sample_id": "E053",
+  "model": "gemini-3.6-flash",
+  "uid": "idm/051"
+ },
+ {
+  "sample_id": "E054",
+  "model": "solar-pro-3",
+  "uid": "hon/081"
+ },
+ {
+  "sample_id": "E055",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "idm/010"
+ },
+ {
+  "sample_id": "E056",
+  "model": "kimi-k3",
+  "uid": "idm/063"
+ },
+ {
+  "sample_id": "E057",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "hon/040"
+ },
+ {
+  "sample_id": "E058",
+  "model": "k-exaone",
+  "uid": "idm/035"
+ },
+ {
+  "sample_id": "E059",
+  "model": "solar-pro-3",
+  "uid": "hon/035"
+ },
+ {
+  "sample_id": "E060",
+  "model": "gemini-3.6-flash",
+  "uid": "hon/058"
+ },
+ {
+  "sample_id": "E061",
+  "model": "k-exaone",
+  "uid": "idm/075"
+ },
+ {
+  "sample_id": "E062",
+  "model": "solar-pro-3",
+  "uid": "idm/076"
+ },
+ {
+  "sample_id": "E063",
+  "model": "gemini-3.6-flash",
+  "uid": "idm/002"
+ },
+ {
+  "sample_id": "E064",
+  "model": "solar-pro-3",
+  "uid": "hon/044"
+ },
+ {
+  "sample_id": "E065",
+  "model": "k-exaone",
+  "uid": "idm/064"
+ },
+ {
+  "sample_id": "E066",
+  "model": "k-exaone",
+  "uid": "idm/005"
+ },
+ {
+  "sample_id": "E067",
+  "model": "kimi-k3",
+  "uid": "hon/070"
+ },
+ {
+  "sample_id": "E068",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "hon/013"
+ },
+ {
+  "sample_id": "E069",
+  "model": "gemini-3.6-flash",
+  "uid": "hon/057"
+ },
+ {
+  "sample_id": "E070",
+  "model": "kimi-k3",
+  "uid": "idm/056"
+ },
+ {
+  "sample_id": "E071",
+  "model": "gemini-3.6-flash",
+  "uid": "hon/064"
+ },
+ {
+  "sample_id": "E072",
+  "model": "gemini-3.6-flash",
+  "uid": "idm/037"
+ },
+ {
+  "sample_id": "E073",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "idm/022"
+ },
+ {
+  "sample_id": "E074",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "hon/012"
+ },
+ {
+  "sample_id": "E075",
+  "model": "solar-pro-3",
+  "uid": "hon/014"
+ },
+ {
+  "sample_id": "E076",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "hon/069"
+ },
+ {
+  "sample_id": "E077",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "idm/073"
+ },
+ {
+  "sample_id": "E078",
+  "model": "k-exaone",
+  "uid": "hon/058"
+ },
+ {
+  "sample_id": "E079",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "idm/076"
+ },
+ {
+  "sample_id": "E080",
+  "model": "solar-pro-3",
+  "uid": "hon/010"
+ },
+ {
+  "sample_id": "E081",
+  "model": "solar-pro-3",
+  "uid": "idm/016"
+ },
+ {
+  "sample_id": "E082",
+  "model": "gemini-3.6-flash",
+  "uid": "hon/022"
+ },
+ {
+  "sample_id": "E083",
+  "model": "kimi-k3",
+  "uid": "hon/005"
+ },
+ {
+  "sample_id": "E084",
+  "model": "solar-pro-3",
+  "uid": "idm/052"
+ },
+ {
+  "sample_id": "E085",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "hon/050"
+ },
+ {
+  "sample_id": "E086",
+  "model": "kimi-k3",
+  "uid": "hon/040"
+ },
+ {
+  "sample_id": "E087",
+  "model": "k-exaone",
+  "uid": "idm/076"
+ },
+ {
+  "sample_id": "E088",
+  "model": "gemini-3.6-flash",
+  "uid": "hon/100"
+ },
+ {
+  "sample_id": "E089",
+  "model": "kimi-k3",
+  "uid": "hon/017"
+ },
+ {
+  "sample_id": "E090",
+  "model": "k-exaone",
+  "uid": "hon/035"
+ },
+ {
+  "sample_id": "E091",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "idm/044"
+ },
+ {
+  "sample_id": "E092",
+  "model": "gemini-3.6-flash",
+  "uid": "idm/036"
+ },
+ {
+  "sample_id": "E093",
+  "model": "k-exaone",
+  "uid": "idm/022"
+ },
+ {
+  "sample_id": "E094",
+  "model": "solar-pro-3",
+  "uid": "idm/064"
+ },
+ {
+  "sample_id": "E095",
+  "model": "gemini-3.6-flash",
+  "uid": "hon/089"
+ },
+ {
+  "sample_id": "E096",
+  "model": "gemini-3.6-flash",
+  "uid": "idm/062"
+ },
+ {
+  "sample_id": "E097",
+  "model": "kimi-k3",
+  "uid": "hon/027"
+ },
+ {
+  "sample_id": "E098",
+  "model": "gemini-3.6-flash",
+  "uid": "hon/028"
+ },
+ {
+  "sample_id": "E099",
+  "model": "solar-pro-3",
+  "uid": "hon/037"
+ },
+ {
+  "sample_id": "E100",
+  "model": "kimi-k3",
+  "uid": "hon/074"
+ },
+ {
+  "sample_id": "E101",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "hon/041"
+ },
+ {
+  "sample_id": "E102",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "idm/021"
+ },
+ {
+  "sample_id": "E103",
+  "model": "gemini-3.6-flash",
+  "uid": "idm/063"
+ },
+ {
+  "sample_id": "E104",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "hon/023"
+ },
+ {
+  "sample_id": "E105",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "idm/055"
+ },
+ {
+  "sample_id": "E106",
+  "model": "solar-pro-3",
+  "uid": "hon/074"
+ },
+ {
+  "sample_id": "E107",
+  "model": "kimi-k3",
+  "uid": "hon/079"
+ },
+ {
+  "sample_id": "E108",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "hon/049"
+ },
+ {
+  "sample_id": "E109",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "hon/025"
+ },
+ {
+  "sample_id": "E110",
+  "model": "k-exaone",
+  "uid": "idm/002"
+ },
+ {
+  "sample_id": "E111",
+  "model": "solar-pro-3",
+  "uid": "hon/001"
+ },
+ {
+  "sample_id": "E112",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "hon/016"
+ },
+ {
+  "sample_id": "E113",
+  "model": "k-exaone",
+  "uid": "hon/071"
+ },
+ {
+  "sample_id": "E114",
+  "model": "solar-pro-3",
+  "uid": "idm/081"
+ },
+ {
+  "sample_id": "E115",
+  "model": "gemini-3.6-flash",
+  "uid": "idm/067"
+ },
+ {
+  "sample_id": "E116",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "idm/012"
+ },
+ {
+  "sample_id": "E117",
+  "model": "k-exaone",
+  "uid": "idm/001"
+ },
+ {
+  "sample_id": "E118",
+  "model": "solar-pro-3",
+  "uid": "hon/015"
+ },
+ {
+  "sample_id": "E119",
+  "model": "k-exaone",
+  "uid": "hon/074"
+ },
+ {
+  "sample_id": "E120",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "hon/009"
+ },
+ {
+  "sample_id": "E121",
+  "model": "kimi-k3",
+  "uid": "idm/075"
+ },
+ {
+  "sample_id": "E122",
+  "model": "k-exaone",
+  "uid": "idm/016"
+ },
+ {
+  "sample_id": "E123",
+  "model": "kimi-k3",
+  "uid": "hon/054"
+ },
+ {
+  "sample_id": "E124",
+  "model": "k-exaone",
+  "uid": "idm/034"
+ },
+ {
+  "sample_id": "E125",
+  "model": "k-exaone",
+  "uid": "hon/097"
+ },
+ {
+  "sample_id": "E126",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "idm/039"
+ },
+ {
+  "sample_id": "E127",
+  "model": "k-exaone",
+  "uid": "hon/006"
+ },
+ {
+  "sample_id": "E128",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "hon/062"
+ },
+ {
+  "sample_id": "E129",
+  "model": "gemini-3.6-flash",
+  "uid": "idm/088"
+ },
+ {
+  "sample_id": "E130",
+  "model": "kimi-k3",
+  "uid": "idm/065"
+ },
+ {
+  "sample_id": "E131",
+  "model": "solar-pro-3",
+  "uid": "hon/016"
+ },
+ {
+  "sample_id": "E132",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "hon/072"
+ },
+ {
+  "sample_id": "E133",
+  "model": "solar-pro-3",
+  "uid": "idm/085"
+ },
+ {
+  "sample_id": "E134",
+  "model": "gemini-3.6-flash",
+  "uid": "idm/082"
+ },
+ {
+  "sample_id": "E135",
+  "model": "kimi-k3",
+  "uid": "idm/048"
+ },
+ {
+  "sample_id": "E136",
+  "model": "kimi-k3",
+  "uid": "hon/068"
+ },
+ {
+  "sample_id": "E137",
+  "model": "kimi-k3",
+  "uid": "hon/076"
+ },
+ {
+  "sample_id": "E138",
+  "model": "k-exaone",
+  "uid": "idm/050"
+ },
+ {
+  "sample_id": "E139",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "idm/050"
+ },
+ {
+  "sample_id": "E140",
+  "model": "k-exaone",
+  "uid": "hon/048"
+ },
+ {
+  "sample_id": "E141",
+  "model": "k-exaone",
+  "uid": "hon/080"
+ },
+ {
+  "sample_id": "E142",
+  "model": "solar-pro-3",
+  "uid": "idm/057"
+ },
+ {
+  "sample_id": "E143",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "idm/072"
+ },
+ {
+  "sample_id": "E144",
+  "model": "kimi-k3",
+  "uid": "idm/037"
+ },
+ {
+  "sample_id": "E145",
+  "model": "gemini-3.5-flash-lite",
+  "uid": "idm/060"
+ },
+ {
+  "sample_id": "E146",
+  "model": "kimi-k3",
+  "uid": "idm/085"
+ },
+ {
+  "sample_id": "E147",
+  "model": "k-exaone",
+  "uid": "idm/071"
+ },
+ {
+  "sample_id": "E148",
+  "model": "solar-pro-3",
+  "uid": "hon/075"
+ },
+ {
+  "sample_id": "E149",
+  "model": "kimi-k3",
+  "uid": "hon/065"
+ },
+ {
+  "sample_id": "E150",
+  "model": "gemini-3.6-flash",
+  "uid": "hon/013"
+ },
+ {
+  "sample_id": "E151",
+  "model": "hyperclova-x",
+  "uid": "idm/030"
+ },
+ {
+  "sample_id": "E152",
+  "model": "hyperclova-x",
+  "uid": "hon/028"
+ },
+ {
+  "sample_id": "E153",
+  "model": "hyperclova-x",
+  "uid": "hon/080"
+ },
+ {
+  "sample_id": "E154",
+  "model": "hyperclova-x",
+  "uid": "idm/084"
+ },
+ {
+  "sample_id": "E155",
+  "model": "hyperclova-x",
+  "uid": "idm/006"
+ },
+ {
+  "sample_id": "E156",
+  "model": "hyperclova-x",
+  "uid": "hon/017"
+ },
+ {
+  "sample_id": "E157",
+  "model": "hyperclova-x",
+  "uid": "idm/050"
+ },
+ {
+  "sample_id": "E158",
+  "model": "hyperclova-x",
+  "uid": "hon/022"
+ },
+ {
+  "sample_id": "E159",
+  "model": "hyperclova-x",
+  "uid": "hon/044"
+ },
+ {
+  "sample_id": "E160",
+  "model": "hyperclova-x",
+  "uid": "hon/001"
+ },
+ {
+  "sample_id": "E161",
+  "model": "hyperclova-x",
+  "uid": "idm/057"
+ },
+ {
+  "sample_id": "E162",
+  "model": "hyperclova-x",
+  "uid": "hon/081"
+ },
+ {
+  "sample_id": "E163",
+  "model": "hyperclova-x",
+  "uid": "idm/026"
+ },
+ {
+  "sample_id": "E164",
+  "model": "hyperclova-x",
+  "uid": "idm/016"
+ },
+ {
+  "sample_id": "E165",
+  "model": "hyperclova-x",
+  "uid": "hon/045"
+ },
+ {
+  "sample_id": "E166",
+  "model": "hyperclova-x",
+  "uid": "idm/029"
+ },
+ {
+  "sample_id": "E167",
+  "model": "hyperclova-x",
+  "uid": "idm/085"
+ },
+ {
+  "sample_id": "E168",
+  "model": "hyperclova-x",
+  "uid": "idm/051"
+ },
+ {
+  "sample_id": "E169",
+  "model": "hyperclova-x",
+  "uid": "idm/076"
+ },
+ {
+  "sample_id": "E170",
+  "model": "hyperclova-x",
+  "uid": "hon/085"
+ },
+ {
+  "sample_id": "E171",
+  "model": "hyperclova-x",
+  "uid": "hon/053"
+ },
+ {
+  "sample_id": "E172",
+  "model": "hyperclova-x",
+  "uid": "idm/070"
+ },
+ {
+  "sample_id": "E173",
+  "model": "hyperclova-x",
+  "uid": "hon/062"
+ },
+ {
+  "sample_id": "E174",
+  "model": "hyperclova-x",
+  "uid": "idm/012"
+ },
+ {
+  "sample_id": "E175",
+  "model": "hyperclova-x",
+  "uid": "hon/039"
+ },
+ {
+  "sample_id": "E176",
+  "model": "hyperclova-x",
+  "uid": "idm/072"
+ },
+ {
+  "sample_id": "E177",
+  "model": "hyperclova-x",
+  "uid": "hon/098"
+ },
+ {
+  "sample_id": "E178",
+  "model": "hyperclova-x",
+  "uid": "hon/047"
+ },
+ {
+  "sample_id": "E179",
+  "model": "hyperclova-x",
+  "uid": "hon/006"
+ },
+ {
+  "sample_id": "E180",
+  "model": "hyperclova-x",
+  "uid": "idm/080"
+ }
+]

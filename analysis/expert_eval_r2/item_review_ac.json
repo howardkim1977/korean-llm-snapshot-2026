@@ -1,0 +1,81 @@
+{
+ "n_items": 300,
+ "criteria": {
+  "naturalness": {
+   "AC1": {
+    "estimate": 0.849,
+    "ci95": [
+     0.802,
+     0.891
+    ],
+    "observed_agreement": 0.86
+   },
+   "AC2_linear": {
+    "estimate": 0.903,
+    "ci95": [
+     0.868,
+     0.934
+    ],
+    "observed_agreement": 0.915
+   },
+   "share_top_category": 0.92
+  },
+  "clarity": {
+   "AC1": {
+    "estimate": 0.868,
+    "ci95": [
+     0.822,
+     0.906
+    ],
+    "observed_agreement": 0.877
+   },
+   "AC2_linear": {
+    "estimate": 0.92,
+    "ci95": [
+     0.891,
+     0.945
+    ],
+    "observed_agreement": 0.928
+   },
+   "share_top_category": 0.933
+  },
+  "reference_validity": {
+   "AC1": {
+    "estimate": 0.774,
+    "ci95": [
+     0.717,
+     0.827
+    ],
+    "observed_agreement": 0.797
+   },
+   "AC2_linear": {
+    "estimate": 0.862,
+    "ci95": [
+     0.823,
+     0.898
+    ],
+    "observed_agreement": 0.885
+   },
+   "share_top_category": 0.89
+  },
+  "no_ambiguity": {
+   "AC1": {
+    "estimate": 0.883,
+    "ci95": [
+     0.841,
+     0.92
+    ],
+    "observed_agreement": 0.89
+   },
+   "AC2_linear": {
+    "estimate": 0.924,
+    "ci95": [
+     0.892,
+     0.95
+    ],
+    "observed_agreement": 0.932
+   },
+   "share_top_category": 0.938
+  }
+ }
+}
