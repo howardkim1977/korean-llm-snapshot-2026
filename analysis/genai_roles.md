@@ -1,9 +1,10 @@
 # Generative AI Roles per Artifact (disclosure supplement)
 
-Tool: Anthropic Claude, model `claude-fable-5`, accessed via Claude Code,
-July 2026 (original submission); model `claude-fable-5-1`, September 2026
-(revision). Human authors specified all designs, reviewed all outputs, and
-made all decisions.
+Tool: Anthropic Claude, accessed via Claude Code: model `claude-fable-5`
+(July 2026, original study), `claude-fable-5-1` (September 2026, additional
+analyses and human-study materials), and `claude-fable-5-2` (November 2026,
+manuscript preparation, stability and agreement analyses). Human authors
+specified all designs, reviewed all outputs, and made all decisions.
 
 | Artifact | Assistant role | Human role |
 |---|---|---|
@@ -12,11 +13,11 @@ made all decisions.
 | Judge prompt and rubric | Drafted | Reviewed and approved |
 | Human validation | None (blind author scoring) | Scored 50 items blind; adjudicated 18 disagreements |
 | Manuscript text | Drafted sections from author-approved outlines and verified statistics | Directed framing and claims; revised; approved |
-| Statistics | Implemented computations | Chose methods (per external review); verified against raw logs |
-| Revision analyses (judge_kr.py; analysis/kr_judge_sensitivity.py, did_scale_sensitivity.py, idiom_frequency_*.py; analysis/expert_eval/expert_judge_offset.py; analysis/expert_eval_r2/build_kits.py, validate_returns.py, analyze.py) | Drafted code from author-specified analysis plans; PROTOCOL_v2.md drafted from author decisions | Specified plans and reporting rules before data return; reviewed and verified outputs against raw sheets and logs |
+| Statistics | Implemented computations | Chose methods; verified against raw logs |
+| Additional analyses (judge_kr.py; analysis/kr_judge_sensitivity.py, did_scale_sensitivity.py, idiom_frequency_*.py; analysis/expert_eval/expert_judge_offset.py; analysis/expert_eval_r2/build_kits.py, validate_returns.py, analyze.py, item_review_ac.py; analysis/retest_stability.py) | Drafted code from author-specified analysis plans; PROTOCOL_v2.md drafted from author decisions | Specified plans and reporting rules before data return; reviewed and verified outputs against raw sheets and logs |
 | Rater kits and instructions (analysis/expert_eval_r2/kits) | Drafted sheets and instruction text from the fixed protocol | Approved, dispatched, and coordinated with the external raters |
 | Independent human ratings (stage 2, stage 3, item review) | None | External Korean-language specialists rated blind; authors did not rate |
-| Revised manuscript, Supporting Information, response letter | Drafted from author decisions and verified statistics | Directed framing and claim scope; revised; approved |
+| Later manuscript versions and the supplementary document | Drafted from author decisions and verified statistics | Directed framing and claim scope; revised; approved |
 
 Representative drafting instructions (Korean, abridged):
 - Probe items: "경어법 변환 100문항을 청자 관계 x 화행 격자에 따라 작성하되,

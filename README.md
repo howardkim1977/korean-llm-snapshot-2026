@@ -24,8 +24,7 @@ Integrity: MANIFEST.sha256 lists a SHA-256 checksum for every file.
 
 ## What was added in September 2026
 
-All files of the original package are retained with identical checksums,
-except analysis/genai_roles.md (extended) and this README. Added:
+Added:
 
 - judge_kr.py; results/probe_judge/hcx-007__*.jsonl, k-exaone-2.0__*.jsonl:
   re-scoring of all 1,200 generative probe responses by two Korean-developed
@@ -58,12 +57,12 @@ except analysis/genai_roles.md (extended) and this README. Added:
   validate_returns.py checks a returned sheet; analyze.py implements the
   pre-specified analysis plan and writes results.json.
 - analysis/make_fig0_design.py: Figure 1.
-- analysis/genai_roles.md: extended with the revision-phase artifacts.
+- analysis/genai_roles.md: extended with the later artifacts.
 
 ## Anonymization of the human studies
 
 Raters and reviewers are identified only by codes (A, B, C for the stage-2
-study; D, E, F, G for the revision studies). The original returned files,
+study; D, E, F, G for the later studies). The original returned files,
 which carry rater names in their file names, are not included; the cleaned
 copies in returned/clean/ are value-identical to them (kit 2: 600 rows per
 rater; kit 1: 300 rows per reviewer), with spreadsheet metadata
@@ -104,8 +103,8 @@ Judges. Global (all via OpenRouter, temperature 0): primary
 openai/gpt-5.6-sol + anthropic/claude-opus-5; auxiliary openai/gpt-5.2 +
 anthropic/claude-opus-4.8. The primary pair was upgraded from opus-4.8 to
 opus-5 before expert sheets were returned; opus-4.8 outputs are retained as
-auxiliary (change logged in PROTOCOL.md). Korean-developed (revision,
-sensitivity only): HCX-007 (CLOVA Studio, reasoning_effort none,
+auxiliary (change logged in PROTOCOL.md). Korean-developed (sensitivity
+analysis only): HCX-007 (CLOVA Studio, reasoning_effort none,
 max_completion_tokens 300) and K-EXAONE 2.0 (FriendliAI, thinking off,
 max_tokens 512); see judge_kr.py.
 
@@ -132,7 +131,7 @@ max_tokens 512); see judge_kr.py.
   author-validation sample: 505; DiD/cluster bootstrap: 2026;
   probe item-paired bootstrap: 7; expert-eval main sample: 777;
   expert HCX supplement: 778; expert-analysis bootstrap: 2027
-- Revision: kit block orders D 9001, E 9002, F 9003, G 9004 (build_kits.py);
+- Kit block orders D 9001, E 9002, F 9003, G 9004 (build_kits.py);
   bootstrap and permutation seeds are set in each analysis script
 
 ## Sample flow
