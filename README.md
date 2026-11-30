@@ -158,24 +158,28 @@ nondeterminism; we retain the original-run exclusion.
    # DiD + group-gap cluster bootstrap, full 15-pair McNemar matrix,
    # macro-averages, leave-one-out and family-balanced gaps, template
    # means/rankings, culture MCQ CIs, per-judge probe means
-7. python analysis/did_scale_sensitivity.py      # Table 2 (both scales)
-8. python analysis/kr_judge_sensitivity.py       # Table 5, S8
-9. python analysis/idiom_failure_types.py        # keyword typology (S4)
+7. python analysis/did_scale_sensitivity.py      # Table 3 (both scales)
+8. python analysis/kr_judge_sensitivity.py       # Table 6; supplement S8
+9. python analysis/idiom_failure_types.py        # keyword typology (supplement S4)
 10. python analysis/cost_summary.py              # cost figures
 11. Stage-2 expert study (returned sheets under analysis/expert_eval/returned/):
     python analysis/expert_eval/expert_agreement.py \
       "A:analysis/expert_eval/returned/clean/rater_A_sheet.csv,analysis/expert_eval/returned/clean/rater_A_supplement.csv" \
       "B:analysis/expert_eval/returned/clean/rater_B_sheet.csv,analysis/expert_eval/returned/clean/rater_B_supplement.csv" \
       "C:analysis/expert_eval/returned/clean/rater_C_sheet.csv,analysis/expert_eval/returned/clean/rater_C_supplement.csv"
-    python analysis/expert_eval/expert_judge_offset.py   # offsets by endpoint (4.4, S8)
-12. Frequency proxy (S7): python analysis/idiom_frequency_analysis.py
+    python analysis/expert_eval/expert_judge_offset.py   # offsets by endpoint (Section 4.4; supplement S8)
+12. Frequency proxy (Section 4.3; supplement S7): python analysis/idiom_frequency_analysis.py
     (python analysis/idiom_frequency_count.py only with the corpora in place)
-13. Revision human studies (4.3, 4.4, S4, S10, S11):
+13. Paired idiom re-scoring and item review (Section 4.4, Table 7; supplement S4, S10, S11):
     python analysis/expert_eval_r2/analyze.py \
       --kit2 D=analysis/expert_eval_r2/returned/clean/rater_D.xlsx E=analysis/expert_eval_r2/returned/clean/rater_E.xlsx \
       --kit1 F=analysis/expert_eval_r2/returned/clean/reviewer_F.xlsx G=analysis/expert_eval_r2/returned/clean/reviewer_G.xlsx
     # writes analysis/expert_eval_r2/results.json (the packaged copy is the
     # version reported in the manuscript)
+14. python analysis/retest_stability.py                    # Section 4.2, test-retest agreement
+15. python analysis/expert_eval_r2/item_review_ac.py       # Section 4.4, Gwet coefficients
+Section and table numbers refer to the manuscript; S-numbers refer to
+supplement/supplementary_document.pdf.
 
 Per-item response logs from our runs are under results/ with token usage
 per call. NOTE: stored response text is truncated at 6,000 characters for
