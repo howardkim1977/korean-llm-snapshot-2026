@@ -1,4 +1,4 @@
-"""관용구 빈도 층화 분석 (R2-2). [2026-09-07 수정: Spearman 동점 평균 순위 처리, 문항 빈도 = 허용 표현별 문서 수의 최댓값으로 정의 명시] 입력: analysis/idiom_frequency_counts.json + results/probe_judge/{primary}__{model}.jsonl
+"""관용구 빈도 층화 분석. [2026-09-07 수정: Spearman 동점 평균 순위 처리, 문항 빈도 = 허용 표현별 문서 수의 최댓값으로 정의 명시] 입력: analysis/idiom_frequency_counts.json + results/probe_judge/{primary}__{model}.jsonl
 - 문항 빈도 = 두 말뭉치 문서 수의 합(max 기준 표현)의 log1p 평균(말뭉치별 정규화 후 평균). 3분위로 층화.
 - 분위별: 엔드포인트별 평균, 글로벌3−국산3 격차(문항 대응 부트스트랩 CI), HCX−K-EXAONE 대비
 - 로그빈도와 문항별 격차의 Spearman 상관(부트스트랩 CI)

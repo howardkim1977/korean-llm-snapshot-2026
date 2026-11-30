@@ -1,6 +1,6 @@
-"""축 간 대비(DiD)의 척도 민감도 (ETRI Major Revision R2-1 대응, 2026-09-06).
+"""축 간 대비(DiD)의 척도 민감도 (2026-09-06).
 
-R2 지적: pp 척도의 DiD(+1.3)는 확률 척도에 의존하며 로그오즈로 바꾸면 부호가 바뀔 수 있다.
+배경: pp 척도의 DiD(+1.3)는 확률 척도에 의존하며 로그오즈로 바꾸면 부호가 바뀔 수 있다.
 여기서는 revision_stats.py와 같은 데이터/클러스터(benchmark/category, 68개)/B=2000 부트스트랩으로
   - pp 척도:      gap_ax = mean_m∈G acc_m,ax − mean_m∈K acc_m,ax ;  DiD = gap_korea − gap_general
   - 로그오즈 척도: 모델별 logit(acc)의 집단 평균 차이 (model-level), 그리고 집단 합산 정확도의 logit 차이 (pooled)

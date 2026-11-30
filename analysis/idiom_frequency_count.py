@@ -1,4 +1,4 @@
-"""관용구 문항의 독립 말뭉치 빈도 (ETRI Major Revision R2-2 대응, 2026-09-06).
+"""관용구 문항의 독립 말뭉치 빈도 (2026-09-06).
 
 말뭉치: (a) 한국어 위키백과 2023-11 (HF wikimedia/wikipedia, 20231101.ko, parquet 3개)
         (b) 나무위키 2021-03-01 덤프 (HF heegyu/namuwiki parquet)
